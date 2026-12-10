@@ -1,0 +1,577 @@
+{
+ "card": "cusco",
+ "world": "fantasy",
+ "seed": 877732937,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:cusco_stone_lane · lingerie · swimwear · roleplay · cosplay:street_fighter_2/Fei Long/knit · situ:strap · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/2e59ba6568a6/city-atelier-img,/workspace/scratch/7ee349b4a4fa/city-atelier-img,../city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "../2e59ba6568a6/city-atelier-img/records",
+   "../7ee349b4a4fa/city-atelier-img/records",
+   "city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "cusco_stone_lane",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sc_grunge",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "neutral",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "event": "w_fa_glow_petal",
+   "time": "commute_am",
+   "depth": "flat",
+   "season": "dry",
+   "cityWeather": "frost_morning",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "magic_library",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_sheer_tulle_cape",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "grey_pink",
+   "time": "commute_pm",
+   "hair": "hairband",
+   "light": "top",
+   "season": "rainy",
+   "turn": "front",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "fiery.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 내밀고 렌즈를 노려봄",
+    "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "cusco_hot_baths",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_prop",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_hw_chain",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "dusty",
+   "ostyle": {
+    "layer": "sheer_shirt",
+    "pattern": "floral"
+   },
+   "event": "float_pop",
+   "time": "midday",
+   "spot": "left_third",
+   "season": "dry",
+   "cityWeather": "high_sun",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "fiery.any.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 내밀고 턱 내지름",
+    "en": "her shoulders are hunched forward and her chin thrust out, her whole upper body tense as if about to go off",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "tailor_room",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "desk_work",
+   "use": "tool_fix",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_maid_crop_set",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "dawn",
+   "light": "dappled",
+   "spot": "right_third",
+   "depth": "layered",
+   "season": "rainy",
+   "turn": "left",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "fiery.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+    "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "photo_studio",
+   "ofam": "game_cosplay",
+   "item": "gc_knit__knit_dress_home",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "street_fighter_2",
+    "character": "Fei Long",
+    "cut": "knit",
+    "round": 1,
+    "outfit": {
+     "key": "gc_knit__knit_dress_home",
+     "design": "cosplay.knit.knit_dress_home",
+     "ko": "오프숄더 니트 미니",
+     "en": "an off-shoulder body-hugging knit mini dress with bare shoulders and a short hem",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "homewear",
+      "item": "knit_dress_home"
+     }
+    }
+   },
+   "situ": "strap",
+   "time": "night_out",
+   "light": "side",
+   "view": "foreground",
+   "season": "rainy"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "drying_terrace",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_rear",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "open_back_gown",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "layer": "shawl",
+    "pattern": "plain"
+   },
+   "event": "fam_br_ribbon_wrist",
+   "time": "past_midnight",
+   "spot": "left_third",
+   "depth": "deep",
+   "season": "dry",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.ev",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 · 어깨 뺌",
+    "en": "she has pulled her head and shoulders back away from it, her body drawn in and turned slightly aside",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "cusco_weaving_centre",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "poncho_andes",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "event": "c_cusco_shawl_gift",
+   "time": "midday",
+   "season": "rainy",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "maintenance_shed",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_low_squat",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "low_shelf",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "camera",
+   "item": "sea_nymph",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "vivid",
+   "denier": "d60",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "time": "commute_pm",
+   "hair": "side_tail",
+   "season": "dry",
+   "turn": "right",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "fiery.camera.4+wary.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림 · 가방끈 옆구리에 꽉",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over; her left hand clamps her bag strap tight to her side",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "cusco_pisco_night",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear_3q",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dongtan_turtleneck_pencil",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "black_camel",
+   "denier": "d40",
+   "ostyle": {
+    "acc": "square_glasses",
+    "pattern": "plain"
+   },
+   "event": "paint_smear",
+   "time": "night_out",
+   "light": "low_warm",
+   "depth": "deep",
+   "season": "dry",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "fiery.face.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈 이글 · 이 드러냄",
+    "en": "her eyes blaze and her teeth are bared, her shoulders bunched tight with impatience",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a city rooftop with a water tank — holds a slender gold sceptre topped at chest height",
+    "A narrow wrought-iron glass pavilion for storm-watching at the edge of a sandstone headland, with a brass bell rope, clear panes and a low padded window seat — She stops to listen to the wind chime after the heavy weather has cleared, with a small folded paper tide chart resting on her lap",
+    "the harbour fish market on the bay — carries a brown paper parcel tied with string at her side",
+    "a flat white at a neighbourhood café on the way to work — seated on a chair",
+    "a small live house with a low stage — holds a slender gold sceptre topped at chest height",
+    "her living room with a deep sofa — standing",
+    "a convention photo zone under ring lights — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — holds a towel folded against her chest",
+    "walking the narrow Hatun Rumiyoc lane past the famous twelve-angled stone set in a mortarless Inca wall — standing",
+    "a towering magic library where books drift slowly through the air between tall shelves — standing and leaning her upper body forward toward the camera from the hips",
+    "soaking in the natural hot baths of Aguas Calientes — hugs a small four-stringed wooden lute to her chest",
+    "a sewing and alteration room with a cutting table — adjusts a small mechanism on the work surface with a small screwdriver",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — sitting on the ground",
+    "a rooftop drying terrace with laundry lines overhead — standing close to a high shelf or line",
+    "watching weavers from the mountain villages work backstrap looms and dye wool with cochineal and indigo at the city's traditional textile centre — standing",
+    "a maintenance shed with a long workbench — crouching down low",
+    "a pisco sour at a bar in the old city at night — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "dawn",
+   "evkind": "encounter",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_sheer_tulle_cape",
+   "gsitu": "free",
+   "recent": [
+    "a city rooftop with a water tank — holds a slender gold sceptre topped at chest height",
+    "A narrow wrought-iron glass pavilion for storm-watching at the edge of a sandstone headland, with a brass bell rope, clear panes and a low padded window seat — She stops to listen to the wind chime after the heavy weather has cleared, with a small folded paper tide chart resting on her lap",
+    "the harbour fish market on the bay — carries a brown paper parcel tied with string at her side",
+    "a flat white at a neighbourhood café on the way to work — seated on a chair",
+    "a small live house with a low stage — holds a slender gold sceptre topped at chest height",
+    "her living room with a deep sofa — standing",
+    "a convention photo zone under ring lights — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — holds a towel folded against her chest",
+    "walking the narrow Hatun Rumiyoc lane past the famous twelve-angled stone set in a mortarless Inca wall — standing",
+    "a towering magic library where books drift slowly through the air between tall shelves — standing and leaning her upper body forward toward the camera from the hips",
+    "soaking in the natural hot baths of Aguas Calientes — hugs a small four-stringed wooden lute to her chest",
+    "a sewing and alteration room with a cutting table — adjusts a small mechanism on the work surface with a small screwdriver",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — sitting on the ground",
+    "a rooftop drying terrace with laundry lines overhead — standing close to a high shelf or line",
+    "watching weavers from the mountain villages work backstrap looms and dye wool with cochineal and indigo at the city's traditional textile centre — standing",
+    "a maintenance shed with a long workbench — crouching down low",
+    "a pisco sour at a bar in the old city at night — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   }
+  }
+ ]
+}

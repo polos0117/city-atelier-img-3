@@ -1,0 +1,143 @@
+{
+ "atelier": "city",
+ "card": "cusco",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cusco_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "embroidery"
+  },
+  "era": "now",
+  "place": "cusco_weaving_centre",
+  "ofam": "traditional",
+  "item": "poncho_andes",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "rear_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "time": "midday",
+  "event": "c_cusco_shawl_gift",
+  "season": "rainy",
+  "expr": "amused",
+  "preset": "stand_rear_3q_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "fiery",
+   "second": "wary"
+  },
+  "reaction": null,
+  "poseBy": "event"
+ },
+ "file": "cusco_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+ "prompt": "Use the attached image as the reference: the same adult Peruvian woman — the personification of Cusco — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cusco as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a weavers' hall of fitted stone with backstrap looms tied to the pillars, half-woven bright cloth stretched on them, skeins of wool dyed cochineal scarlet, indigo and gold hanging overhead.\nAround her, as her world makes them: a hand-woven shoulder shawl striped in scarlet, indigo and gold, fastened with a long silver pin; a hand-knitted wool hat with long earflaps and braided ties, patterned in bright zigzags; a pewter cup.\nEVENT — the picture is about this instant, caught mid-way: the weaver has just thrown a freshly finished woven shawl over her shoulders — she is turning to look at the colours, delighted.\nSeason: the rainy season — October to March, the high-mountain summer of warm days and abundant rain, the valleys and terraces turning green.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nOutfit: an Andean woven layer — a striped handwoven poncho over a pollera skirt and a felt hat; styled with tone-on-tone embroidery, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a long hand-braided wool sling patterned in scarlet and cream zigzags — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the other weavers look up from their looms — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-10",
+ "record": "records/cusco/fantasy-casual7.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cusco",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 7,
+  "scenes": {
+   "cusco": {
+    "era": "now",
+    "place": "cusco_weaving_centre",
+    "ofam": "traditional",
+    "treeV": 2,
+    "prop": "",
+    "preset": "stand_rear_3q_env",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "rear_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "poncho_andes",
+    "expr": "amused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "ostyle": {
+     "material": "embroidery"
+    },
+    "event": "c_cusco_shawl_gift",
+    "time": "midday",
+    "season": "rainy",
+    "poseBy": "event",
+    "temper": {
+     "base": "fiery",
+     "second": "wary"
+    },
+    "reaction": null,
+    "reactionWhy": "rate"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "f7f43ddddb2a6d09c5b8924aafe434eb21c21bc0fccfcb5a351637bdba03ec90",
+  "size": [
+   1536,
+   1024
+  ],
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "png_sha256": "5548059ff8ad16eb4c5b9aa7261900d7ec7ba6445086cd4ed4570b58892d979b",
+  "note": "원본 PNG 보존, WebP는 계획의 표준 크기로 정규화. 노출검열 재생성 없음."
+ },
+ "qa": {
+  "reviewer": "city-cusco-fantasy-f61d",
+  "image_sha256": "5548059ff8ad16eb4c5b9aa7261900d7ec7ba6445086cd4ed4570b58892d979b",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "주인공의 얼굴·머리색·체형은 대표컷을 참고; 뚜렷한 추가 팔·분리된 손발은 관찰하지 못함.",
+   "금속·피부 표현이 매끈하며 지시보다 붓결이 약함.",
+   "가로 환경 구도, 직조실·숄·베틀 확인.",
+   "숄을 두르는 사건이 거의 끝난 모습이며 인물이 환경컷 지시보다 큼; 실내 꽃가지 장식이 불필요하게 더해짐."
+  ],
+  "cause": "생성 결과의 프레이밍·장식·세계관 또는 동일성 편차를 기록; 원본 유지."
+ },
+ "execution": "city-cusco-fantasy-f61d",
+ "imported": "2026-12-10",
+ "acceptance": "사용자의 대표컷 3번 선택 및 후속 생성·업로드·main 일반 반영 승인"
+}
