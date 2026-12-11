@@ -1,0 +1,580 @@
+{
+ "card": "seoul-cheonggyecheon",
+ "world": "fantasy",
+ "seed": 991502653,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:seoul_itaewon_night · lingerie · swimwear · roleplay · cosplay:league_of_legends/Yasuo/latex · situ:wet · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/d6788421f693/usage0,/workspace/scratch/61709ed1818e/usage2",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "../d6788421f693/usage0/records",
+   "usage2/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "seoul_itaewon_night",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_kiss_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw2_wolf_bodysuit",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "event": "c_seoul_busking_pull",
+   "time": "night_out",
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "monsoon",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "seoul_hanok_yard",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_arch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_harness_garter",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "vivid",
+   "ostyle": {
+    "material": "embroidery",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "event": "leaf_jump",
+   "time": "midday",
+   "light": "back",
+   "spot": "right_third",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "shy.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "가장자리에서 고개만 까딱",
+    "en": "she hangs back at the very edge of it, her shoulders drawn in and her head bobbing small and quick to the rhythm",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "seoul_river_pool",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "float_lounge_top",
+   "use": "float_rest_back",
+   "kind": "hold",
+   "posture": "float_lounge",
+   "support": "float_raft",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "top",
+   "right": "prop",
+   "left": "water_trail",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_dive_mock",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "navy_yellow",
+   "ostyle": {
+    "material": "glossy_swim",
+    "pattern": "stripe"
+   },
+   "time": "commute_pm",
+   "hair": "one_side",
+   "season": "summer",
+   "turn": "front",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.camera.3",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+    "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "seoul_hanbok_palace",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_head",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_baker_jacket_apron_gown",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "event": "wear_apron_handprints",
+   "time": "midday",
+   "light": "dappled",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "photo_studio",
+   "ofam": "game_cosplay",
+   "item": "gc_latex__zip_catsuit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wall_hair",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "screen_left",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "league_of_legends",
+    "character": "Yasuo",
+    "cut": "latex",
+    "round": 1,
+    "outfit": {
+     "key": "gc_latex__zip_catsuit",
+     "design": "cosplay.latex.zip_catsuit",
+     "ko": "지퍼 라텍스 캣수트",
+     "en": "a glossy latex catsuit with a front zipper opened to the sternum",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "time": "dawn",
+   "light": "top",
+   "depth": "flat",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "ride_pirate",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ride_bar_high",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "bar_both",
+   "left": "bar_both",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "sw_print_tee",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "jewel",
+   "denier": "d80",
+   "ostyle": {
+    "wear": "sleeves_up"
+   },
+   "situ": "wet",
+   "time": "commute_am",
+   "spot": "left_third",
+   "view": "foreground",
+   "season": "autumn",
+   "turn": "left",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "shy.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "움츠려 몸 반쯤 돌림",
+    "en": "she has shrunk back from the people around her, shoulders drawn up, her chin tucked low and her body turned half away",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "car_door",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "br_jumpsuit",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "mono",
+   "time": "past_midnight",
+   "hair": "down",
+   "depth": "flat",
+   "season": "spring",
+   "turn": "right",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "seoul_dongdaemun_wholesale",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear_3q",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "ww_tool_belt",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_pink",
+   "ostyle": {
+    "wear": "half_tuck",
+    "fit": "wide_leg",
+    "acc": "brooch",
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "season": "monsoon",
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "shy.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 턱 들고 활짝 자랑",
+    "en": "for once she is bursting with it: her chin up, her shoulders back and a huge proud grin on her face",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "fencing_piste",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "of_cropped_blazer",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "metallic",
+   "ostyle": {
+    "material": "tweed",
+    "wear": "collar_open",
+    "acc": "round_glasses",
+    "pattern": "houndstooth"
+   },
+   "time": "past_midnight",
+   "hair": "hairband",
+   "light": "side",
+   "season": "winter"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a granite mountain hiking trail above the city — standing and leaning her upper body forward toward the camera from the hips",
+    "a private karaoke room — standing",
+    "a walk in a large city forest park — in warrior two pose on a yoga mat",
+    "a clockwork bump-car hall — holds up a punched cardboard tram ticket beside her face",
+    "a private karaoke room with spinning coloured lights — standing",
+    "the open cockpit of a brass biplane resting on a grass airfield — seated on a chair",
+    "a sunny bay behind a brass steam speedboat — standing balanced on her board",
+    "a cushioned window seat in her flat — lying on her front",
+    "a bar on the cosmopolitan nightlife street — standing",
+    "the courtyard of her own old tiled-roof house on a hillside — standing with her back gently arched and her weight shifted onto one hip",
+    "an open-air riverside swimming pool in summer — rests her fingertips on the edge of a floating lily-pad raft heaped with silk cushions beneath her",
+    "strolling an old royal palace in hanbok — hugs a small four-stringed wooden lute to her chest",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — standing",
+    "a carved wooden swing-ship ride high in its arc above a carnival of the realm — seated on a chair",
+    "a torchlit palace forecourt at dusk — standing",
+    "an all-night wholesale fashion market — standing at a waist-high railing or sill",
+    "a fencing hall — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "missed"
+   ],
+   "time": "commute_am",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_harness_garter",
+   "gsitu": "free",
+   "recent": [
+    "a granite mountain hiking trail above the city — standing and leaning her upper body forward toward the camera from the hips",
+    "a private karaoke room — standing",
+    "a walk in a large city forest park — in warrior two pose on a yoga mat",
+    "a clockwork bump-car hall — holds up a punched cardboard tram ticket beside her face",
+    "a private karaoke room with spinning coloured lights — standing",
+    "the open cockpit of a brass biplane resting on a grass airfield — seated on a chair",
+    "a sunny bay behind a brass steam speedboat — standing balanced on her board",
+    "a cushioned window seat in her flat — lying on her front",
+    "a bar on the cosmopolitan nightlife street — standing",
+    "the courtyard of her own old tiled-roof house on a hillside — standing with her back gently arched and her weight shifted onto one hip",
+    "an open-air riverside swimming pool in summer — rests her fingertips on the edge of a floating lily-pad raft heaped with silk cushions beneath her",
+    "strolling an old royal palace in hanbok — hugs a small four-stringed wooden lute to her chest",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — standing",
+    "a carved wooden swing-ship ride high in its arc above a carnival of the realm — seated on a chair",
+    "a torchlit palace forecourt at dusk — standing",
+    "an all-night wholesale fashion market — standing at a waist-high railing or sill",
+    "a fencing hall — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "missed"
+   ],
+   "time": "night_out",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   }
+  }
+ ]
+}

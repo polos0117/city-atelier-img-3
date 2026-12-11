@@ -1,0 +1,157 @@
+{
+  "atelier": "city",
+  "card": "seoul-cheonggyecheon",
+  "slot": "casual8",
+  "treeV": 2,
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "seoul-cheonggyecheon_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "wear": "half_tuck",
+      "fit": "wide_leg",
+      "acc": "brooch",
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "seoul_dongdaemun_wholesale",
+    "ofam": "workwear",
+    "item": "ww_tool_belt",
+    "posture": "lean_rail",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "rear_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "use": "",
+    "legs": "stand_relaxed",
+    "gaze": "horizon",
+    "time": "dawn",
+    "moment": "bubbles_float",
+    "season": "monsoon",
+    "color": "tonal",
+    "shade": "tonal_pink",
+    "expr": "proud",
+    "preset": "rail_rear_3q",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "shy",
+      "second": "gentle"
+    },
+    "reaction": {
+      "id": "shy.gap.2",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": true,
+      "ko": "기분 반전 — 턱 들고 활짝 자랑",
+      "en": "for once she is bursting with it: her chin up, her shoulders back and a huge proud grin on her face",
+      "expr": "proud"
+    }
+  },
+  "file": "seoul-cheonggyecheon_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+  "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a moonlit elven city of a Western myth-world: pale carved wood and moonstone, glowing dancheong-like patterns of deep teal-green and indigo with only thin lines of red and gold, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the great tree, the moon or a skyline unless the place below names them.\n\nPlace: the night cloth market by the capital's eastern gate — stalls piled with bolts of silk and enchanted thread, porters carrying bundles on carved frames, lanterns burning until dawn.\nAround her, as her world makes them: an embroidered silk pouch on a braided cord; a woven willow basket; lantern-orbs of soft magical light floating overhead; a few silver and gold coins.\nSeason: the jangma rainy season of early summer — heavy, humid air under low grey skies.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nSmall moment: soap bubbles drift through the air in front of her.\nOutfit: a fitted work shirt and durable trousers with a loaded tool belt at the hips — in layered pinks — blush, rose and deep berry, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance; styled with the top half-tucked at the front, wide, flowing trouser legs and a small enamel brooch on the lapel or neckline, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters away from the camera, her face turned away with her body too — only her cheek line and the edge of her profile show; camera at her eye level; her shoulders, chest and hips turn away from the camera together, no twist at the waist; her chest stays turned away.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — her far arm, on the image's right side, mostly hidden behind her body — at most its hand shows beside her hip.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her near arm, on the image's left side toward the camera.\nLEGS: weight even on both legs.\nREACTION: for once she is bursting with it: her chin up, her shoulders back and a huge proud grin on her face. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a glowing lotus-shaped lantern on a slender willow rod — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-11",
+  "record": "records/seoul-cheonggyecheon/fantasy-casual8.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "seoul-cheonggyecheon",
+    "out": "casual",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 8,
+    "scenes": {
+      "seoul-cheonggyecheon": {
+        "era": "now",
+        "place": "seoul_dongdaemun_wholesale",
+        "ofam": "workwear",
+        "treeV": 2,
+        "prop": "",
+        "preset": "rail_rear_3q",
+        "use": "",
+        "posture": "lean_rail",
+        "support": "none",
+        "frame": "three_quarter",
+        "body": "rear_3q",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "natural",
+        "left": "natural",
+        "legs": "stand_relaxed",
+        "gaze": "horizon",
+        "item": "ww_tool_belt",
+        "expr": "proud",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "color": "tonal",
+        "shade": "tonal_pink",
+        "ostyle": {
+          "wear": "half_tuck",
+          "fit": "wide_leg",
+          "acc": "brooch",
+          "pattern": "plain"
+        },
+        "time": "dawn",
+        "season": "monsoon",
+        "moment": "bubbles_float",
+        "temper": {
+          "base": "shy",
+          "second": "gentle"
+        },
+        "reaction": {
+          "id": "shy.gap.2",
+          "sit": "stranger",
+          "lead": "base",
+          "gap": true,
+          "ko": "기분 반전 — 턱 들고 활짝 자랑",
+          "en": "for once she is bursting with it: her chin up, her shoulders back and a huge proud grin on her face",
+          "expr": "proud"
+        }
+      }
+    }
+  },
+  "execution": "city-cheonggyecheon-fantasy-61709",
+  "imported": "2026-12-11",
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "67bf5569bc8bf1111f82f813b30e11190dab25a04d46409d66149680eb54a112",
+    "size": [
+      1254,
+      1254
+    ],
+    "png_sha256": "e0a8ab0b3931c3ba4f1c1ad0c2ebaa36390fd1d0dafaf8e13f2aa843a7c64bdc",
+    "webp": {
+      "quality": 90
+    },
+    "note": "Original PNG retained in checkpoint; only WebP uploaded"
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "e0a8ab0b3931c3ba4f1c1ad0c2ebaa36390fd1d0dafaf8e13f2aa843a7c64bdc",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "Rainy textile market, shirt and tool belt, one hand resting on carved railing and other hanging naturally.",
+      "Body is turned more toward the viewer than planned back three-quarter angle."
+    ],
+    "cause": "Body is turned more toward the viewer than planned back three-quarter angle."
+  },
+  "acceptance": "User authorized QA upload and ordinary main push; no censorship regeneration"
+}
