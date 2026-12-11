@@ -1,0 +1,156 @@
+{
+  "atelier": "city",
+  "card": "tokyo-tokyostation",
+  "slot": "casual6",
+  "treeV": 2,
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "tokyo-tokyostation_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "wear": "sleeves_up",
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "tokyo_yamanote_rush",
+    "ofam": "everyday",
+    "item": "long_coat_scarf",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "rear_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "use": "",
+    "legs": "stand_relaxed",
+    "gaze": "horizon",
+    "time": "commute_am",
+    "season": "summer",
+    "light": "back",
+    "color": "deep",
+    "denier": "d80",
+    "expr": "proud",
+    "preset": "stand_rear_3q_env",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "temper": {
+      "base": "bold",
+      "second": "earnest"
+    },
+    "reaction": {
+      "id": "bold.stranger.2",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": false,
+      "ko": "구경꾼에게 손 높이 손짓",
+      "en": "she turns to the onlookers with her right hand raised high to wave them closer, her shoulders back",
+      "expr": "proud"
+    }
+  },
+  "file": "tokyo-tokyostation_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+  "prompt": "Use the attached image as the reference: the same adult Japanese woman — the personification of Tokyo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Tokyo as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a packed rune-driven loop carriage circling the island capital at rush hour — pale carved-wood benches, silk hand-loops swaying overhead, travelers in long-sleeved robes pressed shoulder to shoulder, cherry petals caught on the windows.\nAround her, as her world makes them: a wax-sealed travel token; a leather-bound book with gilt edges; an embroidered silk pouch on a braided cord; lantern-orbs of soft magical light floating overhead.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; morning light slanting through the window across the floor.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a long wool coat and a knitted scarf — in deep dark tones such as midnight navy, pine green, oxblood or aubergine; the outfit colour reads clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 80-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 60-denier nylon; shorts, skirts, leather and other heavy materials stay opaque; styled with sleeves pushed up to the elbows, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body turned three-quarters away from the camera, her face turned away with her body too — only her cheek line and the edge of her profile show; camera at her eye level; her shoulders, chest and hips turn away from the camera together, no twist at the waist; her chest stays turned away.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nREACTION: she turns to the onlookers with her right hand raised high to wave them closer, her shoulders back. Her right arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her near arm, on the image's left side toward the camera.\nLEGS: weight even on both legs.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a tall silver herald's staff topped with a small glowing crystal dome — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-11",
+  "record": "records/tokyo-tokyostation/fantasy-casual6.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "tokyo-tokyostation",
+    "out": "casual",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 6,
+    "scenes": {
+      "tokyo-tokyostation": {
+        "era": "now",
+        "place": "tokyo_yamanote_rush",
+        "ofam": "everyday",
+        "treeV": 2,
+        "prop": "",
+        "preset": "stand_rear_3q_env",
+        "use": "",
+        "posture": "stand",
+        "support": "none",
+        "frame": "environmental",
+        "body": "rear_3q",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "natural",
+        "left": "natural",
+        "legs": "stand_relaxed",
+        "gaze": "horizon",
+        "item": "long_coat_scarf",
+        "expr": "proud",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "3:2",
+        "unlocked": [],
+        "color": "deep",
+        "denier": "d80",
+        "ostyle": {
+          "wear": "sleeves_up",
+          "pattern": "plain"
+        },
+        "time": "commute_am",
+        "light": "back",
+        "season": "summer",
+        "temper": {
+          "base": "bold",
+          "second": "earnest"
+        },
+        "reaction": {
+          "id": "bold.stranger.2",
+          "sit": "stranger",
+          "lead": "base",
+          "gap": false,
+          "ko": "구경꾼에게 손 높이 손짓",
+          "en": "she turns to the onlookers with her right hand raised high to wave them closer, her shoulders back",
+          "expr": "proud"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "752d45cb583887ed275c5c74df7257e088baf5e7bcfa65dd7aa6ef07c0ad60d2",
+    "size": [
+      1536,
+      1024
+    ],
+    "png_sha256": "788ed623367d7d4c4b814ea2bcf145ad1512644da58da84225bbd6a30bcbc1f7",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "note": "원본 PNG는 올리지 않고 sha256만 기록"
+  },
+  "execution": "city-tokyostation-fantasy-85559",
+  "imported": "2026-12-11",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "788ed623367d7d4c4b814ea2bcf145ad1512644da58da84225bbd6a30bcbc1f7",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "동일한 적포도색 머리·성인 여성, 보이는 팔·다리·손 연결 확인",
+      "은밀한 부위 가려짐, 로고·워터마크 없음",
+      "혼잡한 판타지 열차 실내와 긴 코트·머플러 확인",
+      "환경컷 대비 인물이 크며 시선은 관객 방향"
+    ],
+    "cause": "구도·장면·기질 또는 의상 지시와 실제 결과의 차이를 observations에 기록"
+  },
+  "acceptance": "사용자 2번 선택 및 main 일반 반영 승인"
+}
