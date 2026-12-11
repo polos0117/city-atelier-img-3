@@ -1,0 +1,589 @@
+{
+ "card": "tokyo-tokyostation",
+ "world": "cyberpunk",
+ "seed": 612111,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:tokyo_golden_gai · lingerie · swimwear · roleplay · cosplay:attack_on_titan/Pieck Finger/backless · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "usage-main,usage-new",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 0
+  },
+  "usage": [
+   "usage-main/records",
+   "usage-new/records"
+  ],
+  "pending": {
+   "roots": [
+    "../85559ee69df8/tokyostation-plan"
+   ],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "tokyo_golden_gai",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "slip_dress",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "tonal",
+   "shade": "tonal_brown",
+   "ostyle": {
+    "fit": "tailored",
+    "acc": "fedora",
+    "pattern": "animal"
+   },
+   "event": "sneak_bite",
+   "time": "past_midnight",
+   "depth": "flat",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "aloof.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "모른 척 · 눈 돌림",
+    "en": "she plays it cool, her face blank and her eyes sliding away, as if she had nothing to do with it",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "orbit_berth",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_read",
+   "use": "book_read",
+   "kind": "both",
+   "posture": "float_cross",
+   "support": "zero_g",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "lg_boudoir_knicker",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "denim",
+   "ostyle": {
+    "layer": "sheer_robe",
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "aloof.familiar.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 빼고 비스듬히 옆눈질",
+    "en": "she leans back away from her own things, her body angled aside, giving them one sideways look",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "spa_sauna",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_couture_feather",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "grey_pink",
+   "ostyle": {
+    "material": "textured_swim",
+    "layer": "boyfriend_shirt",
+    "pattern": "floral"
+   },
+   "event": "wear_feather_nose",
+   "time": "commute_pm",
+   "light": "low_warm",
+   "season": "tsuyu",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "orbit_elevator_car",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback_full",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "hip",
+   "left": "down",
+   "legs": "pinup_knee",
+   "gaze": "camera",
+   "item": "rp_baker_jacket_apron_jumpsuit",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neutral",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "light": "two_tone",
+   "spot": "right_third",
+   "view": "glass",
+   "season": "autumn",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "aloof.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 너머 무심한 옆눈",
+    "en": "she gives the lens a cool sideways look over her shoulder, her face turned three-quarters away",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "pc_bang",
+   "ofam": "game_cosplay",
+   "item": "gc_backless__ruched_halter",
+   "treeV": 2,
+   "prop": "",
+   "preset": "strap_tilt",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "strap",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "attack_on_titan",
+    "character": "Pieck Finger",
+    "cut": "backless",
+    "round": 1,
+    "outfit": {
+     "key": "gc_backless__ruched_halter",
+     "design": "cosplay.backless.ruched_halter",
+     "ko": "셔링 홀터 미니",
+     "en": "a ruched halter mini dress with a fully open back and an asymmetric short hem",
+     "features": [
+      "allure",
+      "heels",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "time": "night_out",
+   "depth": "flat",
+   "season": "winter",
+   "turn": "left",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "tokyo_sumida_fireworks",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "uke_hug",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "yukata_daily",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "green_ivory",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "time": "night_out",
+   "hair": "hairband",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "summer",
+   "cityWeather": "typhoon_edge",
+   "turn": "right",
+   "moment": "balloon_string",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "nimble.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "발끝에 무게 · 가뿐",
+    "en": "she is light on her feet, her weight on her toes and her shoulders loose, ready to slip through the crowd",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "tokyo_yamanote_rush",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "strap_stand",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "strap_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "emo",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "ostyle": {
+    "wear": "sleeves_up",
+    "layer": "cropped_jacket"
+   },
+   "situ": "strap",
+   "time": "commute_am",
+   "spot": "left_third",
+   "season": "tsuyu",
+   "turn": "left",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "aloof.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 돌리고 폰은 골반 옆",
+    "en": "her head is turned away from the crowd, her left hand holding her phone low at her hip, her shoulders loose",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "tokyo_tsukiji_outer",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "club_cutout",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "earth",
+   "ostyle": {
+    "material": "washed_denim",
+    "fit": "tailored",
+    "pattern": "plain"
+   },
+   "event": "c_tokyo_seared_tuna",
+   "time": "midday",
+   "light": "back",
+   "spot": "low_small",
+   "season": "autumn",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "pet_dog_walk",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wrap_close",
+   "use": "sunhat_chest",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_softshell",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neon",
+   "ostyle": {
+    "material": "matte_tech",
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "season": "spring",
+   "cityWeather": "shower",
+   "turn": "front",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a tented street-food stall at night — plays a slender silver flute engraved with leaves",
+    "inside an enchanted cable-tram gliding over the rooftops — holds up a wax-sealed travel token beside her face",
+    "the riverside under a bridge fountain show at night — perched on a ledge or edge",
+    "a great round racing hall with a banked timber track — crouching down low",
+    "her living room with a deep sofa — kneeling upright on a soft surface",
+    "the serving hatch of a painted food wagon at an evening market — standing at a waist-high railing or sill",
+    "an open-air riverside swimming pool in summer — swimming freestyle at an easy pace",
+    "a walk-in closet with open shelves — sitting on the ground",
+    "a tiny bar of a few seats in a maze of narrow drinking alleys at night — standing",
+    "a narrow capsule berth at the orbital elevator's top station — reads a thin glowing e-paper slate held open in both hands",
+    "a wooden sauna and cold plunge with a cooling lounge — sitting on the ground",
+    "a passenger car climbing the city's orbital elevator — standing with her back gently arched and her weight shifted onto one hip",
+    "a PC-bang gaming booth — standing",
+    "a summer fireworks night on the riverbank in yukata — hugs a compact clear-bodied four-string guitar lit from inside to her chest",
+    "a packed loop-line commuter train at rush hour — standing",
+    "a busy morning outer market of seafood stalls and kitchen-knife shops — standing",
+    "a leafy park path with benches — holds a wide-brimmed sun hat of glossy woven fibre-optic straw"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "missed"
+   ],
+   "time": "past_midnight",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_baker_jacket_apron_jumpsuit",
+   "gsitu": "free",
+   "recent": [
+    "a tented street-food stall at night — plays a slender silver flute engraved with leaves",
+    "inside an enchanted cable-tram gliding over the rooftops — holds up a wax-sealed travel token beside her face",
+    "the riverside under a bridge fountain show at night — perched on a ledge or edge",
+    "a great round racing hall with a banked timber track — crouching down low",
+    "her living room with a deep sofa — kneeling upright on a soft surface",
+    "the serving hatch of a painted food wagon at an evening market — standing at a waist-high railing or sill",
+    "an open-air riverside swimming pool in summer — swimming freestyle at an easy pace",
+    "a walk-in closet with open shelves — sitting on the ground",
+    "a tiny bar of a few seats in a maze of narrow drinking alleys at night — standing",
+    "a narrow capsule berth at the orbital elevator's top station — reads a thin glowing e-paper slate held open in both hands",
+    "a wooden sauna and cold plunge with a cooling lounge — sitting on the ground",
+    "a passenger car climbing the city's orbital elevator — standing with her back gently arched and her weight shifted onto one hip",
+    "a PC-bang gaming booth — standing",
+    "a summer fireworks night on the riverbank in yukata — hugs a compact clear-bodied four-string guitar lit from inside to her chest",
+    "a packed loop-line commuter train at rush hour — standing",
+    "a busy morning outer market of seafood stalls and kitchen-knife shops — standing",
+    "a leafy park path with benches — holds a wide-brimmed sun hat of glossy woven fibre-optic straw"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "missed"
+   ],
+   "time": "commute_pm",
+   "evkind": "breakdown",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   }
+  }
+ ]
+}

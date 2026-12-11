@@ -1,0 +1,146 @@
+{
+ "atelier": "city",
+ "card": "tokyo-tokyostation",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "tokyo-tokyostation_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "textured_swim",
+   "layer": "boyfriend_shirt",
+   "pattern": "floral"
+  },
+  "era": "now",
+  "place": "spa_sauna",
+  "ofam": "swimwear",
+  "item": "sw_couture_feather",
+  "posture": "sit_floor",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "time": "commute_pm",
+  "event": "wear_feather_nose",
+  "season": "tsuyu",
+  "light": "low_warm",
+  "color": "pop",
+  "shade": "grey_pink",
+  "expr": "amused",
+  "preset": "floor_rear",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "aloof",
+   "second": "nimble"
+  },
+  "reaction": null,
+  "poseBy": "event"
+ },
+ "file": "tokyo-tokyostation_cyberpunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same adult Japanese woman — the personification of Tokyo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Tokyo as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Tokyo with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a wooden sauna and cold plunge with a cooling lounge\nEVENT — the picture is about this instant, caught mid-way: a loose feather from her outfit has drifted up and landed on the tip of her nose — she is holding very still, eyes lowered to it, about to blow it away.\nSeason: the tsuyu rainy season of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a strapless swimsuit trimmed along the top edge with soft feathers — mostly dove grey with one hot-pink piece or trim and a small scattered floral print; the single accent piece stands out clearly at first glance; styled with a textured crinkle swim fabric and an oversized men's dress shirt thrown on over it, half-buttoned with the sleeves rolled, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim holographic baton that draws glowing route lines in the air — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-11",
+ "record": "records/tokyo-tokyostation/cyberpunk-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "tokyo-tokyostation",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "tokyo-tokyostation": {
+    "era": "now",
+    "place": "spa_sauna",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "floor_rear",
+    "use": "",
+    "posture": "sit_floor",
+    "support": "none",
+    "frame": "environmental",
+    "body": "back",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "sw_couture_feather",
+    "expr": "amused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "pop",
+    "shade": "grey_pink",
+    "ostyle": {
+     "material": "textured_swim",
+     "layer": "boyfriend_shirt",
+     "pattern": "floral"
+    },
+    "event": "wear_feather_nose",
+    "time": "commute_pm",
+    "light": "low_warm",
+    "season": "tsuyu",
+    "poseBy": "event",
+    "temper": {
+     "base": "aloof",
+     "second": "nimble"
+    },
+    "reaction": null,
+    "reactionWhy": "rate"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "217a118a4a398399e0b82de127ee991608389b0ece7b69c4cc29fb8c5f9b95a8",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "e8ce249d1eb6116b90d15e2dcb4d63772380ed13901e365988220da01d06a8e1",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  }
+ },
+ "execution": "city-tokyostation-cyberpunk-20261211-d6686b",
+ "imported": "2026-12-11",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "e8ce249d1eb6116b90d15e2dcb4d63772380ed13901e365988220da01d06a8e1",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "미래 사우나와 수영복 및 깃털 장식. 두 손이 얼굴 가까이 들려 있음.",
+   "코끝 깃털 사건의 원인이 명확히 보이지 않음.",
+   "지정된 2D 붓결보다 렌더 질감과 얼굴 광택이 강함. 재생성 없이 원본 보존."
+  ]
+ },
+ "acceptance": "사용자 1번 선택. 추가 확인 없이 일상컷 및 등록·커밋·원격 main 일반 반영 승인. 노출 이유 재생성 금지."
+}
