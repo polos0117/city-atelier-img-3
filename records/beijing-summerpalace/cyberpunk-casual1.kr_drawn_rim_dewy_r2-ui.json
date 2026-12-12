@@ -1,0 +1,171 @@
+{
+  "atelier": "city",
+  "card": "beijing-summerpalace",
+  "slot": "casual1",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "beijing-summerpalace_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "velvet",
+      "wear": "sleeves_up"
+    },
+    "era": "now",
+    "place": "beijing_tanghulu_lane",
+    "ofam": "subculture",
+    "item": "sc_harajuku",
+    "posture": "stand",
+    "support": "none",
+    "frame": "face_close",
+    "body": "front",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "turn": "",
+    "time": "midday",
+    "event": "snow_fair",
+    "season": "winter",
+    "cityWeather": "light_snow",
+    "light": "side",
+    "lifeMust": true,
+    "expr": "calm",
+    "preset": "pout_close",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "cheerful",
+      "second": "caring"
+    },
+    "reaction": {
+      "id": "caring.ev.2",
+      "sit": "ev.festive",
+      "lead": "second",
+      "gap": false,
+      "ko": "사람 없으면 둘레 것부터 챙김",
+      "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+      "expr": "gentle"
+    },
+    "poseBy": "event",
+    "wcol": true,
+    "wdet": true
+  },
+  "file": "beijing-summerpalace_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+  "prompt": "Use the attached image as the reference: the same adult Chinese woman — the personification of Beijing — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Beijing as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Beijing with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a cold market lane kept two centuries on — a vendor's stall bristling with skewers of glossy sugar-coated red hawthorn fruits under a warm glowing hood, steaming food stalls and holographic signs in abstract shapes along the old grey-brick walls.\nAround her, as her world makes them: a skewer of glossy sugar-coated red hawthorn fruits in a clear sleeve with a glowing band; a chip ring tapped on a glowing pay pad; a holographic phone screen projected from her wrist; a glossy shopping bag with a glowing handle.\nEVENT — the picture is about this instant, caught mid-way: at the first-snow fair she is holding a steaming cup in both hands close to her face, snowflakes catching in her hair, a lantern-lit stall glowing behind her.\nSeason: winter — brief but cold, dry days under clear pale skies, the lakes frozen and the willows bare.\nWeather: a rare light snowfall — soft flakes settling on the grey-tiled roofs and the bare willows.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a layered Harajuku-style look — a frilled pinafore over a fitted top, clip-on bows and platform shoes; styled with rich, light-catching velvet and sleeves pushed up to the elbows, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — lake jade, porcelain white, soft aqueduct blue. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a close-up of her face and hair; camera at her eye level.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\n\nFraming: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a clear glass sphere of lake water with a tiny lotus glowing inside it — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-12",
+  "record": "records/beijing-summerpalace/cyberpunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "beijing-summerpalace",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 1,
+    "scenes": {
+      "beijing-summerpalace": {
+        "era": "now",
+        "place": "beijing_tanghulu_lane",
+        "ofam": "subculture",
+        "treeV": 2,
+        "prop": "",
+        "preset": "pout_close",
+        "use": "",
+        "posture": "stand",
+        "support": "none",
+        "frame": "face_close",
+        "body": "front",
+        "head": "tilt",
+        "camera": "eye",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "sc_harajuku",
+        "expr": "calm",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "lifeMust": true,
+        "wcol": true,
+        "wdet": true,
+        "ostyle": {
+          "material": "velvet",
+          "wear": "sleeves_up"
+        },
+        "event": "snow_fair",
+        "time": "midday",
+        "light": "side",
+        "season": "winter",
+        "turn": "",
+        "cityWeather": "light_snow",
+        "poseBy": "event",
+        "temper": {
+          "base": "cheerful",
+          "second": "caring"
+        },
+        "reaction": {
+          "id": "caring.ev.2",
+          "sit": "ev.festive",
+          "lead": "second",
+          "gap": false,
+          "ko": "사람 없으면 둘레 것부터 챙김",
+          "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+          "expr": "gentle"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "c0ff20cdbbfd722e9569baaa281b406c6651191c1c9a63bcd2fd4f4747c8589b",
+    "png_sha256": "3d75771042f43888c9c3c63b50f2085db0c8261008bb2f8dfed29229be7079d7",
+    "size": [
+      1024,
+      1536
+    ],
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "note": "원본 PNG는 저장소에 올리지 않고 sha256만 남김. 생성된 원본 유지."
+  },
+  "execution": "summerpalace-cyberpunk-70a548",
+  "imported": "2026-12-12",
+  "acceptance": "사용자 세계컷 2번 선택 및 이미지·도감 커밋·main 일반 반영 승인",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "3d75771042f43888c9c3c63b50f2085db0c8261008bb2f8dfed29229be7079d7",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "눈 내리는 탕후루 장터, 파란 단발과 얼굴 유지.",
+      "계획의 양손에 든 김 나는 잔이 프레임에 없고 돌봄 반응의 대상도 보이지 않음.",
+      "얼굴 가까운 구도보다 아래로 더 넓게 보임."
+    ],
+    "cause": "사건 핵심 소품·행동 누락"
+  }
+}

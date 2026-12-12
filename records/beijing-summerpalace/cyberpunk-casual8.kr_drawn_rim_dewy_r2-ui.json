@@ -1,0 +1,167 @@
+{
+  "atelier": "city",
+  "card": "beijing-summerpalace",
+  "slot": "casual8",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "beijing-summerpalace_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "layer": "shawl"
+    },
+    "era": "now",
+    "place": "beijing_hutong_pedicab",
+    "ofam": "traditional",
+    "item": "qipao_daily",
+    "posture": "ride_seat",
+    "support": "none",
+    "frame": "full_body",
+    "body": "side",
+    "head": "with_body",
+    "camera": "floor",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "turn": "",
+    "time": "commute_pm",
+    "event": "c_beijing_whistle_flock",
+    "season": "summer",
+    "hair": "hat",
+    "depth": "flat",
+    "expr": "soft_smile",
+    "preset": "saddle_sit",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "cheerful",
+      "second": "caring"
+    },
+    "reaction": {
+      "id": "caring.face.1",
+      "sit": "ev.wonder",
+      "lead": "second",
+      "gap": false,
+      "ko": "걱정스러운 눈썹 · 고개 기울임",
+      "en": "her brows are lifted with concern, her head tilted gently as if checking that all is well",
+      "expr": "gentle"
+    },
+    "poseBy": "event",
+    "wcol": true,
+    "wdet": true
+  },
+  "file": "beijing-summerpalace_cyberpunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+  "prompt": "Use the attached image as the reference: the same adult Chinese woman — the personification of Beijing — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Beijing as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Beijing with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: the seat of a silent pedal cab gliding through an old hutong lane kept two centuries on — the grey-brick walls and red-lacquered gates unchanged, soft guide lights set into the old paving and the clear canopy folded back.\nAround her, as her world makes them: a silent three-wheeled pedal cab with a clear folding canopy and softly glowing wheels; a palm-sized camera drone; a holographic phone screen projected from her wrist; glowing wireless ear-pieces.\nEVENT — the picture is about this instant, caught mid-way: the old neighbour has just released his pigeons and the flock is wheeling over the courtyard with whistles on their tails — she has tipped her head right back, one hand shading her eyes, listening.\nSeason: summer — hot, humid monsoon days, heavy air and sudden rain.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nHair: a casual hat, cap or hood that suits the outfit, her hair showing beneath it — same colour and length as the attached image.\nOutfit: a modern daily qipao — fitted mandarin-collar dress with frog buttons and side slits; styled with a soft shawl draped around the shoulders, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — lake jade, porcelain white, soft aqueduct blue. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: her brows are lifted with concern, her head tilted gently as if checking that all is well, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a clear glass sphere of lake water with a tiny lotus glowing inside it — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the old man on the wall below smiles up at his birds — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-12",
+  "record": "records/beijing-summerpalace/cyberpunk-casual8.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "beijing-summerpalace",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 8,
+    "scenes": {
+      "beijing-summerpalace": {
+        "era": "now",
+        "place": "beijing_hutong_pedicab",
+        "ofam": "traditional",
+        "treeV": 2,
+        "prop": "",
+        "preset": "saddle_sit",
+        "use": "",
+        "posture": "ride_seat",
+        "support": "none",
+        "frame": "full_body",
+        "body": "side",
+        "head": "with_body",
+        "camera": "floor",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "qipao_daily",
+        "expr": "soft_smile",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "wcol": true,
+        "wdet": true,
+        "ostyle": {
+          "layer": "shawl"
+        },
+        "event": "c_beijing_whistle_flock",
+        "time": "commute_pm",
+        "hair": "hat",
+        "depth": "flat",
+        "season": "summer",
+        "turn": "",
+        "poseBy": "event",
+        "temper": {
+          "base": "cheerful",
+          "second": "caring"
+        },
+        "reaction": {
+          "id": "caring.face.1",
+          "sit": "ev.wonder",
+          "lead": "second",
+          "gap": false,
+          "ko": "걱정스러운 눈썹 · 고개 기울임",
+          "en": "her brows are lifted with concern, her head tilted gently as if checking that all is well",
+          "expr": "gentle"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "c0ff20cdbbfd722e9569baaa281b406c6651191c1c9a63bcd2fd4f4747c8589b",
+    "png_sha256": "4400e3b75c368cbd0f433ac0d4d6964c612453efd170a94b0f4fe9067b0661cf",
+    "size": [
+      1024,
+      1536
+    ],
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "note": "원본 PNG는 저장소에 올리지 않고 sha256만 남김. 생성된 원본 유지."
+  },
+  "execution": "summerpalace-cyberpunk-70a548",
+  "imported": "2026-12-12",
+  "acceptance": "사용자 세계컷 2번 선택 및 이미지·도감 커밋·main 일반 반영 승인",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "4400e3b75c368cbd0f433ac0d4d6964c612453efd170a94b0f4fe9067b0661cf",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "후퉁 인력거에서 비둘기 떼를 올려다보는 인물 사건.",
+      "자전거 안장보다 인력거 승객 좌석에 앉음; 계획보다 비와 반사광이 강함.",
+      "참조 장식과 유사한 광택·연꽃 숄이 남음."
+    ],
+    "cause": "탑승 위치·날씨·의상 차이"
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "atelier": "city",
+  "card": "beijing-summerpalace",
+  "slot": "casual9",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "beijing-summerpalace_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "beijing_opera_backstage",
+    "ofam": "costume",
+    "item": "cs_elf_costume_tailored",
+    "posture": "lean_rail",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "back",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "time": "night_out",
+    "event": "trophy_lift",
+    "season": "autumn",
+    "hair": "side_tail",
+    "light": "top",
+    "depth": "deep",
+    "color": "vivid",
+    "expr": "proud",
+    "preset": "rail_rear",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "cheerful",
+      "second": "caring"
+    },
+    "reaction": {
+      "id": "cheerful.face.2",
+      "sit": "ev.festive",
+      "lead": "base",
+      "gap": false,
+      "ko": "입이 귀에 걸림 · 어깨 으쓱",
+      "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+      "expr": "playful"
+    },
+    "poseBy": "event"
+  },
+  "file": "beijing-summerpalace_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+  "prompt": "Use the attached image as the reference: the same adult Chinese woman — the personification of Beijing — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Beijing as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Beijing with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: the dressing room behind the stage of an old opera theatre kept two centuries on — racks of real embroidered opera robes with long white flowing sleeves, jewelled headdresses on their stands, pots of face paint and a smart mirror ringed with soft light.\nAround her, as her world makes them: a whirring palm-sized electric fan; a bouquet of real fresh flowers in a clear wrap with a softly glowing band; pink and cyan neon tubes and light strips; a holographic phone screen projected from her wrist.\nEVENT — the picture is about this instant, caught mid-way: she has just won — she is lifting the trophy overhead with both hands under a rain of streamers.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nHair: her hair gathered into a loose low ponytail over one shoulder — same colour and length as the attached image.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: an elf costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — leaf trim, a hooded half-cape and pointed ear tips — in one bright, saturated colour such as cherry red, cobalt blue, sunflower yellow or kelly green; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a clear glass sphere of lake water with a tiny lotus glowing inside it — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — a crowd cheers below her — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-12",
+  "record": "records/beijing-summerpalace/cyberpunk-casual9.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "beijing-summerpalace",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 9,
+    "scenes": {
+      "beijing-summerpalace": {
+        "era": "now",
+        "place": "beijing_opera_backstage",
+        "ofam": "costume",
+        "treeV": 2,
+        "prop": "",
+        "preset": "rail_rear",
+        "use": "",
+        "posture": "lean_rail",
+        "support": "none",
+        "frame": "three_quarter",
+        "body": "back",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "cs_elf_costume_tailored",
+        "expr": "proud",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "color": "vivid",
+        "ostyle": {
+          "pattern": "plain"
+        },
+        "event": "trophy_lift",
+        "time": "night_out",
+        "hair": "side_tail",
+        "light": "top",
+        "depth": "deep",
+        "season": "autumn",
+        "poseBy": "event",
+        "temper": {
+          "base": "cheerful",
+          "second": "caring"
+        },
+        "reaction": {
+          "id": "cheerful.face.2",
+          "sit": "ev.festive",
+          "lead": "base",
+          "gap": false,
+          "ko": "입이 귀에 걸림 · 어깨 으쓱",
+          "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+          "expr": "playful"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "c0ff20cdbbfd722e9569baaa281b406c6651191c1c9a63bcd2fd4f4747c8589b",
+    "png_sha256": "cc55b02c13784cd2f2538318c12ceab7c076ea168c8927b51a66ed991ba56114",
+    "size": [
+      1254,
+      1254
+    ],
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "note": "원본 PNG는 저장소에 올리지 않고 sha256만 남김. 생성된 원본 유지."
+  },
+  "execution": "summerpalace-cyberpunk-70a548",
+  "imported": "2026-12-12",
+  "acceptance": "사용자 세계컷 2번 선택 및 이미지·도감 커밋·main 일반 반영 승인",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "cc55b02c13784cd2f2538318c12ceab7c076ea168c8927b51a66ed991ba56114",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "경극 극장 분장실에서 트로피를 두 손으로 들어 올리는 행동.",
+      "정사각 구도와 양팔 연결 확인.",
+      "기준보다 머리가 길고 땋아져 있음; 일반 자세 방향보다 사건 동작이 우선됨."
+    ],
+    "cause": "기준 이미지와 머리 길이 불일치"
+  }
+}
