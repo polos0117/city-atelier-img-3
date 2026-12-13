@@ -1,0 +1,146 @@
+{
+ "atelier": "city",
+ "card": "paris-louvre",
+ "slot": "casual11",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "paris-louvre_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "time": "past_midnight",
+  "sfree": true,
+  "gfree": "swimwear",
+  "gsitu": "free",
+  "gnot": "sw_drape_wrap_long",
+  "recent": [
+   "a maintenance shed with a long workbench — writes in a notebook with a pen on the table",
+   "the open upper deck of a glass-roofed excursion boat on the river at dusk — standing with one foot up on a step",
+   "a pneumatic-tube post room — standing",
+   "a walk-in closet with open shelves — crouching down low",
+   "an amusement-park snack street of striped stalls selling cotton candy — ties the ribbon of a striped silk balloon on a long ribbon around her wrist",
+   "a street food stall at night under a tarp — standing and leaning her upper body forward toward the camera from the hips",
+   "the wicker basket of a hot-air balloon drifting high above the clouds — standing",
+   "a tiny garret room under the slanted roof — perched on a ledge or edge",
+   "stepping out of a neighbourhood bakery with a warm baguette under her arm — lifts a small storage box onto the shelf above her",
+   "a tiny garret room under the slanted roof — standing",
+   "a summer day on the sandy beach laid out along the river bank in the middle of the city — swimming freestyle at an easy pace",
+   "a second-hand book stall under an awning on a quiet street — standing",
+   "the plaza at the foot of a roller coaster — kneeling on the ground",
+   "a bridal room — glides a slim carved-bone stick of deep-red lip rouge slowly across her lower lip",
+   "a leafy zoo walkway with a low stone wall and a wooden railing — standing",
+   "an aquarium's glass walk-through tunnel with a handrail along the glass — kneeling on the ground",
+   "an archery range of targets on a green field — standing"
+  ],
+  "often": [
+   "pastry",
+   "lantern"
+  ],
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "wary"
+  }
+ },
+ "file": "paris-louvre_fantasy_kr_drawn_rim_dewy_r2_f_casual11.webp",
+ "prompt": "Use the attached image as the reference: the same adult French woman — the personification of Paris — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Paris as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from her city — its food, festivals, transport, landmarks, weather and neighbourhood life — and her own traits, and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a maintenance shed with a long workbench — writes in a notebook with a pen on the table; the open upper deck of a glass-roofed excursion boat on the river at dusk — standing with one foot up on a step; a pneumatic-tube post room — standing; a walk-in closet with open shelves — crouching down low; an amusement-park snack street of striped stalls selling cotton candy — ties the ribbon of a striped silk balloon on a long ribbon around her wrist; a street food stall at night under a tarp — standing and leaning her upper body forward toward the camera from the hips; the wicker basket of a hot-air balloon drifting high above the clouds — standing; a tiny garret room under the slanted roof — perched on a ledge or edge; stepping out of a neighbourhood bakery with a warm baguette under her arm — lifts a small storage box onto the shelf above her; a tiny garret room under the slanted roof — standing; a summer day on the sandy beach laid out along the river bank in the middle of the city — swimming freestyle at an easy pace; a second-hand book stall under an awning on a quiet street — standing; the plaza at the foot of a roller coaster — kneeling on the ground; a bridal room — glides a slim carved-bone stick of deep-red lip rouge slowly across her lower lip; a leafy zoo walkway with a low stone wall and a wooden railing — standing; an aquarium's glass walk-through tunnel with a handrail along the glass — kneeling on the ground; an archery range of targets on a green field — standing.\nUsed often lately in this atelier — pick something else: cakes and pastries, lanterns.\nTemperament: haughty, with a streak of wary — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nPlace: …\nActivity: …\nPose: …\nFraming: …\nOutfit family (required): swimwear — any swimwear outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nNot the same outfit as the one already in this set: a one-piece swimsuit with long fabric ties wrapped twice around the waist and knotted at the back.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nTime of day (fixed): past midnight — the last lamps still burning and the streets nearly empty — set your scene at this time.\nOutfit: …, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small crystal pyramid glowing from within — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-13",
+ "record": "records/paris-louvre/fantasy-casual11.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "paris-louvre",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 11,
+  "scenes": {
+   "paris-louvre": {
+    "treeV": 2,
+    "sfree": true,
+    "gfree": "swimwear",
+    "gnot": "sw_drape_wrap_long",
+    "gsitu": "free",
+    "recent": [
+     "a maintenance shed with a long workbench — writes in a notebook with a pen on the table",
+     "the open upper deck of a glass-roofed excursion boat on the river at dusk — standing with one foot up on a step",
+     "a pneumatic-tube post room — standing",
+     "a walk-in closet with open shelves — crouching down low",
+     "an amusement-park snack street of striped stalls selling cotton candy — ties the ribbon of a striped silk balloon on a long ribbon around her wrist",
+     "a street food stall at night under a tarp — standing and leaning her upper body forward toward the camera from the hips",
+     "the wicker basket of a hot-air balloon drifting high above the clouds — standing",
+     "a tiny garret room under the slanted roof — perched on a ledge or edge",
+     "stepping out of a neighbourhood bakery with a warm baguette under her arm — lifts a small storage box onto the shelf above her",
+     "a tiny garret room under the slanted roof — standing",
+     "a summer day on the sandy beach laid out along the river bank in the middle of the city — swimming freestyle at an easy pace",
+     "a second-hand book stall under an awning on a quiet street — standing",
+     "the plaza at the foot of a roller coaster — kneeling on the ground",
+     "a bridal room — glides a slim carved-bone stick of deep-red lip rouge slowly across her lower lip",
+     "a leafy zoo walkway with a low stone wall and a wooden railing — standing",
+     "an aquarium's glass walk-through tunnel with a handrail along the glass — kneeling on the ground",
+     "an archery range of targets on a green field — standing"
+    ],
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "often": [
+     "pastry",
+     "lantern"
+    ],
+    "time": "past_midnight",
+    "temper": {
+     "base": "haughty",
+     "second": "wary"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen.imagegen",
+  "endpoint": "images/edits",
+  "ref_sha256": "3588fb5147fb2ac652abd3f0fd7fa2c2844be0b974ca029fad13c09715cd8218",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "d424a1b9f7120ca14728682ae4781bce738d15820ba9f5a4ba34878377309084",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "retries": [],
+  "free_prompt": "Use the attached image as the reference: the same adult French woman — the personification of Paris — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Paris as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from her city — its food, festivals, transport, landmarks, weather and neighbourhood life — and her own traits, and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a maintenance shed with a long workbench — writes in a notebook with a pen on the table; the open upper deck of a glass-roofed excursion boat on the river at dusk — standing with one foot up on a step; a pneumatic-tube post room — standing; a walk-in closet with open shelves — crouching down low; an amusement-park snack street of striped stalls selling cotton candy — ties the ribbon of a striped silk balloon on a long ribbon around her wrist; a street food stall at night under a tarp — standing and leaning her upper body forward toward the camera from the hips; the wicker basket of a hot-air balloon drifting high above the clouds — standing; a tiny garret room under the slanted roof — perched on a ledge or edge; stepping out of a neighbourhood bakery with a warm baguette under her arm — lifts a small storage box onto the shelf above her; a tiny garret room under the slanted roof — standing; a summer day on the sandy beach laid out along the river bank in the middle of the city — swimming freestyle at an easy pace; a second-hand book stall under an awning on a quiet street — standing; the plaza at the foot of a roller coaster — kneeling on the ground; a bridal room — glides a slim carved-bone stick of deep-red lip rouge slowly across her lower lip; a leafy zoo walkway with a low stone wall and a wooden railing — standing; an aquarium's glass walk-through tunnel with a handrail along the glass — kneeling on the ground; an archery range of targets on a green field — standing.\nUsed often lately in this atelier — pick something else: cakes and pastries, lanterns.\nTemperament: haughty, with a streak of wary — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nPlace: a quiet vaulted limestone bathing pavilion in fantasy Paris after midnight, with a shallow warm pool, carved pale-wood benches and drifting flower petals, the last oil lamps dim behind translucent steam.\nActivity: she settles onto the dry stone pool edge just as a warm updraft parts the dense steam, briefly revealing the elaborate open side-lacing and hip cutouts of her bathing outfit; she pulls her chin back and draws her shoulders together with haughty, wary surprise.\nPose: seated upright on the dry stone ledge with both knees bent and both legs together on the dry ledge in front of her; her right arm descends visibly from the right shoulder to a flat palm supporting her on the stone; her left arm bends from the left shoulder to catch the loose pleated hip panel; one head, two arms, two legs, both hands plainly readable.\nFraming: vertical full seated figure, front three-quarter view at eye level, showing the whole body and both feet on dry stone, the parting steam framing the figure without obscuring the hands.\nOutfit family (required): swimwear — any swimwear outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nNot the same outfit as the one already in this set: a one-piece swimsuit with long fabric ties wrapped twice around the waist and knotted at the back.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nTime of day (fixed): past midnight — the last lamps still burning and the streets nearly empty — set your scene at this time.\nOutfit: a two-piece bathing ensemble of opaque royal-blue silk swim panels, a structured V-neck halter top and high-waisted cream-edged bottoms with decorative open side-lacing, plus two short detachable fan-pleated hip panels; no long wrap ties, no nudity, a small crystal-pyramid charm on the waist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small crystal pyramid glowing from within — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "free_design": "FREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from her city — its food, festivals, transport, landmarks, weather and neighbourhood life — and her own traits, and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a maintenance shed with a long workbench — writes in a notebook with a pen on the table; the open upper deck of a glass-roofed excursion boat on the river at dusk — standing with one foot up on a step; a pneumatic-tube post room — standing; a walk-in closet with open shelves — crouching down low; an amusement-park snack street of striped stalls selling cotton candy — ties the ribbon of a striped silk balloon on a long ribbon around her wrist; a street food stall at night under a tarp — standing and leaning her upper body forward toward the camera from the hips; the wicker basket of a hot-air balloon drifting high above the clouds — standing; a tiny garret room under the slanted roof — perched on a ledge or edge; stepping out of a neighbourhood bakery with a warm baguette under her arm — lifts a small storage box onto the shelf above her; a tiny garret room under the slanted roof — standing; a summer day on the sandy beach laid out along the river bank in the middle of the city — swimming freestyle at an easy pace; a second-hand book stall under an awning on a quiet street — standing; the plaza at the foot of a roller coaster — kneeling on the ground; a bridal room — glides a slim carved-bone stick of deep-red lip rouge slowly across her lower lip; a leafy zoo walkway with a low stone wall and a wooden railing — standing; an aquarium's glass walk-through tunnel with a handrail along the glass — kneeling on the ground; an archery range of targets on a green field — standing.\nUsed often lately in this atelier — pick something else: cakes and pastries, lanterns.\nTemperament: haughty, with a streak of wary — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nPlace: a quiet vaulted limestone bathing pavilion in fantasy Paris after midnight, with a shallow warm pool, carved pale-wood benches and drifting flower petals, the last oil lamps dim behind translucent steam.\nActivity: she settles onto the dry stone pool edge just as a warm updraft parts the dense steam, briefly revealing the elaborate open side-lacing and hip cutouts of her bathing outfit; she pulls her chin back and draws her shoulders together with haughty, wary surprise.\nPose: seated upright on the dry stone ledge with both knees bent and both legs together on the dry ledge in front of her; her right arm descends visibly from the right shoulder to a flat palm supporting her on the stone; her left arm bends from the left shoulder to catch the loose pleated hip panel; one head, two arms, two legs, both hands plainly readable.\nFraming: vertical full seated figure, front three-quarter view at eye level, showing the whole body and both feet on dry stone, the parting steam framing the figure without obscuring the hands.\nOutfit family (required): swimwear — any swimwear outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nNot the same outfit as the one already in this set: a one-piece swimsuit with long fabric ties wrapped twice around the waist and knotted at the back.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nTime of day (fixed): past midnight — the last lamps still burning and the streets nearly empty — set your scene at this time.\nOutfit: a two-piece bathing ensemble of opaque royal-blue silk swim panels, a structured V-neck halter top and high-waisted cream-edged bottoms with decorative open side-lacing, plus two short detachable fan-pleated hip panels; no long wrap ties, no nudity, a small crystal-pyramid charm on the waist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\n"
+ },
+ "execution": "louvre-fantasy-af40b2",
+ "imported": "2026-12-13",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "d424a1b9f7120ca14728682ae4781bce738d15820ba9f5a4ba34878377309084",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult French woman, wine-red hair and violet eyes maintained; no visible logo, watermark or frame border.",
+   "Seated bathing figure, both arms and hands readable, both legs and feet visible.",
+   "Feet hang over the ledge rather than resting on dry stone in front; cutout bathing design differs from the exact panel specification.",
+   "Rendering retains stronger glossy highlights than the requested painterly face."
+  ],
+  "cause": "Generated costume/action or glossy face differs from its precise prompt; recorded without regeneration."
+ },
+ "acceptance": "User authorized upload after AI review; selected world sheet number 1."
+}

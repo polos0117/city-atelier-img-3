@@ -1,0 +1,172 @@
+{
+ "atelier": "city",
+ "card": "paris-louvre",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "paris-louvre_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "leather",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "paris_boulangerie",
+  "ofam": "workwear",
+  "item": "ww_coverall",
+  "posture": "reach_up",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "low",
+  "right": "",
+  "left": "",
+  "use": "",
+  "kind": "both",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "commute_am",
+  "event": "fam_of_sheet_slide",
+  "season": "winter",
+  "color": "pattern",
+  "denier": "d40",
+  "lifeMust": true,
+  "expr": "focused",
+  "preset": "hang_line",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "haughty.ev.mishap",
+   "sit": "ev.mishap",
+   "lead": "base",
+   "gap": false,
+   "ko": "꼿꼿이 턱 들고 모른 척",
+   "en": "she has drawn herself up perfectly straight with her chin high and her body turned aside, as if nothing happened",
+   "expr": "cold_smile"
+  },
+  "poseBy": "event",
+  "wdet": true
+ },
+ "file": "paris-louvre_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult French woman — the personification of Paris — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Paris as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: the doorway of a little stone bakehouse of the capital at first light — a wood-fired oven glowing inside, long golden loaves stacked in wicker baskets in the window and the warm smell of bread spilling into the cobbled street.\nAround her, as her world makes them: a long golden loaf of crusty bread wrapped in a linen cloth; a few silver and gold coins; a woven willow basket; lantern-orbs of soft magical light floating overhead.\nEVENT — the picture is about this instant, caught mid-way: the top sheet has just slid off the stack of papers in her arms — she is pinning it against her hip with one elbow, the rest of the stack tilting.\nSeason: winter — cold, grey days just above freezing, bare trees and a light frost in the morning.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; morning light slanting through the window across the floor.\nOutfit: fitted work coveralls with the sleeves tied at the waist over a tank top — in a clear pattern such as a floral print, bold stripes, gingham or plaid, in two or three cheerful colours; the outfit colour reads clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 40-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 25-denier nylon; shorts, skirts, leather and other heavy materials stay opaque; styled with supple matte leather, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has drawn herself up perfectly straight with her chin high and her body turned aside, as if nothing happened, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera slightly below, looking up at her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small crystal pyramid glowing from within — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-13",
+ "record": "records/paris-louvre/fantasy-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "paris-louvre",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "paris-louvre": {
+    "era": "now",
+    "place": "paris_boulangerie",
+    "ofam": "workwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "hang_line",
+    "use": "",
+    "kind": "both",
+    "posture": "reach_up",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "low",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "ww_coverall",
+    "expr": "focused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "lifeMust": true,
+    "wdet": true,
+    "color": "pattern",
+    "denier": "d40",
+    "ostyle": {
+     "material": "leather",
+     "pattern": "plain"
+    },
+    "event": "fam_of_sheet_slide",
+    "time": "commute_am",
+    "season": "winter",
+    "turn": "",
+    "poseBy": "event",
+    "temper": {
+     "base": "haughty",
+     "second": "wary"
+    },
+    "reaction": {
+     "id": "haughty.ev.mishap",
+     "sit": "ev.mishap",
+     "lead": "base",
+     "gap": false,
+     "ko": "꼿꼿이 턱 들고 모른 척",
+     "en": "she has drawn herself up perfectly straight with her chin high and her body turned aside, as if nothing happened",
+     "expr": "cold_smile"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen.imagegen",
+  "endpoint": "images/edits",
+  "ref_sha256": "3588fb5147fb2ac652abd3f0fd7fa2c2844be0b974ca029fad13c09715cd8218",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "eff205f9a866a048d3454190f6e53a36e6a9d3040a6bafca35db6e14f49e11c1",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "retries": []
+ },
+ "execution": "louvre-fantasy-af40b2",
+ "imported": "2026-12-13",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "eff205f9a866a048d3454190f6e53a36e6a9d3040a6bafca35db6e14f49e11c1",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult French woman, wine-red hair and violet eyes maintained; no visible logo, watermark or frame border.",
+   "Winter bakery scene, slipping sheet visible; two arms with hands readable.",
+   "Event action is reduced to carrying papers rather than catching the slipping top sheet; outfit differs from tied work coverall.",
+   "Rendering retains stronger glossy highlights than the requested painterly face."
+  ],
+  "cause": "Generated costume/action or glossy face differs from its precise prompt; recorded without regeneration."
+ },
+ "acceptance": "User authorized upload after AI review; selected world sheet number 1."
+}
