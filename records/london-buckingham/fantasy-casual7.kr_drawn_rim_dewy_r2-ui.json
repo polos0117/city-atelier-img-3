@@ -1,0 +1,163 @@
+{
+ "atelier": "city",
+ "card": "london-buckingham",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "london-buckingham_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "fit": "tailored",
+   "acc": "belt",
+   "pattern": "dot"
+  },
+  "era": "now",
+  "place": "london_lock_market",
+  "ofam": "retro",
+  "item": "pinup_swimsuit",
+  "posture": "lean_in",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "commute_pm",
+  "season": "autumn",
+  "light": "dappled",
+  "view": "foreground",
+  "color": "metallic",
+  "shade": "liquid_silver",
+  "expr": "proud",
+  "preset": "lean_in_high",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "elegant"
+  },
+  "reaction": {
+   "id": "elegant.face.1",
+   "sit": "camera",
+   "lead": "second",
+   "gap": false,
+   "ko": "속눈썹 내리고 품위 있는 웃음",
+   "en": "she lowers her lashes with a refined little smile, her chin tipped at a graceful angle",
+   "expr": "soft_smile"
+  }
+ },
+ "file": "london-buckingham_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+ "prompt": "Use the attached image as the reference: the same adult British woman — the personification of London — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in London as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a crowded market by an old lock on the canal of the capital — stalls of hand-dyed clothes, trinkets, old books and sizzling food under colourful awnings and lanterns, canal barges moored below.\nAround her, as her world makes them: a warm flatbread wrapped around spiced meat in a twist of waxed cloth; an embroidered silk pouch on a braided cord; a few silver and gold coins; a woven willow basket.\nSeason: autumn — cooler, changeable days and the park trees turning gold.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a 1950s high-waisted pin-up swimsuit — in liquid silver metallic with small scattered polka dots in a lighter tone; the outfit colour reads clearly at first glance; styled with a close, neatly tailored fit and a slim leather belt at the waist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: standing and leaning her upper body forward toward the camera from the hips, her back gently arched and her shoulders lowered toward the viewer, as if leaning in close.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nREACTION: she lowers her lashes with a refined little smile, her chin tipped at a graceful angle. Her face shape and features stay exactly as in the attached image.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a gilded court wand tipped with a single crystal drop like a chandelier pendant — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-14",
+ "record": "records/london-buckingham/fantasy-casual7.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "london-buckingham",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 7,
+  "scenes": {
+   "london-buckingham": {
+    "era": "now",
+    "place": "london_lock_market",
+    "ofam": "retro",
+    "treeV": 2,
+    "prop": "",
+    "preset": "lean_in_high",
+    "use": "",
+    "posture": "lean_in",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "high",
+    "right": "natural",
+    "left": "natural",
+    "legs": "",
+    "gaze": "camera",
+    "item": "pinup_swimsuit",
+    "expr": "proud",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "metallic",
+    "shade": "liquid_silver",
+    "ostyle": {
+     "fit": "tailored",
+     "acc": "belt",
+     "pattern": "dot"
+    },
+    "time": "commute_pm",
+    "light": "dappled",
+    "view": "foreground",
+    "season": "autumn",
+    "turn": "front",
+    "temper": {
+     "base": "gentle",
+     "second": "elegant"
+    },
+    "reaction": {
+     "id": "elegant.face.1",
+     "sit": "camera",
+     "lead": "second",
+     "gap": false,
+     "ko": "속눈썹 내리고 품위 있는 웃음",
+     "en": "she lowers her lashes with a refined little smile, her chin tipped at a graceful angle",
+     "expr": "soft_smile"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "49bf8fe78ce994574f521c64bb57d5a8858a844c0bbc5c0016c705e6cc295bb3",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "fb6f8d003e5529ca774cfc0b81129fb3d0439d5064968e09693e3e3a57b4e5b6",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "retries": []
+ },
+ "execution": "city-buckingham-fantasy-48e501",
+ "imported": "2026-12-15",
+ "acceptance": "사용자 2번 선택 후 추가 확인 없이 일상컷 생성 및 main 일반 반영 승인",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "fb6f8d003e5529ca774cfc0b81129fb3d0439d5064968e09693e3e3a57b4e5b6",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "시장 운하에서 상체를 숙인 포즈와 도트 수영복 반영"
+  ],
+  "cause": ""
+ }
+}

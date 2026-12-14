@@ -1,0 +1,168 @@
+{
+ "atelier": "city",
+ "card": "london-buckingham",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "london-buckingham_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "square_glasses",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "london_canal_boat",
+  "ofam": "everyday",
+  "item": "fur_coat_mini",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "midday",
+  "event": "c_london_lock_beam",
+  "season": "spring",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "pop",
+  "shade": "camel_burgundy",
+  "expr": "focused",
+  "preset": "stand_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "elegant"
+  },
+  "reaction": {
+   "id": "elegant.ev",
+   "sit": "ev.challenge",
+   "lead": "second",
+   "gap": false,
+   "ko": "흐트러짐 없는 자세",
+   "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+   "expr": "calm"
+  },
+  "poseBy": "event"
+ },
+ "file": "london-buckingham_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference: the same adult British woman — the personification of London — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in London as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: the deck of a long, narrow canal barge moored in a willow-hung basin where three waterways meet — its sides painted with roses and little castles, pots of flowers and herbs on the cabin roof and a wisp of woodsmoke from the stove pipe.\nAround her, as her world makes them: a bouquet of fresh flowers with softly glowing petals tied with a silk ribbon; a pewter cup; a leather-bound book with gilt edges; lantern-orbs of soft magical light floating overhead.\nEVENT — the picture is about this instant, caught mid-way: she is leaning her whole weight back against the long black-and-white beam of the canal lock gate, heels dug in, pushing it open while the narrowboat waits.\nSeason: spring — mild days and fresh green leaves in the parks and garden squares.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nOutfit: a short faux-fur coat open over a fitted mini dress — mostly camel with one burgundy piece or trim; the single accent piece stands out clearly at first glance; styled with black square-framed glasses, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a gilded court wand tipped with a single crystal drop like a chandelier pendant — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the boat crew cheers her on from the deck — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-14",
+ "record": "records/london-buckingham/fantasy-casual8.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "london-buckingham",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 8,
+  "scenes": {
+   "london-buckingham": {
+    "era": "now",
+    "place": "london_canal_boat",
+    "ofam": "everyday",
+    "treeV": 2,
+    "prop": "",
+    "preset": "stand_use",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "fur_coat_mini",
+    "expr": "focused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "pop",
+    "shade": "camel_burgundy",
+    "ostyle": {
+     "acc": "square_glasses",
+     "pattern": "plain"
+    },
+    "event": "c_london_lock_beam",
+    "time": "midday",
+    "depth": "deep",
+    "view": "foreground",
+    "season": "spring",
+    "turn": "",
+    "poseBy": "event",
+    "temper": {
+     "base": "gentle",
+     "second": "elegant"
+    },
+    "reaction": {
+     "id": "elegant.ev",
+     "sit": "ev.challenge",
+     "lead": "second",
+     "gap": false,
+     "ko": "흐트러짐 없는 자세",
+     "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+     "expr": "calm"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "49bf8fe78ce994574f521c64bb57d5a8858a844c0bbc5c0016c705e6cc295bb3",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "188af381e2cf48ae5c16af0fffdbed60a06e817953923ab5391ea2a58bea4d52",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "retries": []
+ },
+ "execution": "city-buckingham-fantasy-48e501",
+ "imported": "2026-12-15",
+ "acceptance": "사용자 2번 선택 후 추가 확인 없이 일상컷 생성 및 main 일반 반영 승인",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "188af381e2cf48ae5c16af0fffdbed60a06e817953923ab5391ea2a58bea4d52",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "운하 갑문 팔을 여는 장면",
+   "등으로 밀기 대신 손으로 밀고 있음"
+  ],
+  "cause": "사건 행동 ↔ 미는 부위 차이"
+ }
+}

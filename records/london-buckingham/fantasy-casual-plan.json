@@ -1,0 +1,563 @@
+{
+ "card": "london-buckingham",
+ "world": "fantasy",
+ "seed": 481502,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:london_park_deckchairs · lingerie · swimwear · roleplay · cosplay:dc_justice_league/General Zod/formal · situ:wind · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "london_park_deckchairs",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "apres_ski_set",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "wcol": true,
+   "denier": "d40",
+   "ostyle": {},
+   "event": "qt_strand_tuck",
+   "time": "commute_pm",
+   "season": "summer",
+   "cityWeather": "shower",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "bath_changing",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "crossed_wall",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "arms_crossed",
+   "left": "arms_crossed",
+   "legs": "",
+   "gaze": "camera",
+   "item": "knit_lingerie",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "wear": "off_shoulder",
+    "layer": "boyfriend_shirt",
+    "acc": "hair_clip"
+   },
+   "time": "midday",
+   "depth": "flat",
+   "season": "autumn",
+   "turn": "right",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "gentle.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "오랜 벗 보듯 렌즈를",
+    "en": "she gives the lens a soft, fond look with her head inclined, as if greeting an old friend",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "isle_edge",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "dress_top_on",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "top_on",
+   "left": "top_on",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_scoopback_onepiece",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {},
+   "time": "night_out",
+   "view": "foreground",
+   "season": "spring",
+   "turn": "right",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "potion_lab",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_lean_use",
+   "use": "spellbook_read",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "",
+   "item": "rp_ceremonial_instructor_sculpt",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wdet": true,
+   "ostyle": {
+    "layer": "stockings_garter",
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "light": "low_warm",
+   "season": "winter",
+   "turn": "left",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "gentle.familiar.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 둥글게 숙여 감쌈",
+    "en": "she bends tenderly over her own things, her shoulders rounded and her head tilted close to them",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "photo_studio",
+   "ofam": "game_cosplay",
+   "item": "gc_formal__column_gown",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_lookback",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "feet_up",
+   "gaze": "camera",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "dc_justice_league",
+    "character": "General Zod",
+    "cut": "formal",
+    "round": 1,
+    "outfit": {
+     "key": "gc_formal__column_gown",
+     "design": "evening.column_gown",
+     "ko": "칼럼 가운",
+     "en": "a backless column gown",
+     "features": [
+      "act_evening",
+      "act_train",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "column_gown"
+     }
+    }
+   },
+   "time": "commute_am",
+   "light": "top",
+   "depth": "deep",
+   "season": "winter",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "gentle.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+    "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "gymnastics_hall",
+   "ofam": "active",
+   "item": "rhythmic_leotard",
+   "treeV": 2,
+   "prop": "",
+   "preset": "gym_beam_full",
+   "use": "",
+   "posture": "gym_beam",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "wcol": true,
+   "ostyle": {},
+   "event": "sp_gym_ribbon_tangle",
+   "time": "past_midnight",
+   "light": "side",
+   "depth": "deep",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "london_lock_market",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pinup_swimsuit",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "metallic",
+   "shade": "liquid_silver",
+   "ostyle": {
+    "fit": "tailored",
+    "acc": "belt",
+    "pattern": "dot"
+   },
+   "time": "commute_pm",
+   "light": "dappled",
+   "view": "foreground",
+   "season": "autumn",
+   "turn": "front",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.face.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "속눈썹 내리고 품위 있는 웃음",
+    "en": "she lowers her lashes with a refined little smile, her chin tipped at a graceful angle",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "london_canal_boat",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "fur_coat_mini",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "camel_burgundy",
+   "ostyle": {
+    "acc": "square_glasses",
+    "pattern": "plain"
+   },
+   "event": "c_london_lock_beam",
+   "time": "midday",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "london_south_bank_walk",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_high_3q",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "down",
+   "legs": "",
+   "gaze": "camera",
+   "item": "steampunk",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wdet": true,
+   "color": "block",
+   "shade": "block_tangerine",
+   "ostyle": {
+    "fit": "cropped",
+    "acc": "hair_ribbon",
+    "placement": "contrast_trim"
+   },
+   "situ": "wind",
+   "time": "night_out",
+   "view": "foreground",
+   "season": "winter",
+   "turn": "front",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "lounging in a striped canvas deckchair on the grass by the park lake on a sunny afternoon — tips up the front brim of a wide-brimmed woven straw hat tied with a faded ribbon on her head with one fingertip to look out from under it",
+    "a bath-house changing room of wooden lockers — standing",
+    "the grassy edge of a floating island high in the sky — perched on a ledge or edge",
+    "an alchemist's potion workshop — reads a glowing spellbook with drifting rune light held open in both hands",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — lying on her front",
+    "an acrobats' hall — balanced on the balance beam in an arabesque",
+    "a crowded canal-side market by an old lock — standing and leaning her upper body forward toward the camera from the hips",
+    "the deck of a long — raises a brass-bound memory glass that keeps a captured image to her eye to take a photo",
+    "a walk along the riverside promenade on the south bank — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "past_midnight",
+   "evkind": "seasonal",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_ceremonial_instructor_sculpt",
+   "gsitu": "free",
+   "recent": [
+    "lounging in a striped canvas deckchair on the grass by the park lake on a sunny afternoon — tips up the front brim of a wide-brimmed woven straw hat tied with a faded ribbon on her head with one fingertip to look out from under it",
+    "a bath-house changing room of wooden lockers — standing",
+    "the grassy edge of a floating island high in the sky — perched on a ledge or edge",
+    "an alchemist's potion workshop — reads a glowing spellbook with drifting rune light held open in both hands",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — lying on her front",
+    "an acrobats' hall — balanced on the balance beam in an arabesque",
+    "a crowded canal-side market by an old lock — standing and leaning her upper body forward toward the camera from the hips",
+    "the deck of a long — raises a brass-bound memory glass that keeps a captured image to her eye to take a photo",
+    "a walk along the riverside promenade on the south bank — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "dawn",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   }
+  }
+ ]
+}
