@@ -1,0 +1,150 @@
+{
+  "atelier": "city",
+  "card": "istanbul-grandbazaar",
+  "slot": "casual9",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "istanbul-grandbazaar_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "acc": "round_glasses",
+      "pattern": "check"
+    },
+    "era": "now",
+    "place": "istanbul_istiklal_tram",
+    "ofam": "subculture",
+    "item": "rock_leather",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "rear_3q",
+    "head": "over_shoulder",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "time": "commute_pm",
+    "event": "c_istanbul_tram_part",
+    "season": "autumn",
+    "light": "dappled",
+    "color": "twotone",
+    "shade": "cobalt_lemon",
+    "denier": "d80",
+    "expr": "",
+    "preset": "curtain_open_waist",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "temper": {
+      "base": "bold",
+      "second": "defiant"
+    },
+    "reaction": null,
+    "poseBy": "event"
+  },
+  "file": "istanbul-grandbazaar_steampunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+  "prompt": "Use the attached image as the reference: the same adult Turkish woman — the personification of Istanbul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Istanbul as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a small electric tram of the early 1900s rolling down a long, crowded pedestrian avenue — polished wooden benches, brass hand-rails, the conductor's bell, and grand stone and wrought-iron shopfronts sliding past the open windows.\nAround her, as her world makes them: a punched cardboard tram ticket; a brass pocket watch on a chain; a black waxed-canvas umbrella on a brass-ribbed frame; a cloth-bound book with brass corner guards.\nEVENT — the picture is about this instant, caught mid-way: the old red tram has just rung its bell and is creeping up right behind her through the crowded street — she is stepping aside with a hand raised, the crowd parting around it.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; low gold light through the window, long warm stripes across the walls.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: rock — a leather mini skirt, a cropped vest and a choker — in two clearly contrasting colours, cobalt blue and lemon yellow with a subtle tonal check, each on its own piece or panel; both colours read clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 80-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 60-denier nylon; shorts, skirts, leather and other heavy materials stay opaque; styled with thin round wire-rimmed glasses, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small polished brass auction gavel with a turquoise-inlaid head — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the crowd flows aside like water — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "date": "2026-12-16",
+  "record": "records/istanbul-grandbazaar/steampunk-casual9.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "istanbul-grandbazaar",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 9,
+    "scenes": {
+      "istanbul-grandbazaar": {
+        "era": "now",
+        "place": "istanbul_istiklal_tram",
+        "ofam": "subculture",
+        "treeV": 2,
+        "prop": "",
+        "preset": "curtain_open_waist",
+        "use": "",
+        "posture": "stand",
+        "support": "none",
+        "frame": "environmental",
+        "body": "rear_3q",
+        "head": "over_shoulder",
+        "camera": "eye",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "rock_leather",
+        "expr": "",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "3:2",
+        "unlocked": [],
+        "color": "twotone",
+        "shade": "cobalt_lemon",
+        "denier": "d80",
+        "ostyle": {
+          "acc": "round_glasses",
+          "pattern": "check"
+        },
+        "event": "c_istanbul_tram_part",
+        "time": "commute_pm",
+        "light": "dappled",
+        "season": "autumn",
+        "poseBy": "event",
+        "temper": {
+          "base": "bold",
+          "second": "defiant"
+        },
+        "reaction": null,
+        "reactionWhy": "rate"
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen (GPT 세션)",
+    "endpoint": "images/edits",
+    "ref_sha256": "aaf3a2c907ba77978cec64d21d1671233319008e64a00502253cc2c6145114f8",
+    "size": [
+      1536,
+      1024
+    ],
+    "png_sha256": "cadd9bd564c5e30930ec0cf3448a899e18fc70a1529d624f735c80581d53a01d",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "submitted_prompt": "Use the attached image as the reference: the same adult Turkish woman — the personification of Istanbul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Istanbul as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a small electric tram of the early 1900s rolling down a long, crowded pedestrian avenue — polished wooden benches, brass hand-rails, the conductor's bell, and grand stone and wrought-iron shopfronts sliding past the open windows.\nAround her, as her world makes them: a punched cardboard tram ticket; a brass pocket watch on a chain; a black waxed-canvas umbrella on a brass-ribbed frame; a cloth-bound book with brass corner guards.\nEVENT — the picture is about this instant, caught mid-way: the old red tram has just rung its bell and is creeping up right behind her through the crowded street — she is stepping aside with a hand raised, the crowd parting around it.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; low gold light through the window, long warm stripes across the walls.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: rock — a leather mini skirt, a cropped vest and a choker — in two clearly contrasting colours, cobalt blue and lemon yellow with a subtle tonal check, each on its own piece or panel; both colours read clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 80-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 60-denier nylon; shorts, skirts, leather and other heavy materials stay opaque; styled with thin round wire-rimmed glasses, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small polished brass auction gavel with a turquoise-inlaid head — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the crowd flows aside like water — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC."
+  },
+  "execution": "city-grandbazaar-steampunk-3706426",
+  "imported": "2026-12-17",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "cadd9bd564c5e30930ec0cf3448a899e18fc70a1529d624f735c80581d53a01d",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "참고 그림의 성인 여성 얼굴·청동색 머리·체형을 이어감.",
+      "주인공의 팔·다리 수와 연결에 뚜렷한 이상 없음. 소품에 가린 손가락은 완전 계수 어려움.",
+      "세계컷의 장신구와 카펫 무늬가 일부 컷에서 작은 악센트보다 강하게 이어짐.",
+      "얼굴 마감이 매끈하고 광택이 있으며 붓결이 약함.",
+      "전차 앞 군중 사이에서 손바닥을 내미는 인물 사건."
+    ],
+    "cause": "참고 그림 정체성 유지가 Leave behind 및 Style의 얼굴 무광·붓결 지시보다 강하게 반영됨. 세부 계획 차이는 observations에 기록."
+  },
+  "acceptance": "사용자 선택 3 및 캐릭터 완료 후 커밋·main 일반 반영 승인"
+}

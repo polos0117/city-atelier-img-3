@@ -1,0 +1,163 @@
+{
+  "atelier": "city",
+  "card": "istanbul-grandbazaar",
+  "slot": "casual6",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "istanbul-grandbazaar_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "wear": "layer_peek",
+      "acc": "hair_ribbon",
+      "pattern": "plain",
+      "placement": "contrast_trim"
+    },
+    "era": "now",
+    "place": "pottery_studio",
+    "ofam": "streetwear",
+    "item": "sw_varsity",
+    "posture": "ladder_climb",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "high",
+    "right": "ladder_hold",
+    "left": "natural",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "turn": "right",
+    "time": "commute_am",
+    "season": "summer",
+    "spot": "left_third",
+    "depth": "layered",
+    "denier": "d40",
+    "expr": "curious",
+    "preset": "ladder_look_waist",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "bold",
+      "second": "defiant"
+    },
+    "reaction": {
+      "id": "bold.camera.4+defiant.accent",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "고개 살짝 젖히고 거만한 웃음 · 허리에 손 · 팔꿈치 툭",
+      "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back; her left hand is cocked on her hip, the elbow jutting out",
+      "expr": "smug"
+    }
+  },
+  "file": "istanbul-grandbazaar_steampunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+  "prompt": "Use the attached image as the reference: the same adult Turkish woman — the personification of Istanbul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Istanbul as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a bright pottery studio — a brass treadle potter's wheel with a low stool, a clay-dusted worktable, tall shelves of drying bowls and a tall paned window of daylight\nSeason: summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; morning light slanting through the window across the floor.\nOutfit: a cropped varsity jacket with plain patches over a ribbed tank and a denim mini skirt; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 40-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 25-denier nylon; shorts, skirts, leather and other heavy materials stay opaque; styled with an inner layer peeking out at the hem and cuffs and a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: standing two rungs up a short step ladder set against the high shelves, one foot on a higher rung, her weight leaning in toward them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand grips the ladder rail at shoulder height — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back; her left hand is cocked on her hip, the elbow jutting out. Her left arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small polished brass auction gavel with a turquoise-inlaid head — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "date": "2026-12-16",
+  "record": "records/istanbul-grandbazaar/steampunk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "istanbul-grandbazaar",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 6,
+    "scenes": {
+      "istanbul-grandbazaar": {
+        "era": "now",
+        "place": "pottery_studio",
+        "ofam": "streetwear",
+        "treeV": 2,
+        "prop": "",
+        "preset": "ladder_look_waist",
+        "use": "",
+        "posture": "ladder_climb",
+        "support": "none",
+        "frame": "waist_up",
+        "body": "front_3q",
+        "head": "tilt",
+        "camera": "high",
+        "right": "ladder_hold",
+        "left": "natural",
+        "legs": "",
+        "gaze": "camera",
+        "item": "sw_varsity",
+        "expr": "curious",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "denier": "d40",
+        "ostyle": {
+          "wear": "layer_peek",
+          "acc": "hair_ribbon",
+          "pattern": "plain",
+          "placement": "contrast_trim"
+        },
+        "time": "commute_am",
+        "spot": "left_third",
+        "depth": "layered",
+        "season": "summer",
+        "turn": "right",
+        "temper": {
+          "base": "bold",
+          "second": "defiant"
+        },
+        "reaction": {
+          "id": "bold.camera.4+defiant.accent",
+          "sit": "camera",
+          "lead": "base",
+          "gap": false,
+          "ko": "고개 살짝 젖히고 거만한 웃음 · 허리에 손 · 팔꿈치 툭",
+          "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back; her left hand is cocked on her hip, the elbow jutting out",
+          "expr": "smug"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen (GPT 세션)",
+    "endpoint": "images/edits",
+    "ref_sha256": "aaf3a2c907ba77978cec64d21d1671233319008e64a00502253cc2c6145114f8",
+    "size": [
+      1254,
+      1254
+    ],
+    "png_sha256": "8c6c4a2cd37832c6280d5ed3b2d21af9926e25e08461695d1401bea1e9a6e534",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "submitted_prompt": "Use the attached image as the reference: the same adult Turkish woman — the personification of Istanbul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Istanbul as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a bright pottery studio — a brass treadle potter's wheel with a low stool, a clay-dusted worktable, tall shelves of drying bowls and a tall paned window of daylight\nSeason: summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; morning light slanting through the window across the floor.\nOutfit: a cropped varsity jacket with plain patches over a ribbed tank and a denim mini skirt; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 40-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 25-denier nylon; shorts, skirts, leather and other heavy materials stay opaque; styled with an inner layer peeking out at the hem and cuffs and a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: standing two rungs up a short step ladder set against the high shelves, one foot on a higher rung, her weight leaning in toward them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand grips the ladder rail at shoulder height — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back; her left hand is cocked on her hip, the elbow jutting out. Her left arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small polished brass auction gavel with a turquoise-inlaid head — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC."
+  },
+  "execution": "city-grandbazaar-steampunk-3706426",
+  "imported": "2026-12-17",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "8c6c4a2cd37832c6280d5ed3b2d21af9926e25e08461695d1401bea1e9a6e534",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "참고 그림의 성인 여성 얼굴·청동색 머리·체형을 이어감.",
+      "주인공의 팔·다리 수와 연결에 뚜렷한 이상 없음. 소품에 가린 손가락은 완전 계수 어려움.",
+      "세계컷의 장신구와 카펫 무늬가 일부 컷에서 작은 악센트보다 강하게 이어짐.",
+      "얼굴 마감이 매끈하고 광택이 있으며 붓결이 약함.",
+      "도예 공방 사다리를 잡은 허리 위 컷."
+    ],
+    "cause": "참고 그림 정체성 유지가 Leave behind 및 Style의 얼굴 무광·붓결 지시보다 강하게 반영됨. 세부 계획 차이는 observations에 기록."
+  },
+  "acceptance": "사용자 선택 3 및 캐릭터 완료 후 커밋·main 일반 반영 승인"
+}

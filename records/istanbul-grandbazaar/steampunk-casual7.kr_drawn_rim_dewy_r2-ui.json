@@ -1,0 +1,152 @@
+{
+  "atelier": "city",
+  "card": "istanbul-grandbazaar",
+  "slot": "casual7",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "istanbul-grandbazaar_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "wear": "half_tuck",
+      "fit": "wide_leg",
+      "acc": "newsboy_cap",
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "istanbul_fish_bread_quay",
+    "ofam": "workwear",
+    "item": "ww_canvas_apron",
+    "posture": "puddle_hop",
+    "support": "none",
+    "frame": "full_body",
+    "body": "side",
+    "head": "with_body",
+    "camera": "low",
+    "right": "balance_both",
+    "left": "balance_both",
+    "use": "",
+    "legs": "",
+    "gaze": "down",
+    "turn": "left",
+    "time": "night_out",
+    "season": "autumn",
+    "light": "side",
+    "color": "mono",
+    "shade": "charcoal",
+    "situ": "wind",
+    "expr": "soft_smile",
+    "preset": "puddle_hop_full",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "bold",
+      "second": "defiant"
+    },
+    "reaction": null,
+    "wdet": true
+  },
+  "file": "istanbul-grandbazaar_steampunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+  "prompt": "Use the attached image as the reference: the same adult Turkish woman — the personification of Istanbul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Istanbul as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the quay at the foot of the long iron bridge at sunset — cooks grilling fish on gas-heated griddles aboard little rocking boats and handing up warm fish sandwiches, anglers' lines dangling from the bridge rail and gas lamps coming on along the water.\nAround her, as her world makes them: a grilled-fish sandwich in a crusty half-loaf with onion and lettuce, wrapped in a twist of paper; copper coins and a folded paper banknote; a brass pocket watch on a chain; warm gas lamps in polished brass and etched glass.\nSeason: autumn — mild, still-warm days slowly turning cooler, cloudier and wetter.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a heavy canvas work apron over a rolled-sleeve shirt and work trousers — in charcoal grey; the outfit colour reads clearly at first glance; styled with the top half-tucked at the front, wide, flowing trouser legs and a tweed newsboy cap; right now — a strong gust of wind catches her clothes — the hem and every loose piece of fabric lift and flutter, pressing tight against her body line on the windward side, her hair blown to one side, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: hopping over a rain puddle mid-stride, her back foot just leaving the wet ground and her front foot reaching for the far side, the puddle mirroring her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera slightly below, looking up at her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: both arms are held out wide for balance.\nGAZE: her eyes are lowered.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small polished brass auction gavel with a turquoise-inlaid head — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "date": "2026-12-16",
+  "record": "records/istanbul-grandbazaar/steampunk-casual7.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "istanbul-grandbazaar",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 7,
+    "scenes": {
+      "istanbul-grandbazaar": {
+        "era": "now",
+        "place": "istanbul_fish_bread_quay",
+        "ofam": "workwear",
+        "treeV": 2,
+        "prop": "",
+        "preset": "puddle_hop_full",
+        "use": "",
+        "posture": "puddle_hop",
+        "support": "none",
+        "frame": "full_body",
+        "body": "side",
+        "head": "with_body",
+        "camera": "low",
+        "right": "balance_both",
+        "left": "balance_both",
+        "legs": "",
+        "gaze": "down",
+        "item": "ww_canvas_apron",
+        "expr": "soft_smile",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "wdet": true,
+        "color": "mono",
+        "shade": "charcoal",
+        "ostyle": {
+          "wear": "half_tuck",
+          "fit": "wide_leg",
+          "acc": "newsboy_cap",
+          "pattern": "plain"
+        },
+        "situ": "wind",
+        "time": "night_out",
+        "light": "side",
+        "season": "autumn",
+        "turn": "left",
+        "temper": {
+          "base": "bold",
+          "second": "defiant"
+        },
+        "reaction": null,
+        "reactionWhy": "rate"
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen (GPT 세션)",
+    "endpoint": "images/edits",
+    "ref_sha256": "aaf3a2c907ba77978cec64d21d1671233319008e64a00502253cc2c6145114f8",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "17380c647fb3aa0103c155ef457ebe8f4be056227394834fe53647a56afe54c7",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "submitted_prompt": "Use the attached image as the reference: the same adult Turkish woman — the personification of Istanbul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Istanbul as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the quay at the foot of the long iron bridge at sunset — cooks grilling fish on gas-heated griddles aboard little rocking boats and handing up warm fish sandwiches, anglers' lines dangling from the bridge rail and gas lamps coming on along the water.\nAround her, as her world makes them: a grilled-fish sandwich in a crusty half-loaf with onion and lettuce, wrapped in a twist of paper; copper coins and a folded paper banknote; a brass pocket watch on a chain; warm gas lamps in polished brass and etched glass.\nSeason: autumn — mild, still-warm days slowly turning cooler, cloudier and wetter.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a heavy canvas work apron over a rolled-sleeve shirt and work trousers — in charcoal grey; the outfit colour reads clearly at first glance; styled with the top half-tucked at the front, wide, flowing trouser legs and a tweed newsboy cap; right now — a strong gust of wind catches her clothes — the hem and every loose piece of fabric lift and flutter, pressing tight against her body line on the windward side, her hair blown to one side, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: hopping over a rain puddle mid-stride, her back foot just leaving the wet ground and her front foot reaching for the far side, the puddle mirroring her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera slightly below, looking up at her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: both arms are held out wide for balance.\nGAZE: her eyes are lowered.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small polished brass auction gavel with a turquoise-inlaid head — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC."
+  },
+  "execution": "city-grandbazaar-steampunk-3706426",
+  "imported": "2026-12-17",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "17380c647fb3aa0103c155ef457ebe8f4be056227394834fe53647a56afe54c7",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "참고 그림의 성인 여성 얼굴·청동색 머리·체형을 이어감.",
+      "주인공의 팔·다리 수와 연결에 뚜렷한 이상 없음. 소품에 가린 손가락은 완전 계수 어려움.",
+      "세계컷의 장신구와 카펫 무늬가 일부 컷에서 작은 악센트보다 강하게 이어짐.",
+      "얼굴 마감이 매끈하고 광택이 있으며 붓결이 약함.",
+      "부두에서 두 팔을 벌려 웅덩이를 넘는 동작과 바람에 날리는 앞치마."
+    ],
+    "cause": "참고 그림 정체성 유지가 Leave behind 및 Style의 얼굴 무광·붓결 지시보다 강하게 반영됨. 세부 계획 차이는 observations에 기록."
+  },
+  "acceptance": "사용자 선택 3 및 캐릭터 완료 후 커밋·main 일반 반영 승인"
+}
