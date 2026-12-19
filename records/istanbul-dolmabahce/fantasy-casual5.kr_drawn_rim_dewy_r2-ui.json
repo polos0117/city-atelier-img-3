@@ -1,0 +1,218 @@
+{
+ "atelier": "city",
+ "card": "istanbul-dolmabahce",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "istanbul-dolmabahce_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "festival_booth",
+  "ofam": "game_cosplay",
+  "item": "gc_corset__gt_tulle_corset",
+  "posture": "puddle_hop",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "worm",
+  "right": "balance_both",
+  "left": "balance_both",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "turn": "right",
+  "time": "commute_am",
+  "season": "autumn",
+  "cityWeather": "fog",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "flat",
+  "cosplay": {
+   "source": "game",
+   "game": "goddess_of_victory_nikke",
+   "character": "Ingrid",
+   "cut": "corset",
+   "round": 1,
+   "outfit": {
+    "key": "gc_corset__gt_tulle_corset",
+    "design": "gothic.gt_tulle_corset",
+    "ko": "튤 미니 + 코르셋 톱",
+    "en": "a layered tulle mini skirt with a corset top, striped tights and platform shoes",
+    "features": [
+     "allure",
+     "legwear"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "gothic",
+     "item": "gt_tulle_corset"
+    }
+   }
+  },
+  "expr": "calm",
+  "preset": "puddle_hop_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "elegant"
+  },
+  "reaction": null,
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "a university festival lane of booths under bunting",
+   "layout": "in the middle of the walkway",
+   "details": [
+    "a small stage beyond",
+    "a balloon arch"
+   ]
+  }
+ },
+ "file": "istanbul-dolmabahce_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Turkish woman — the personification of Istanbul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Istanbul as her world knows it — a city of a myth-world where East and West meet across a shining strait: carved stone and painted wood, glazed tiles of turquoise and cobalt flowers, silk and woven carpets, pierced brass lanterns and drifting spirit lights, tulips with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the great domes, the minarets or a skyline unless the place below names them.\n\nPlace: a university festival lane of booths under bunting, in the middle of the walkway — a small stage beyond and a balloon arch\nSeason: autumn — mild, still-warm days slowly turning cooler, cloudier and wetter.\nWeather: morning fog lying over the water — the far shore fading into soft grey.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Ingrid from Goddess of Victory: NIKKE, reinterpreted as a layered tulle mini skirt with a corset top, striped tights and platform shoes; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Ingrid's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: hopping over a rain puddle mid-stride, her back foot just leaving the wet ground and her front foot reaching for the far side, the puddle mirroring her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the right of the frame; head turned so the tip of her nose points toward the right of the frame; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: both arms are held out wide for balance.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: her eyes are lowered.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-19",
+ "record": "records/istanbul-dolmabahce/fantasy-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "istanbul-dolmabahce",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "istanbul-dolmabahce": {
+    "era": "now",
+    "place": "festival_booth",
+    "ofam": "game_cosplay",
+    "item": "gc_corset__gt_tulle_corset",
+    "treeV": 2,
+    "prop": "",
+    "preset": "puddle_hop_full",
+    "use": "",
+    "posture": "puddle_hop",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "worm",
+    "right": "balance_both",
+    "left": "balance_both",
+    "legs": "",
+    "gaze": "down",
+    "expr": "calm",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "cosplay": {
+     "source": "game",
+     "game": "goddess_of_victory_nikke",
+     "character": "Ingrid",
+     "cut": "corset",
+     "round": 1,
+     "outfit": {
+      "key": "gc_corset__gt_tulle_corset",
+      "design": "gothic.gt_tulle_corset",
+      "ko": "튤 미니 + 코르셋 톱",
+      "en": "a layered tulle mini skirt with a corset top, striped tights and platform shoes",
+      "features": [
+       "allure",
+       "legwear"
+      ],
+      "kind": "linked",
+      "ref": {
+       "family": "gothic",
+       "item": "gt_tulle_corset"
+      }
+     }
+    },
+    "time": "commute_am",
+    "season": "autumn",
+    "staging": "free",
+    "turn": "right",
+    "cityWeather": "fog",
+    "light": "back",
+    "depth": "flat",
+    "spot": "left_third",
+    "placeParts": {
+     "core": "a university festival lane of booths under bunting",
+     "layout": "in the middle of the walkway",
+     "details": [
+      "a small stage beyond",
+      "a balloon arch"
+     ]
+    },
+    "temper": {
+     "base": "haughty",
+     "second": "elegant"
+    },
+    "reaction": null,
+    "reactionWhy": "rate"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "20e0566ae82ac9f55274780f035aa95eb70b01bb88dcb21c9f7fa03b62163fa5",
+  "png_sha256": "fe2c08066e3323f8651cce642b556b5de18cfdfc4f4c5e36f64661182148d3e0",
+  "size": [
+   1024,
+   1536
+  ],
+  "webp": {
+   "quality": 90
+  },
+  "cosplay": {
+   "source": "game",
+   "game": "goddess_of_victory_nikke",
+   "character": "Ingrid",
+   "cut": "corset",
+   "round": 1,
+   "outfit": {
+    "key": "gc_corset__gt_tulle_corset",
+    "design": "gothic.gt_tulle_corset",
+    "ko": "튤 미니 + 코르셋 톱",
+    "en": "a layered tulle mini skirt with a corset top, striped tights and platform shoes",
+    "features": [
+     "allure",
+     "legwear"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "gothic",
+     "item": "gt_tulle_corset"
+    }
+   }
+  }
+ },
+ "execution": "city-dolmabahce-fantasy-cbac7c01",
+ "imported": "2026-12-20",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "fe2c08066e3323f8651cce642b556b5de18cfdfc4f4c5e36f64661182148d3e0",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Adult Ingrid-inspired cosplay with navy/white/burgundy tailoring, gold insignia, tulle skirt, striped tights and platform shoes.",
+   "Puddle jump readable with two arms and two legs, lowered gaze and full figure; adult festival crowd in background."
+  ]
+ },
+ "acceptance": "User selected world cut 4 and authorized image/data commits and ordinary main updates."
+}

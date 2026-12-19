@@ -1,0 +1,638 @@
+{
+ "card": "istanbul-dolmabahce",
+ "world": "fantasy",
+ "seed": 20261220,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:istanbul_turkish_coffee · lingerie · swimwear · roleplay · cosplay:goddess_of_victory_nikke/Ingrid/corset · situ:knot · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-2/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 4887,
+  "cosplay": {
+   "rows": 426
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "istanbul_turkish_coffee",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "caftan_evening",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": true,
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "event": "c_istanbul_lokum_dust",
+   "time": "night_out",
+   "hair": "tucked",
+   "season": "autumn",
+   "turn": "",
+   "light": "top",
+   "depth": "flat",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "magic_library",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "lg_suspender_set",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "time": "dawn",
+   "hair": "braid",
+   "season": "summer",
+   "staging": "free",
+   "turn": "right",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "low_small",
+   "moment": "magic_circle",
+   "placeParts": {
+    "core": "a towering magic library",
+    "layout": "at a reading table",
+    "details": [
+     "a celestial globe",
+     "a tall arched window"
+    ]
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "긴 목 · 내린 어깨",
+    "en": "her neck is long and her shoulders lowered gracefully, every line of her posture poised",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "travel_coast",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_leopard_bikini",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "ostyle": {
+    "fit": "high_waist",
+    "layer": "boyfriend_shirt"
+   },
+   "time": "past_midnight",
+   "season": "winter",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "snowfall",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "sand_legs",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "plane_stairs",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "up",
+   "item": "rp_cabin_crew_retro_gown",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {},
+   "time": "commute_pm",
+   "season": "spring",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "windy",
+   "light": "back",
+   "depth": "deep",
+   "spot": "left_third",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 돌리고 머리 넘김",
+    "en": "she has turned her shoulder to the people around her, chin lifted high, her right hand flicking her hair back over her shoulder",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "festival_booth",
+   "ofam": "game_cosplay",
+   "item": "gc_corset__gt_tulle_corset",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "worm",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "down",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "game",
+    "game": "goddess_of_victory_nikke",
+    "character": "Ingrid",
+    "cut": "corset",
+    "round": 1,
+    "outfit": {
+     "key": "gc_corset__gt_tulle_corset",
+     "design": "gothic.gt_tulle_corset",
+     "ko": "튤 미니 + 코르셋 톱",
+     "en": "a layered tulle mini skirt with a corset top, striped tights and platform shoes",
+     "features": [
+      "allure",
+      "legwear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "gothic",
+      "item": "gt_tulle_corset"
+     }
+    }
+   },
+   "time": "commute_am",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "fog",
+   "light": "back",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a university festival lane of booths under bunting",
+    "layout": "in the middle of the walkway",
+    "details": [
+     "a small stage beyond",
+     "a balloon arch"
+    ]
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "wrestling_room",
+   "ofam": "active",
+   "item": "running_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "side_plank_full",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "color": "tonal",
+   "shade": "tonal_green",
+   "ostyle": {
+    "material": "matte_tech",
+    "fit": "oversized",
+    "layer": "waist_tied",
+    "pattern": "stripe"
+   },
+   "event": "wear_run_breath",
+   "time": "midday",
+   "hair": "down",
+   "season": "summer",
+   "turn": "",
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "kneel",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 더 들고 어깨 돌림",
+    "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "lighthouse_stair",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_cross_prop",
+   "use": "cup_set",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "screen_right",
+   "item": "wk_peacoat",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "ostyle": {
+    "acc": "bangles",
+    "placement": "tonal_layers"
+   },
+   "situ": "knot",
+   "time": "commute_am",
+   "season": "winter",
+   "staging": "free",
+   "turn": "right",
+   "light": "two_tone",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "istanbul_simit_cart",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_ribbed_maxi",
+   "expr": "mildly_annoyed",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "vivid",
+   "shade": "fuchsia",
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "event": "dead_end",
+   "time": "dawn",
+   "season": "spring",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼿꼿이 턱 들고 모른 척",
+    "en": "she has drawn herself up perfectly straight with her chin high and her body turned aside, as if nothing happened",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "pet_rabbit",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_lookback",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_fisherman_knit",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "denier": "d80",
+   "ostyle": {
+    "wear": "sleeves_up"
+   },
+   "time": "commute_pm",
+   "season": "spring",
+   "cityWeather": "windy",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a ride on the little old-fashioned heritage tram rolling down a long — standing",
+    "inside a tall Victorian lighthouse — walking down the stairs one step at a time",
+    "the quay at the foot of the long bridge over the inlet at sunset — hopping over a rain puddle mid-stride",
+    "a bright pottery studio — standing two rungs up a short step ladder set against the high shelves",
+    "an amusement-park carousel at rest — caught at the top of a joyful jump",
+    "a sewing and alteration room with a cutting table — standing close to a high shelf or line",
+    "a canvas-and-brass river boat riding the white water of a rocky gorge — seated low in the small boat",
+    "a cosy Victorian attic bedroom under a sloped ceiling — kneeling on the ground",
+    "an old coffee house — standing",
+    "a towering magic library where books drift slowly through the air between tall shelves — standing",
+    "a rocky coast path with tide pools — spinning on the spot mid-turn",
+    "the boarding gangway of a winged sky-galleon moored at a cliffside sky-dock — walking down the stairs one step at a time",
+    "a university festival lane of booths under bunting and paper lanterns — hopping over a rain puddle mid-stride",
+    "a grappling hall — holding a side plank on a mat",
+    "inside a tall high-fantasy beacon tower — sets a pewter cup down on the surface in front of her",
+    "a street seller's simit cart on a corner in the morning — standing at a waist-high railing or sill",
+    "a sunny garden lawn with a low picket fence and a bench — seated on a chair"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "midday",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_cabin_crew_retro_gown",
+   "gsitu": "free",
+   "recent": [
+    "a ride on the little old-fashioned heritage tram rolling down a long — standing",
+    "inside a tall Victorian lighthouse — walking down the stairs one step at a time",
+    "the quay at the foot of the long bridge over the inlet at sunset — hopping over a rain puddle mid-stride",
+    "a bright pottery studio — standing two rungs up a short step ladder set against the high shelves",
+    "an amusement-park carousel at rest — caught at the top of a joyful jump",
+    "a sewing and alteration room with a cutting table — standing close to a high shelf or line",
+    "a canvas-and-brass river boat riding the white water of a rocky gorge — seated low in the small boat",
+    "a cosy Victorian attic bedroom under a sloped ceiling — kneeling on the ground",
+    "an old coffee house — standing",
+    "a towering magic library where books drift slowly through the air between tall shelves — standing",
+    "a rocky coast path with tide pools — spinning on the spot mid-turn",
+    "the boarding gangway of a winged sky-galleon moored at a cliffside sky-dock — walking down the stairs one step at a time",
+    "a university festival lane of booths under bunting and paper lanterns — hopping over a rain puddle mid-stride",
+    "a grappling hall — holding a side plank on a mat",
+    "inside a tall high-fantasy beacon tower — sets a pewter cup down on the surface in front of her",
+    "a street seller's simit cart on a corner in the morning — standing at a waist-high railing or sill",
+    "a sunny garden lawn with a low picket fence and a bench — seated on a chair"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night_out",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   }
+  }
+ ]
+}
