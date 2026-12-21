@@ -1,0 +1,186 @@
+{
+ "atelier": "city",
+ "card": "cairo-cairotower",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cairo-cairotower_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "off_shoulder"
+  },
+  "era": "now",
+  "place": "spirit_spring",
+  "ofam": "lingerie",
+  "item": "lg_leopard_satin_set",
+  "posture": "sit_edge",
+  "support": "hip_edge",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "cheek",
+  "left": "edge_brace",
+  "use": "",
+  "legs": "knees_together",
+  "gaze": "screen_right",
+  "turn": "right",
+  "time": "commute_am",
+  "moment": "wet_fringe",
+  "season": "summer",
+  "cityWeather": "summer_sun",
+  "hair": "twin_tails",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "deep",
+  "expr": "heavy_lidded",
+  "preset": "edge_cheek_high",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "curious"
+  },
+  "reaction": {
+   "id": "drowsy.face.1",
+   "sit": "familiar",
+   "lead": "base",
+   "gap": false,
+   "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+   "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+   "expr": "heavy_lidded"
+  },
+  "wdet": true,
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "a clear spring glowing with soft blue light in a mossy grotto",
+   "layout": "at the stony rim of the pool",
+   "details": [
+    "pale lilies on the water"
+   ]
+  }
+ },
+ "file": "cairo-cairotower_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+ "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a city of a myth-world on a great river at the edge of the desert: sun-warmed sandstone and white limestone, carved lotus and papyrus columns, walls painted in lapis blue, turquoise and gold, carved wooden lattice screens, pierced lanterns and drifting spirit lights, palm fronds and lotus blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the pyramids, the minarets or a skyline unless the place below names them.\n\nPlace: a clear spring glowing with soft blue light in a mossy grotto, at the stony rim of the pool — pale lilies on the water\nSeason: summer — long, hot and dry days of strong sun and hard shadows, the evenings warm and close by the river.\nWeather: a blazing summer day — fierce sun, white glare on the stone and everyone keeping to the shade.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work.\nHair: her hair in two low, loose twin tails — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: her wet fringe clings to her forehead in loose strands.\nOutfit: a leopard-print satin bralette with matching high-waisted briefs under an open sheer black robe; styled with worn slipping down off one shoulder, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: perched on a ledge or edge.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: the fingertips of one hand rest lightly on her cheek.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose. Her face shape and features stay exactly as in the attached image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a pear-shaped lute inlaid with mother-of-pearl lotus blossoms — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-21",
+ "record": "records/cairo-cairotower/fantasy-casual2.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cairo-cairotower",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 2,
+  "scenes": {
+   "cairo-cairotower": {
+    "era": "now",
+    "place": "spirit_spring",
+    "ofam": "lingerie",
+    "treeV": 2,
+    "prop": "",
+    "preset": "edge_cheek_high",
+    "use": "",
+    "posture": "sit_edge",
+    "support": "hip_edge",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "with_body",
+    "camera": "floor",
+    "right": "cheek",
+    "left": "edge_brace",
+    "legs": "knees_together",
+    "gaze": "screen_right",
+    "item": "lg_leopard_satin_set",
+    "expr": "heavy_lidded",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "wdet": true,
+    "ostyle": {
+     "wear": "off_shoulder"
+    },
+    "time": "commute_am",
+    "hair": "twin_tails",
+    "season": "summer",
+    "staging": "free",
+    "turn": "right",
+    "cityWeather": "summer_sun",
+    "light": "side",
+    "depth": "deep",
+    "spot": "left_third",
+    "moment": "wet_fringe",
+    "placeParts": {
+     "core": "a clear spring glowing with soft blue light in a mossy grotto",
+     "layout": "at the stony rim of the pool",
+     "details": [
+      "pale lilies on the water"
+     ]
+    },
+    "temper": {
+     "base": "drowsy",
+     "second": "curious"
+    },
+    "reaction": {
+     "id": "drowsy.face.1",
+     "sit": "familiar",
+     "lead": "base",
+     "gap": false,
+     "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+     "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+     "expr": "heavy_lidded"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "268370d5c7ca0c320fe9ff4430cc54916bafe62fcaf948343cd520b226233236",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "2d4487b366422fcad61092400cca2ca686c710c5a71c7a5c63732d174e821989",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "note": "선택 세계컷 2번을 직접 참고. 원본은 유지, 저장소에는 WebP만."
+ },
+ "execution": "city-cairotower-fantasy-a7d797",
+ "imported": "2026-12-22",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "2d4487b366422fcad61092400cca2ca686c710c5a71c7a5c63732d174e821989",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "선택 세계컷과 얼굴·연녹색 머리·체형 유지, 뚜렷한 팔다리 연결 이상 없음",
+   "스타일이 지시문의 붓칠보다 사실적이고 피부 반사가 강한 경향",
+   "샘 가장자리 앉음, 레오파드 브라렛, 볼을 괸 손과 가장자리를 짚은 손 확인",
+   "지시문의 동굴보다 개방된 시장 정원에 가까운 배경"
+  ],
+  "cause": "스타일 지시문과 결과 차이"
+ },
+ "acceptance": "사용자 세계컷 2 선택 및 등록·커밋·main 일반 반영 승인"
+}

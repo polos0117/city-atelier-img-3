@@ -1,0 +1,640 @@
+{
+ "card": "cairo-cairotower",
+ "world": "fantasy",
+ "seed": 888999250,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:cairo_khan_bazaar · lingerie · swimwear · roleplay · cosplay:one_piece/Black Maria/sheer_robe · situ:undone · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-2/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 4986,
+  "cosplay": {
+   "rows": 434
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "cairo_khan_bazaar",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "yami_kawaii",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "ostyle": {
+    "material": "leather",
+    "pattern": "animal"
+   },
+   "time": "midday",
+   "season": "autumn",
+   "staging": "free",
+   "cityWeather": "clear_mild",
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "temper": {
+    "base": "drowsy",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "curious.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "멈칫 · 고개 내밀고 손가락질",
+    "en": "she has frozen to stare at something new, her head pushed forward and her left hand pointing straight at it",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "spirit_spring",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_cheek_high",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "cheek",
+   "left": "edge_brace",
+   "legs": "knees_together",
+   "gaze": "screen_right",
+   "item": "lg_leopard_satin_set",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "time": "commute_am",
+   "hair": "twin_tails",
+   "season": "summer",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "summer_sun",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "wet_fringe",
+   "placeParts": {
+    "core": "a clear spring glowing with soft blue light in a mossy grotto",
+    "layout": "at the stony rim of the pool",
+    "details": [
+     "pale lilies on the water"
+    ]
+   },
+   "temper": {
+    "base": "drowsy",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "drowsy.face.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+    "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "wake_lake",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_chest",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "swim_arms",
+   "left": "swim_arms",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_leopard_bikini",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "time": "past_midnight",
+   "season": "spring",
+   "turn": "right",
+   "cityWeather": "khamsin",
+   "light": "side",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "drowsy",
+    "second": "curious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "food_truck",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "sung_temple",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "rp_office_look_bodysuit",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "time": "night_out",
+   "hair": "one_side",
+   "season": "winter",
+   "staging": "free",
+   "turn": "front",
+   "cityWeather": "winter_shower",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "drowsy",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "drowsy.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖히고 크게 하품",
+    "en": "she slouches with her head tipped back and her mouth open in a wide yawn while the bustle goes on around her",
+    "expr": "exhausted"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "escape_room",
+   "ofam": "game_cosplay",
+   "item": "gc_sheer_robe__lg_kimono_robe",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "lipstick_hold",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "horizon",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "one_piece",
+    "character": "Black Maria",
+    "cut": "sheer_robe",
+    "round": 1,
+    "outfit": {
+     "key": "gc_sheer_robe__lg_kimono_robe",
+     "design": "cosplay.sheer_robe.lg_kimono_robe",
+     "ko": "와이드 소매 숏 로브 + 홀터 세트",
+     "en": "an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_kimono_robe"
+     }
+    }
+   },
+   "time": "commute_pm",
+   "season": "spring",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "low_small",
+   "placeParts": {
+    "core": "an escape room dressed as an old study",
+    "layout": "by the heavy wooden door",
+    "details": [
+     "a wall of clue cards without readable text",
+     "a leather armchair",
+     "a ticking mantel clock"
+    ]
+   },
+   "temper": {
+    "base": "drowsy",
+    "second": "curious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "cairo_felucca_sunset",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_beaded_cocktail",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "wear": "belted",
+    "acc": "belt"
+   },
+   "event": "c_cairo_party_boat",
+   "time": "commute_pm",
+   "season": "winter",
+   "cityWeather": "winter_shower",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "curious.ev.festive",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "상체 쭉 내밀어 구경",
+    "en": "she leans her upper body far out over the edge for a better look, her neck craned",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "cairo_corniche_walk",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "disco_halter",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "satin",
+    "wear": "belted",
+    "layer": "vest",
+    "acc": "hair_scarf"
+   },
+   "event": "harvest_basket",
+   "time": "night_out",
+   "season": "autumn",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "curious.any.1",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "목 빼고 상체 기울임",
+    "en": "she cranes her neck to see better, her whole upper body tipped forward and her head cocked",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "cairo_sham_el_nessim",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "caftan_evening",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "material": "embroidery",
+    "acc": "pearls"
+   },
+   "event": "cap_toss",
+   "time": "midday",
+   "season": "spring",
+   "turn": "",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "drowsy.face.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "하품 참기 · 눈 질끈",
+    "en": "she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "car_kerb",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "st_leopard_leather_biker",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "wear": "layer_peek",
+    "acc": "square_glasses"
+   },
+   "situ": "undone",
+   "time": "commute_am",
+   "hair": "side_tail",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "clear_mild",
+   "light": "back",
+   "depth": "flat",
+   "spot": "left_third",
+   "temper": {
+    "base": "drowsy",
+    "second": "curious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the open deck of a commuter ferry crossing the strait between Europe and Asia — standing at a waist-high railing or sill",
+    "a cushioned seat in a little brass steam gondola puffing along a narrow canal between gaslit houses — seated on a chair",
+    "a cosy Victorian attic bedroom under a sloped ceiling — crouching down low",
+    "a sunny harbour jetty — swimming freestyle at an easy pace",
+    "her bedroom — standing",
+    "a bus shelter on a quiet street — lying on her back along an outdoor bench",
+    "a rooftop pool party at golden hour — kneeling upright on a soft surface",
+    "a ryokan guest room — lying on her left side",
+    "the narrow lanes of the old bazaar — standing on one leg",
+    "a clear spring glowing with soft blue light in a mossy grotto — perched on a ledge or edge",
+    "a calm enchanted lake — swimming freestyle at an easy pace",
+    "the serving hatch of a painted food wagon at an evening market — holds a pair of smoked-crystal spectacles in thin gold frames",
+    "an escape room dressed as an old study — holds a slim carved-bone stick of deep-red lip rouge",
+    "a ride on a felucca — caught at the top of a joyful jump",
+    "an evening stroll along the Nile Corniche — standing at a waist-high railing or sill",
+    "the spring festival day — holds a wide-brimmed woven straw hat tied with a faded ribbon against her chest",
+    "a quiet cobbled lane — hopping over a rain puddle mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "dawn",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "drowsy",
+    "second": "curious"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_office_look_bodysuit",
+   "gsitu": "free",
+   "recent": [
+    "the open deck of a commuter ferry crossing the strait between Europe and Asia — standing at a waist-high railing or sill",
+    "a cushioned seat in a little brass steam gondola puffing along a narrow canal between gaslit houses — seated on a chair",
+    "a cosy Victorian attic bedroom under a sloped ceiling — crouching down low",
+    "a sunny harbour jetty — swimming freestyle at an easy pace",
+    "her bedroom — standing",
+    "a bus shelter on a quiet street — lying on her back along an outdoor bench",
+    "a rooftop pool party at golden hour — kneeling upright on a soft surface",
+    "a ryokan guest room — lying on her left side",
+    "the narrow lanes of the old bazaar — standing on one leg",
+    "a clear spring glowing with soft blue light in a mossy grotto — perched on a ledge or edge",
+    "a calm enchanted lake — swimming freestyle at an easy pace",
+    "the serving hatch of a painted food wagon at an evening market — holds a pair of smoked-crystal spectacles in thin gold frames",
+    "an escape room dressed as an old study — holds a slim carved-bone stick of deep-red lip rouge",
+    "a ride on a felucca — caught at the top of a joyful jump",
+    "an evening stroll along the Nile Corniche — standing at a waist-high railing or sill",
+    "the spring festival day — holds a wide-brimmed woven straw hat tied with a faded ribbon against her chest",
+    "a quiet cobbled lane — hopping over a rain puddle mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "dawn",
+   "temper": {
+    "base": "drowsy",
+    "second": "curious"
+   }
+  }
+ ]
+}

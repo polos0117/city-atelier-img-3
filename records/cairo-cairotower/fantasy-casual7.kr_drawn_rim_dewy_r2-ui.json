@@ -1,0 +1,177 @@
+{
+ "atelier": "city",
+ "card": "cairo-cairotower",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cairo-cairotower_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "satin",
+   "wear": "belted",
+   "layer": "vest",
+   "acc": "hair_scarf"
+  },
+  "era": "now",
+  "place": "cairo_corniche_walk",
+  "ofam": "retro",
+  "item": "disco_halter",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "night_out",
+  "event": "harvest_basket",
+  "season": "autumn",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "flat",
+  "expr": "proud",
+  "preset": "rail_sky_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "curious"
+  },
+  "reaction": {
+   "id": "curious.any.1",
+   "sit": "ev.festive",
+   "lead": "second",
+   "gap": false,
+   "ko": "목 빼고 상체 기울임",
+   "en": "she cranes her neck to see better, her whole upper body tipped forward and her head cocked",
+   "expr": "curious"
+  },
+  "poseBy": "event",
+  "wcol": true,
+  "wdet": true,
+  "vary": 3
+ },
+ "file": "cairo-cairotower_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+ "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a city of a myth-world on a great river at the edge of the desert: sun-warmed sandstone and white limestone, carved lotus and papyrus columns, walls painted in lapis blue, turquoise and gold, carved wooden lattice screens, pierced lanterns and drifting spirit lights, palm fronds and lotus blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the pyramids, the minarets or a skyline unless the place below names them.\n\nPlace: the broad stone walk along the river of the capital in the evening — palm trees and lantern posts, lantern-lit boats drifting on the dark water and the bridges glowing across the river.\nAround her, as her world makes them: a tall glass of pale green, freshly pressed sugarcane juice with a little foam on top; an embroidered silk pouch on a braided cord; lantern-orbs of soft magical light floating overhead.\nEVENT — the picture is about this instant, caught mid-way: it is harvest day — she is heaving a huge overflowing basket of apples and squash up onto the display table, straining under its weight.\nSeason: autumn — still-warm, sunny days slowly turning milder, the evenings by the river growing pleasant.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a 1970s lurex halter jumpsuit with flared legs; styled with a soft glossy satin finish, cinched at the waist with a tie belt, a fitted vest buttoned over it and a printed scarf tied as a headband, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — sandstone gold, Nile blue, papyrus green. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: she cranes her neck to see better, her whole upper body tipped forward and her head cocked, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a pear-shaped lute inlaid with mother-of-pearl lotus blossoms — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-21",
+ "record": "records/cairo-cairotower/fantasy-casual7.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cairo-cairotower",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 7,
+  "scenes": {
+   "cairo-cairotower": {
+    "era": "now",
+    "place": "cairo_corniche_walk",
+    "ofam": "retro",
+    "treeV": 2,
+    "prop": "",
+    "preset": "rail_sky_low",
+    "use": "",
+    "posture": "lean_rail",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "low",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "disco_halter",
+    "expr": "proud",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "wcol": true,
+    "wdet": true,
+    "ostyle": {
+     "material": "satin",
+     "wear": "belted",
+     "layer": "vest",
+     "acc": "hair_scarf"
+    },
+    "event": "harvest_basket",
+    "time": "night_out",
+    "season": "autumn",
+    "turn": "",
+    "light": "side",
+    "depth": "flat",
+    "spot": "left_third",
+    "poseBy": "event",
+    "temper": {
+     "base": "drowsy",
+     "second": "curious"
+    },
+    "reaction": {
+     "id": "curious.any.1",
+     "sit": "ev.festive",
+     "lead": "second",
+     "gap": false,
+     "ko": "목 빼고 상체 기울임",
+     "en": "she cranes her neck to see better, her whole upper body tipped forward and her head cocked",
+     "expr": "curious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "268370d5c7ca0c320fe9ff4430cc54916bafe62fcaf948343cd520b226233236",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "9636a42955cd13d5e9de06fb2011fe92587fb9b5435912e3df319e4075899368",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "note": "선택 세계컷 2번을 직접 참고. 원본은 유지, 저장소에는 WebP만."
+ },
+ "execution": "city-cairotower-fantasy-a7d797",
+ "imported": "2026-12-22",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "9636a42955cd13d5e9de06fb2011fe92587fb9b5435912e3df319e4075899368",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "선택 세계컷과 얼굴·연녹색 머리·체형 유지, 뚜렷한 팔다리 연결 이상 없음",
+   "스타일이 지시문의 붓칠보다 사실적이고 피부 반사가 강한 경향",
+   "강변 축제, 큰 과일 바구니를 양손으로 들어올리는 동작 확인"
+  ],
+  "cause": "스타일 지시문과 결과 차이"
+ },
+ "acceptance": "사용자 세계컷 2 선택 및 등록·커밋·main 일반 반영 승인"
+}

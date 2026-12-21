@@ -1,0 +1,173 @@
+{
+ "atelier": "city",
+ "card": "cairo-cairotower",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cairo-cairotower_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "embroidery",
+   "acc": "pearls"
+  },
+  "era": "now",
+  "place": "cairo_sham_el_nessim",
+  "ofam": "traditional",
+  "item": "caftan_evening",
+  "posture": "kneel",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "top",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "midday",
+  "event": "cap_toss",
+  "season": "spring",
+  "light": "dappled",
+  "spot": "right_third",
+  "depth": "deep",
+  "view": "foreground",
+  "expr": "",
+  "preset": "kneel_work",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "curious"
+  },
+  "reaction": {
+   "id": "drowsy.face.2",
+   "sit": "ev.festive",
+   "lead": "base",
+   "gap": false,
+   "ko": "하품 참기 · 눈 질끈",
+   "en": "she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling",
+   "expr": "sleepy"
+  },
+  "poseBy": "event",
+  "wcol": true,
+  "vary": 3
+ },
+ "file": "cairo-cairotower_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a city of a myth-world on a great river at the edge of the desert: sun-warmed sandstone and white limestone, carved lotus and papyrus columns, walls painted in lapis blue, turquoise and gold, carved wooden lattice screens, pierced lanterns and drifting spirit lights, palm fronds and lotus blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the pyramids, the minarets or a skyline unless the place below names them.\n\nPlace: a spring festival day on the green banks of the river of the capital — families picnicking on woven mats under the palms, baskets of dyed eggs, green onions and lettuce, and garlands of spring flowers.\nAround her, as her world makes them: a little woven basket of brightly dyed boiled eggs; a woven rush mat; a bouquet of fresh flowers with softly glowing petals tied with a silk ribbon; an embroidered silk pouch on a braided cord.\nEVENT — the picture is about this instant, caught mid-way: she has just flung her hat high into the air in celebration — head thrown back, both arms still up, the hat spinning against the open sky.\nSeason: spring — warm, quickly heating days under a pale sky, and now and then a hot, dusty wind blowing in from the desert.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a Moroccan evening caftan — a long embroidered robe with a decorated belt; styled with tone-on-tone embroidery and a single strand of small pearls, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — sandstone gold, Nile blue, papyrus green. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera directly above her, looking straight down; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a pear-shaped lute inlaid with mother-of-pearl lotus blossoms — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — others toss theirs up too — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-21",
+ "record": "records/cairo-cairotower/fantasy-casual8.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cairo-cairotower",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 8,
+  "scenes": {
+   "cairo-cairotower": {
+    "era": "now",
+    "place": "cairo_sham_el_nessim",
+    "ofam": "traditional",
+    "treeV": 2,
+    "prop": "",
+    "preset": "kneel_work",
+    "use": "",
+    "posture": "kneel",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "with_body",
+    "camera": "top",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "caftan_evening",
+    "expr": "",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "wcol": true,
+    "ostyle": {
+     "material": "embroidery",
+     "acc": "pearls"
+    },
+    "event": "cap_toss",
+    "time": "midday",
+    "season": "spring",
+    "turn": "",
+    "light": "dappled",
+    "depth": "deep",
+    "view": "foreground",
+    "spot": "right_third",
+    "poseBy": "event",
+    "temper": {
+     "base": "drowsy",
+     "second": "curious"
+    },
+    "reaction": {
+     "id": "drowsy.face.2",
+     "sit": "ev.festive",
+     "lead": "base",
+     "gap": false,
+     "ko": "하품 참기 · 눈 질끈",
+     "en": "she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling",
+     "expr": "sleepy"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "268370d5c7ca0c320fe9ff4430cc54916bafe62fcaf948343cd520b226233236",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "89d9860f3c7fd98725615e4483aa658b29c82a5c822a8fe83023fb1f2e8cf848",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "note": "선택 세계컷 2번을 직접 참고. 원본은 유지, 저장소에는 WebP만."
+ },
+ "execution": "city-cairotower-fantasy-a7d797",
+ "imported": "2026-12-22",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "89d9860f3c7fd98725615e4483aa658b29c82a5c822a8fe83023fb1f2e8cf848",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "선택 세계컷과 얼굴·연녹색 머리·체형 유지, 뚜렷한 팔다리 연결 이상 없음",
+   "스타일이 지시문의 붓칠보다 사실적이고 피부 반사가 강한 경향",
+   "봄 소풍과 달걀 바구니, 두 팔을 들어 모자를 던지는 순간 확인"
+  ],
+  "cause": "스타일 지시문과 결과 차이"
+ },
+ "acceptance": "사용자 세계컷 2 선택 및 등록·커밋·main 일반 반영 승인"
+}
