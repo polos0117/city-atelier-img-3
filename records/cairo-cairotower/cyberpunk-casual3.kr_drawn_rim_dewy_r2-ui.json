@@ -1,0 +1,171 @@
+{
+ "atelier": "city",
+ "card": "cairo-cairotower",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cairo-cairotower_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "glossy_swim",
+   "acc": "bangles",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "sup_cove",
+  "ofam": "swimwear",
+  "item": "sw_flare_tankini",
+  "posture": "board_kneel",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "dawn",
+  "event": "float_drift",
+  "season": "autumn",
+  "hair": "half_up",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "deep",
+  "color": "jewel",
+  "shade": "sapphire",
+  "expr": "determined",
+  "preset": "paddle_kneel_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "bravado"
+  },
+  "reaction": {
+   "id": "bold.ev.challenge",
+   "sit": "ev.challenge",
+   "lead": "base",
+   "gap": false,
+   "ko": "온몸 실어 어깨 폄",
+   "en": "she leans into it with her whole weight, shoulders squared and jaw set",
+   "expr": "determined"
+  },
+  "poseBy": "event",
+  "vary": 3
+ },
+ "file": "cairo-cairotower_cyberpunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Cairo with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a glassy turquoise cove in the morning, a slim glowing-edged paddleboard gliding over clear water\nEVENT — the picture is about this instant, caught mid-way: her inflatable ring has just been blown away across the water — she is wading after it as fast as she can, one arm stretched toward it.\nSeason: autumn — still-warm, sunny days slowly turning milder, the evenings by the river growing pleasant.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nHair: her hair worn half-up, half-down — the top section tied back, the rest falling loose — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a flared babydoll tankini top that swings loose above high-waisted bikini briefs — in deep sapphire blue; the outfit colour reads clearly at first glance; styled with a glossy wet-look swim fabric and a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she leans into it with her whole weight, shoulders squared and jaw set, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim conductor's baton of light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-22",
+ "record": "records/cairo-cairotower/cyberpunk-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cairo-cairotower",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "cairo-cairotower": {
+    "era": "now",
+    "place": "sup_cove",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "paddle_kneel_full",
+    "use": "",
+    "posture": "board_kneel",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "sw_flare_tankini",
+    "expr": "determined",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "color": "jewel",
+    "shade": "sapphire",
+    "ostyle": {
+     "material": "glossy_swim",
+     "acc": "bangles",
+     "pattern": "plain"
+    },
+    "event": "float_drift",
+    "time": "dawn",
+    "hair": "half_up",
+    "season": "autumn",
+    "turn": "",
+    "light": "side",
+    "depth": "deep",
+    "spot": "left_third",
+    "poseBy": "event",
+    "temper": {
+     "base": "bold",
+     "second": "bravado"
+    },
+    "reaction": {
+     "id": "bold.ev.challenge",
+     "sit": "ev.challenge",
+     "lead": "base",
+     "gap": false,
+     "ko": "온몸 실어 어깨 폄",
+     "en": "she leans into it with her whole weight, shoulders squared and jaw set",
+     "expr": "determined"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "eadbea58e56512cabd9ea46753fbd5c24340f9a9e07a1084f0e514017529d804",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "4e6e7d91c103add9d9f903e07f36a3f92b637abc8756ec1ada846d3a926d9ae1",
+  "webp": {
+   "quality": 90
+  },
+  "note": "Original PNG retained; not uploaded."
+ },
+ "execution": "city-cairo-cyberpunk-22fff",
+ "imported": "2026-12-22",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "4e6e7d91c103add9d9f903e07f36a3f92b637abc8756ec1ada846d3a926d9ae1",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult woman with violet-green hair, flared blue tankini and opaque briefs.",
+   "Clearly wading mid-stride after the drifting ring with one arm extended, board remains behind.",
+   "Two connected arms and legs; hand and boot silhouettes readable."
+  ]
+ },
+ "acceptance": "User selected world candidate 1; approved all images, registration and normal main updates."
+}

@@ -1,0 +1,170 @@
+{
+ "atelier": "city",
+ "card": "cairo-cairotower",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cairo-cairotower_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "matte_tech",
+   "acc": "sport_sunglasses",
+   "pattern": "stripe"
+  },
+  "era": "now",
+  "place": "sea_pool",
+  "ofam": "active",
+  "item": "ac_kneeskin_race",
+  "posture": "swim_crawl",
+  "support": "water",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "high",
+  "right": "swim_arms",
+  "left": "swim_arms",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "right",
+  "time": "commute_am",
+  "season": "spring",
+  "cityWeather": "khamsin",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "flat",
+  "view": "foreground",
+  "color": "block",
+  "shade": "block_mustard",
+  "situ": "strap",
+  "expr": "proud",
+  "preset": "swim_crawl_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "bravado"
+  },
+  "reaction": {
+   "id": "bold.face.2",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "고개 휙 · 자신만만한 웃음",
+   "en": "she has tossed her head with a wide, cocky grin, her eyebrows raised in a challenge",
+   "expr": "proud"
+  },
+  "vary": 3
+ },
+ "file": "cairo-cairotower_cyberpunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Cairo with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a tidal swimming pool set into the megacity sea wall — calm clear sea water, a broad smooth deck with a low lit edge, steps with a slim handrail and small waves breaking beyond the outer wall, towers far behind\nSeason: spring — warm, quickly heating days under a pale sky, and now and then a hot, dusty wind blowing in from the desert.\nWeather: a hot desert wind — dry gusts carrying sand and dust into the city, the sun a pale disc in an ochre haze.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a sleek knee-length racing swimsuit with a high open back and narrow racer straps, a silicone swim cap tucked at her hip — colour-blocked in mustard, rust and cream with a crisp narrow stripe in a lighter tone, bold separate panels of each; every colour reads clearly at first glance; styled with matte, smooth performance fabric and wraparound sport sunglasses; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: swimming freestyle at an easy pace — one arm reaching forward over the water, her face turned to the side above the surface to breathe.\nSUPPORT: the water holds her up to the chest.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: her arms are placed exactly as the posture describes, moving with the water.\nREACTION: she has tossed her head with a wide, cocky grin, her eyebrows raised in a challenge. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim conductor's baton of light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-22",
+ "record": "records/cairo-cairotower/cyberpunk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cairo-cairotower",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "cairo-cairotower": {
+    "era": "now",
+    "place": "sea_pool",
+    "ofam": "active",
+    "item": "ac_kneeskin_race",
+    "treeV": 2,
+    "prop": "",
+    "preset": "swim_crawl_env",
+    "use": "",
+    "posture": "swim_crawl",
+    "support": "water",
+    "frame": "environmental",
+    "body": "side",
+    "head": "with_body",
+    "camera": "high",
+    "right": "swim_arms",
+    "left": "swim_arms",
+    "legs": "",
+    "gaze": "",
+    "expr": "proud",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "vary": 3,
+    "sport": true,
+    "color": "block",
+    "shade": "block_mustard",
+    "ostyle": {
+     "material": "matte_tech",
+     "acc": "sport_sunglasses",
+     "pattern": "stripe"
+    },
+    "situ": "strap",
+    "time": "commute_am",
+    "season": "spring",
+    "turn": "right",
+    "cityWeather": "khamsin",
+    "light": "back",
+    "depth": "flat",
+    "view": "foreground",
+    "spot": "left_third",
+    "temper": {
+     "base": "bold",
+     "second": "bravado"
+    },
+    "reaction": {
+     "id": "bold.face.2",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": false,
+     "ko": "고개 휙 · 자신만만한 웃음",
+     "en": "she has tossed her head with a wide, cocky grin, her eyebrows raised in a challenge",
+     "expr": "proud"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "eadbea58e56512cabd9ea46753fbd5c24340f9a9e07a1084f0e514017529d804",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "5359ca9f135b0df3a6810716424d6f277b648b0e4012747196eb806147b8fcbc",
+  "webp": {
+   "quality": 90
+  },
+  "note": "Original PNG retained; not uploaded."
+ },
+ "execution": "city-cairo-cyberpunk-22fff",
+ "imported": "2026-12-22",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "5359ca9f135b0df3a6810716424d6f277b648b0e4012747196eb806147b8fcbc",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult woman, hair colouring and face; two arms and two legs joined naturally.",
+   "Freestyle swimming motion in a future tidal pool, one shoulder strap slipped while chest remains covered.",
+   "Wide 3:2 pool setting, warm backlight and environmental framing."
+  ]
+ },
+ "acceptance": "User selected world candidate 1; approved all images, registration and normal main updates."
+}

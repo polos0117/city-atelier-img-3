@@ -1,0 +1,158 @@
+{
+ "atelier": "city",
+ "card": "cairo-cairotower",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cairo-cairotower_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "knit",
+   "wear": "sleeves_up"
+  },
+  "era": "now",
+  "place": "planetarium",
+  "ofam": "office",
+  "item": "of_vest_suit",
+  "posture": "recline",
+  "support": "back_lounger",
+  "frame": "chest_up",
+  "body": "side",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "behind_head",
+  "left": "prop",
+  "use": "glass_hold",
+  "legs": "",
+  "gaze": "screen_left",
+  "turn": "left",
+  "time": "past_midnight",
+  "season": "summer",
+  "light": "low_warm",
+  "expr": "amused",
+  "preset": "recline_head",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "bravado"
+  },
+  "reaction": {
+   "id": "bravado.face.1",
+   "sit": "stranger",
+   "lead": "second",
+   "gap": false,
+   "ko": "큰소리 웃음 · 눈썹 떨림",
+   "en": "she puts on a big confident grin while one eyebrow twitches nervously",
+   "expr": "confident"
+  },
+  "wcol": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "cairo-cairotower_cyberpunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+ "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Cairo with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a sleek planetarium dome with a starry sky projected across the ceiling — rows of reclining smart seats, a soft aisle with glowing step lights and a central star projector\nSeason: summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a fitted waistcoat buttoned over a crisp shirt with tailored wide trousers; styled with a soft fine-knit texture and sleeves pushed up to the elbows, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — sandstone gold, Nile blue, papyrus green. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: reclining on her back.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nMOMENT: one arm bends behind her head, the hand cradling the back of her head.\nPROP: she holds a glass of glowing liquor on a lit base by the stem at chest height.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she puts on a big confident grin while one eyebrow twitches nervously. Her face shape and features stay exactly as in the attached image.\n\nCROP: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim conductor's baton of light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-22",
+ "record": "records/cairo-cairotower/cyberpunk-casual7.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cairo-cairotower",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 7,
+  "scenes": {
+   "cairo-cairotower": {
+    "era": "now",
+    "place": "planetarium",
+    "ofam": "office",
+    "treeV": 2,
+    "prop": "",
+    "preset": "recline_head",
+    "use": "glass_hold",
+    "posture": "recline",
+    "support": "back_lounger",
+    "frame": "chest_up",
+    "body": "side",
+    "head": "with_body",
+    "camera": "floor",
+    "right": "behind_head",
+    "left": "prop",
+    "legs": "",
+    "gaze": "screen_left",
+    "item": "of_vest_suit",
+    "expr": "amused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "vary": 3,
+    "wcol": true,
+    "ostyle": {
+     "material": "knit",
+     "wear": "sleeves_up"
+    },
+    "time": "past_midnight",
+    "season": "summer",
+    "staging": "free",
+    "turn": "left",
+    "light": "low_warm",
+    "temper": {
+     "base": "bold",
+     "second": "bravado"
+    },
+    "reaction": {
+     "id": "bravado.face.1",
+     "sit": "stranger",
+     "lead": "second",
+     "gap": false,
+     "ko": "큰소리 웃음 · 눈썹 떨림",
+     "en": "she puts on a big confident grin while one eyebrow twitches nervously",
+     "expr": "confident"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "eadbea58e56512cabd9ea46753fbd5c24340f9a9e07a1084f0e514017529d804",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "4cf4e81487ff31c51a1c77aad114d77bbe157d2fc4f7df80e95d3e170fecddce",
+  "webp": {
+   "quality": 90
+  },
+  "note": "Original PNG retained; not uploaded."
+ },
+ "execution": "city-cairo-cyberpunk-22fff",
+ "imported": "2026-12-22",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "4cf4e81487ff31c51a1c77aad114d77bbe157d2fc4f7df80e95d3e170fecddce",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult face in side profile, violet-green hair and matching eyes.",
+   "Reclining beneath a planetarium dome; one arm bends naturally behind her head, other hand holds the stem of a glowing glass.",
+   "Two connected arms, one visible hand with natural fingers; chest-up landscape crop.",
+   "Waistcoat and open-collar shirt clearly replace the reference costume."
+  ]
+ },
+ "acceptance": "User selected world candidate 1; approved all images, registration and normal main updates."
+}

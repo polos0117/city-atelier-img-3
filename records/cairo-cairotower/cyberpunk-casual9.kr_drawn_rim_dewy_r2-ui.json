@@ -1,0 +1,176 @@
+{
+ "atelier": "city",
+ "card": "cairo-cairotower",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cairo-cairotower_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "w_reflect_nylon",
+   "wear": "cuffed",
+   "acc": "baseball_cap",
+   "pattern": "plain",
+   "placement": "piping"
+  },
+  "era": "now",
+  "place": "paraglider_sky",
+  "ofam": "outdoor",
+  "item": "od_rain_poncho",
+  "posture": "sit_harness",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "lines_both",
+  "left": "lines_both",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_left",
+  "turn": "left",
+  "time": "midday",
+  "moment": "grass_skirt",
+  "season": "spring",
+  "cityWeather": "khamsin",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "tonal",
+  "shade": "tonal_brown",
+  "expr": "pensive",
+  "preset": "harness_side",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "bravado"
+  },
+  "reaction": {
+   "id": "bold.any.2",
+   "sit": "familiar",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 젖히고 턱 높이",
+   "en": "she throws her shoulders back and lifts her chin high, her chest out and her whole upper body open",
+   "expr": "confident"
+  },
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "cairo-cairotower_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Cairo with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: high above a valley of towers under a light-wing glider canopy, glowing lines rising from her harness\nSeason: spring — warm, quickly heating days under a pale sky, and now and then a hot, dusty wind blowing in from the desert.\nWeather: a hot desert wind — dry gusts carrying sand and dust into the city, the sun a pale disc in an ochre haze.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: a few blades of grass cling to the hem of her clothes.\nOutfit: a hooded rain poncho over a fitted base layer and waterproof trousers — in layered browns — sand, camel and chocolate, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance; styled with smooth ripstop nylon with thin reflective piping, the hems neatly cuffed and a soft baseball cap, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: seated in the flight harness high above the ground, her legs hanging free.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body facing the camera; head tilted slightly, her face turned a little toward the left of the frame; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: both hands hold the lines above her shoulders.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she throws her shoulders back and lifts her chin high, her chest out and her whole upper body open. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim conductor's baton of light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-22",
+ "record": "records/cairo-cairotower/cyberpunk-casual9.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cairo-cairotower",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 9,
+  "scenes": {
+   "cairo-cairotower": {
+    "era": "now",
+    "place": "paraglider_sky",
+    "ofam": "outdoor",
+    "treeV": 2,
+    "prop": "",
+    "preset": "harness_side",
+    "use": "",
+    "posture": "sit_harness",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front",
+    "head": "tilt",
+    "camera": "high",
+    "right": "lines_both",
+    "left": "lines_both",
+    "legs": "",
+    "gaze": "screen_left",
+    "item": "od_rain_poncho",
+    "expr": "pensive",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "vary": 3,
+    "color": "tonal",
+    "shade": "tonal_brown",
+    "ostyle": {
+     "material": "w_reflect_nylon",
+     "wear": "cuffed",
+     "acc": "baseball_cap",
+     "pattern": "plain",
+     "placement": "piping"
+    },
+    "time": "midday",
+    "season": "spring",
+    "staging": "free",
+    "turn": "left",
+    "cityWeather": "khamsin",
+    "light": "back",
+    "depth": "deep",
+    "view": "foreground",
+    "spot": "left_third",
+    "moment": "grass_skirt",
+    "temper": {
+     "base": "bold",
+     "second": "bravado"
+    },
+    "reaction": {
+     "id": "bold.any.2",
+     "sit": "familiar",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 젖히고 턱 높이",
+     "en": "she throws her shoulders back and lifts her chin high, her chest out and her whole upper body open",
+     "expr": "confident"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "eadbea58e56512cabd9ea46753fbd5c24340f9a9e07a1084f0e514017529d804",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "48296c634a46a6485a1d0b7ce2b1f77f9b7ece7f0dcf50ee35eb03056b971094",
+  "webp": {
+   "quality": 90
+  },
+  "note": "Original PNG retained; not uploaded."
+ },
+ "execution": "city-cairo-cyberpunk-22fff",
+ "imported": "2026-12-22",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "48296c634a46a6485a1d0b7ce2b1f77f9b7ece7f0dcf50ee35eb03056b971094",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult woman in a suspended flight harness under a translucent wing canopy.",
+   "Two hands hold separate suspension straps, both arms visibly connected; seated thighs natural.",
+   "Image looks toward the viewer rather than frame-left; rainwear became open poncho, shorts and tall boots rather than waterproof trousers."
+  ],
+  "cause": "Planned gaze and waterproof trousers differ from generated interpretation; retained without regeneration."
+ },
+ "acceptance": "User selected world candidate 1; approved all images, registration and normal main updates."
+}

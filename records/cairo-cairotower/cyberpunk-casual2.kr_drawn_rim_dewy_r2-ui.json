@@ -1,0 +1,149 @@
+{
+ "atelier": "city",
+ "card": "cairo-cairotower",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cairo-cairotower_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "off_shoulder",
+   "layer": "sheer_robe",
+   "acc": "hair_ribbon"
+  },
+  "era": "now",
+  "place": "orbit_playroom",
+  "ofam": "lingerie",
+  "item": "lg_couture_drape",
+  "posture": "float_zg",
+  "support": "zero_g",
+  "frame": "three_quarter",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "float_tucked",
+  "gaze": "camera",
+  "moment": "zg_hair",
+  "season": "summer",
+  "light": "top",
+  "spot": "right_third",
+  "depth": "flat",
+  "view": "foreground",
+  "expr": "lip_bite",
+  "preset": "zg_lookback",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "bravado"
+  },
+  "reaction": null,
+  "wcol": true,
+  "wdet": true,
+  "vary": 3
+ },
+ "file": "cairo-cairotower_cyberpunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+ "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Cairo with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a weightless recreation room at the top station of the city's orbital elevator — padded walls all around, soft foam balls and hoops drifting in the air, padded handrails and a wide window onto the planet far below\nSeason: summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nLight direction: a pool of light from above, the surroundings dimmer.\nSmall moment: her hair drifts up and fans out softly around her head, weightless.\nOutfit: a draped satin bustier gathered into a large knot at the bust over matching briefs; styled with worn slipping down off one shoulder, a sheer chiffon robe falling open over it and a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — sandstone gold, Nile blue, papyrus green. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: floating weightless in mid-air with nothing beneath her — her body drifts at a gentle tilt, her feet touch no floor, and loose hair and fabric drift softly around her as if underwater.\nSUPPORT: nothing holds her up — she floats free in weightlessness.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters away from the camera; looking back over her own left shoulder — the shoulder on the image's left side: her chin comes to rest just above that shoulder, which dips slightly toward the camera, and her upper back turns a little with her head so her shoulder blade and the curve of her spine show, while her hips stay turned away — a natural, unhurried glance back; camera at her eye level; her chest stays turned away — never a full twist that squares her chest to the camera; the look-back comes from her head and a slight turn of her upper back only; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — her far arm, on the image's right side, mostly hidden behind her body — at most its hand shows beside her hip.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her near arm, on the image's left side toward the camera.\nLEGS: knees loosely drawn up, lower legs relaxed in the air.\nGAZE: she looks into the camera.\nEXPRESSION: lower lip caught lightly between her teeth, eyes half-lidded and steady.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim conductor's baton of light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-22",
+ "record": "records/cairo-cairotower/cyberpunk-casual2.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cairo-cairotower",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 2,
+  "scenes": {
+   "cairo-cairotower": {
+    "era": "now",
+    "place": "orbit_playroom",
+    "ofam": "lingerie",
+    "treeV": 2,
+    "prop": "",
+    "preset": "zg_lookback",
+    "use": "",
+    "posture": "float_zg",
+    "support": "zero_g",
+    "frame": "three_quarter",
+    "body": "rear_3q",
+    "head": "over_shoulder",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "legs": "float_tucked",
+    "gaze": "camera",
+    "item": "lg_couture_drape",
+    "expr": "lip_bite",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "wcol": true,
+    "wdet": true,
+    "ostyle": {
+     "wear": "off_shoulder",
+     "layer": "sheer_robe",
+     "acc": "hair_ribbon"
+    },
+    "season": "summer",
+    "light": "top",
+    "depth": "flat",
+    "view": "foreground",
+    "spot": "right_third",
+    "moment": "zg_hair",
+    "temper": {
+     "base": "bold",
+     "second": "bravado"
+    },
+    "reaction": null,
+    "reactionWhy": "rate"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "eadbea58e56512cabd9ea46753fbd5c24340f9a9e07a1084f0e514017529d804",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "8ddb3797a4fd09b44a883835fd57455ab50d5e398385d737e595d9e364ab4739",
+  "webp": {
+   "quality": 90
+  },
+  "note": "Original PNG retained; not uploaded."
+ },
+ "execution": "city-cairo-cyberpunk-22fff",
+ "imported": "2026-12-22",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "8ddb3797a4fd09b44a883835fd57455ab50d5e398385d737e595d9e364ab4739",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult face and violet-green hair; floating in an orbital recreation cabin.",
+   "Bent knees and both booted feet visible; nearest arm connects naturally, far arm partly occluded by torso.",
+   "Draped lingerie and robe carry the lattice motif; new outfit without the world crown.",
+   "Larger square original will be proportionally reduced for standard WebP."
+  ]
+ },
+ "acceptance": "User selected world candidate 1; approved all images, registration and normal main updates."
+}

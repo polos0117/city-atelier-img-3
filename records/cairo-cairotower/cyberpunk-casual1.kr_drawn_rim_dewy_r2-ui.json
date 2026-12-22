@@ -1,0 +1,169 @@
+{
+ "atelier": "city",
+ "card": "cairo-cairotower",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cairo-cairotower_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "w_iridescent",
+   "fit": "tailored"
+  },
+  "era": "now",
+  "place": "cairo_ahwa_tea",
+  "ofam": "retro",
+  "item": "pinup_swimsuit",
+  "posture": "spin_twirl",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "past_midnight",
+  "event": "c_cairo_dice_throw",
+  "season": "winter",
+  "cityWeather": "winter_shower",
+  "light": "low_warm",
+  "spot": "left_third",
+  "depth": "layered",
+  "lifeMust": true,
+  "expr": "focused",
+  "preset": "spin_twirl_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "bravado"
+  },
+  "reaction": {
+   "id": "bold.any.1",
+   "sit": "ev.challenge",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 펴고 턱 듦",
+   "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+   "expr": "proud"
+  },
+  "poseBy": "event",
+  "wcol": true,
+  "vary": 3
+ },
+ "file": "cairo-cairotower_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Cairo with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a traditional coffeehouse kept two centuries on, opening onto the lane — the same little tables and chairs out on the stones, glasses of sweet tea with fresh mint, warm light strips under the awning and far-future towers glowing above the rooftops.\nAround her, as her world makes them: a small clear glass of sweet black tea with fresh mint leaves on a softly glowing tray; a holographic phone screen projected from her wrist; glowing wireless ear-pieces.\nEVENT — the picture is about this instant, caught mid-way: the old man at the café has just slapped down his last piece and challenged her to roll — she is shaking the dice in her cupped hands, lips pressed together, eyes fixed on her hands.\nSeason: winter — mild, mostly sunny days and cool nights, now and then a brief shower.\nWeather: a rare, sudden winter shower — the dusty streets darkened with rain for a little while.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a 1950s high-waisted pin-up swimsuit; styled with a thin iridescent coated sheen and a close, neatly tailored fit, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — sandstone gold, Nile blue, papyrus green. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has squared her shoulders to it with her chin up and her chest out, owning the moment, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim conductor's baton of light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the regulars crowd around the board and hold their breath — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-22",
+ "record": "records/cairo-cairotower/cyberpunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cairo-cairotower",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "cairo-cairotower": {
+    "era": "now",
+    "place": "cairo_ahwa_tea",
+    "ofam": "retro",
+    "treeV": 2,
+    "prop": "",
+    "preset": "spin_twirl_full",
+    "use": "",
+    "posture": "spin_twirl",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "low",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "pinup_swimsuit",
+    "expr": "focused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "lifeMust": true,
+    "wcol": true,
+    "ostyle": {
+     "material": "w_iridescent",
+     "fit": "tailored"
+    },
+    "event": "c_cairo_dice_throw",
+    "time": "past_midnight",
+    "season": "winter",
+    "cityWeather": "winter_shower",
+    "turn": "",
+    "light": "low_warm",
+    "depth": "layered",
+    "spot": "left_third",
+    "poseBy": "event",
+    "temper": {
+     "base": "bold",
+     "second": "bravado"
+    },
+    "reaction": {
+     "id": "bold.any.1",
+     "sit": "ev.challenge",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 펴고 턱 듦",
+     "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+     "expr": "proud"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "eadbea58e56512cabd9ea46753fbd5c24340f9a9e07a1084f0e514017529d804",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "d77374fed01428ae44d7bb71b464122e89b03f6d3a472036cc9c8457f3395520",
+  "webp": {
+   "quality": 90
+  },
+  "note": "Original PNG retained; not uploaded."
+ },
+ "execution": "city-cairo-cyberpunk-22fff",
+ "imported": "2026-12-22",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "d77374fed01428ae44d7bb71b464122e89b03f6d3a472036cc9c8457f3395520",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Same violet and sea-green hair and Egyptian adult woman.",
+   "Both arms join naturally; both hands cup luminous dice; complete legs and boots.",
+   "Futuristic ahwa, mint tea and dice game event are readable."
+  ]
+ },
+ "acceptance": "User selected world candidate 1; approved all images, registration and normal main updates."
+}
