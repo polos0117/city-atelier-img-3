@@ -1,0 +1,172 @@
+{
+ "atelier": "city",
+ "card": "busan-taejongdae",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {},
+  "era": "now",
+  "place": "waterpark_slide",
+  "ofam": "swimwear",
+  "item": "asymmetric_swim",
+  "posture": "soak",
+  "support": "water",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "kind": "hold",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "commute_pm",
+  "event": "umbrella_flip",
+  "season": "typhoon",
+  "cityWeather": "typhoon_rain",
+  "hair": "twin_tails",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "deep",
+  "expr": "amused",
+  "preset": "soak_prop",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "aloof",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "aloof.face.1",
+   "sit": "ev.mishap",
+   "lead": "base",
+   "gap": false,
+   "ko": "무심한 얼굴 · 눈 비낌",
+   "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+   "expr": "bored"
+  },
+  "poseBy": "event",
+  "wcol": true,
+  "vary": 3
+ },
+ "file": "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Busan — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Busan as her world knows it — a harbour city of a myth-world on a deep blue bay: whitewashed stone and dark pine wood, gently upswept grey-tiled eaves, sailcloth, rope and polished ship's timber, lantern-light and drifting spirit lights, camellia blossoms with softly glowing red petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the great bridge, the white tower, fireworks or a skyline unless the place below names them.\n\nPlace: the splash pool at the foot of tall twisting water slides, spray hanging in the sun and a shallow ledge to climb out on\nEVENT — the picture is about this instant, caught mid-way: the wind has just flipped her umbrella inside out — she is wrestling it with both hands in the rain, squinting against the gust.\nSeason: late summer, the typhoon season — hot, humid and rainy, with storms sweeping in from the sea.\nWeather: a typhoon brushing past — gusting wind, rain driving sideways and high grey waves.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; light glittering off the water, dappling her skin.\nHair: her hair in two low, loose twin tails — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: an asymmetric one-shoulder swimsuit with a clean diagonal neckline, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — dark evergreen and sea-cliff grey, with sea-foam white and a gleam of lighthouse gold. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a tall longbow of dark evergreen wood tipped with silver — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-27",
+ "record": "records/busan-taejongdae/fantasy-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "busan-taejongdae",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "busan-taejongdae": {
+    "era": "now",
+    "place": "waterpark_slide",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "soak_prop",
+    "use": "",
+    "kind": "hold",
+    "posture": "soak",
+    "support": "water",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "asymmetric_swim",
+    "expr": "amused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "wcol": true,
+    "ostyle": {},
+    "event": "umbrella_flip",
+    "time": "commute_pm",
+    "hair": "twin_tails",
+    "season": "typhoon",
+    "cityWeather": "typhoon_rain",
+    "turn": "",
+    "light": "side",
+    "depth": "deep",
+    "spot": "right_third",
+    "poseBy": "event",
+    "temper": {
+     "base": "aloof",
+     "second": "wary"
+    },
+    "reaction": {
+     "id": "aloof.face.1",
+     "sit": "ev.mishap",
+     "lead": "base",
+     "gap": false,
+     "ko": "무심한 얼굴 · 눈 비낌",
+     "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+     "expr": "bored"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "f7285b26f98b1f38358b408c78a317196ab388d2942803521727389932aa0484",
+  "size": [
+   1254,
+   1254
+  ],
+  "output_size": [
+   1024,
+   1024
+  ],
+  "png_sha256": "3c4051b0854bf226363c28c9c3c6fe2dcff051f938402a0b4d04de3392db2663",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original kept locally; only WebP uploaded."
+ },
+ "execution": "city-taejongdae-fantasy-8057da65",
+ "imported": "2026-12-27",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "3c4051b0854bf226363c28c9c3c6fe2dcff051f938402a0b4d04de3392db2663",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult woman, teal hair and blue eyes where visible, no obvious extra or detached limbs; intimate areas covered.",
+   "Painterly result is polished with strong realistic shading and repeated embroidery; no visible text or watermark.",
+   "Two hands grip inside-out umbrella in rain, fantasy pool and slides behind.",
+   "Rendered close gown-like swimsuit with additional wrap fabric rather than clean one-shoulder silhouette; gaze toward camera instead of event."
+  ],
+  "cause": "Specific pose, wardrobe or framing deviations described in observations; retained as generated."
+ },
+ "acceptance": "User selected world candidate 1 and authorized all casual images, commit and main publication without further confirmation. No exposure-based regeneration."
+}

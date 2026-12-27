@@ -1,0 +1,170 @@
+{
+ "atelier": "city",
+ "card": "busan-taejongdae",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "fit": "midi"
+  },
+  "era": "now",
+  "place": "studio_sound",
+  "ofam": "office",
+  "item": "of_bow_blouse",
+  "posture": "sit_lean",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "guitar_play",
+  "legs": "knees_together",
+  "gaze": "",
+  "turn": "right",
+  "time": "past_midnight",
+  "season": "winter",
+  "hair": "braid",
+  "light": "low_warm",
+  "spot": "right_third",
+  "depth": "flat",
+  "view": "foreground",
+  "denier": "d60",
+  "expr": "pensive",
+  "preset": "table_lean_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "aloof",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "wary.stranger.2",
+   "sit": "stranger",
+   "lead": "second",
+   "gap": false,
+   "ko": "팔꿈치 붙이고 곁눈질",
+   "en": "she keeps herself pulled in tight with her chin drawn back, eyeing the crowd from the corner of her eye",
+   "expr": "pensive"
+  },
+  "wcol": true,
+  "vary": 3
+ },
+ "file": "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Busan — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Busan as her world knows it — a harbour city of a myth-world on a deep blue bay: whitewashed stone and dark pine wood, gently upswept grey-tiled eaves, sailcloth, rope and polished ship's timber, lantern-light and drifting spirit lights, camellia blossoms with softly glowing red petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the great bridge, the white tower, fireworks or a skyline unless the place below names them.\n\nPlace: a foley recording booth with microphones and boxes of noisy props\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nHair: her hair in a single loose braid over one shoulder — same colour and length as the attached image.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a tie-neck bow blouse tucked into an A-line skirt with tights; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 60-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 40-denier nylon; shorts, skirts, leather and other heavy materials stay opaque; styled with a mid-calf length, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — dark evergreen and sea-cliff grey, with sea-foam white and a gleam of lighthouse gold. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: seated, leaning slightly forward toward the table.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she plays an acoustic guitar — her own right hand strums the strings over the sound hole, her own left hand frets chords on the neck.\nLEGS: knees together, feet slightly apart.\nREACTION: she keeps herself pulled in tight with her chin drawn back, eyeing the crowd from the corner of her eye. Her face shape and features stay exactly as in the attached image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a tall longbow of dark evergreen wood tipped with silver — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-27",
+ "record": "records/busan-taejongdae/fantasy-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "busan-taejongdae",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "busan-taejongdae": {
+    "era": "now",
+    "place": "studio_sound",
+    "ofam": "office",
+    "treeV": 2,
+    "prop": "",
+    "preset": "table_lean_use",
+    "use": "guitar_play",
+    "posture": "sit_lean",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "prop",
+    "left": "prop",
+    "legs": "knees_together",
+    "gaze": "",
+    "item": "of_bow_blouse",
+    "expr": "pensive",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "wcol": true,
+    "denier": "d60",
+    "ostyle": {
+     "fit": "midi"
+    },
+    "time": "past_midnight",
+    "hair": "braid",
+    "season": "winter",
+    "turn": "right",
+    "light": "low_warm",
+    "depth": "flat",
+    "view": "foreground",
+    "spot": "right_third",
+    "temper": {
+     "base": "aloof",
+     "second": "wary"
+    },
+    "reaction": {
+     "id": "wary.stranger.2",
+     "sit": "stranger",
+     "lead": "second",
+     "gap": false,
+     "ko": "팔꿈치 붙이고 곁눈질",
+     "en": "she keeps herself pulled in tight with her chin drawn back, eyeing the crowd from the corner of her eye",
+     "expr": "pensive"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "f7285b26f98b1f38358b408c78a317196ab388d2942803521727389932aa0484",
+  "size": [
+   1254,
+   1254
+  ],
+  "output_size": [
+   1024,
+   1024
+  ],
+  "png_sha256": "696a21ffcf750d3101ee3c5c754aa01524a351919066e874acd81b943d467046",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original kept locally; only WebP uploaded."
+ },
+ "execution": "city-taejongdae-fantasy-8057da65",
+ "imported": "2026-12-27",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "696a21ffcf750d3101ee3c5c754aa01524a351919066e874acd81b943d467046",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult woman, teal hair and blue eyes where visible, no obvious extra or detached limbs; intimate areas covered.",
+   "Painterly result is polished with strong realistic shading and repeated embroidery; no visible text or watermark.",
+   "Two hands naturally placed on acoustic guitar; chair, timber room and sound-effect props visible.",
+   "Face turns toward camera instead of pure profile; blouse and skirt are reinterpreted as a decorated halter outfit. A microphone remains despite myth-world tool instructions."
+  ],
+  "cause": "Specific pose, wardrobe or framing deviations described in observations; retained as generated."
+ },
+ "acceptance": "User selected world candidate 1 and authorized all casual images, commit and main publication without further confirmation. No exposure-based regeneration."
+}

@@ -1,0 +1,176 @@
+{
+ "atelier": "city",
+ "card": "busan-taejongdae",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_scarf"
+  },
+  "era": "now",
+  "place": "busan_songdo_gondola",
+  "ofam": "active",
+  "item": "archery_top",
+  "posture": "walk",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "kind": "hold",
+  "legs": "",
+  "gaze": "",
+  "time": "midday",
+  "event": "c_busan_glass_floor",
+  "season": "typhoon",
+  "light": "top",
+  "spot": "left_third",
+  "depth": "flat",
+  "view": "foreground",
+  "lifeMust": true,
+  "expr": "flustered",
+  "preset": "walk_lookback",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "aloof",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "wary.ev",
+   "sit": "ev.challenge",
+   "lead": "second",
+   "gap": false,
+   "ko": "고개 · 어깨 뺌",
+   "en": "she has pulled her head and shoulders back away from it, her body drawn in and turned slightly aside",
+   "expr": "serious"
+  },
+  "poseBy": "event",
+  "wcol": true,
+  "wdet": true,
+  "vary": 3
+ },
+ "file": "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Busan — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Busan as her world knows it — a harbour city of a myth-world on a deep blue bay: whitewashed stone and dark pine wood, gently upswept grey-tiled eaves, sailcloth, rope and polished ship's timber, lantern-light and drifting spirit lights, camellia blossoms with softly glowing red petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the great bridge, the white tower, fireworks or a skyline unless the place below names them.\n\nPlace: inside a little crystal gondola gliding on a golden cable high over a pine-fringed beach and the sea toward a small rocky island, the waves glittering far below.\nAround her, as her world makes them: a brass-bound memory glass that keeps a captured image; an embroidered silk pouch on a braided cord; a wax-sealed travel token.\nEVENT — the picture is about this instant, caught mid-way: the gondola has just glided out over the sea and she is looking down through the clear glass floor at the waves far below — knees locked, one hand flat on the window.\nSeason: late summer, the typhoon season — hot, humid and rainy, with storms sweeping in from the sea.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a fitted archery top with an arm guard; styled with a printed scarf tied as a headband, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — dark evergreen and sea-cliff grey, with sea-foam white and a gleam of lighthouse gold. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has pulled her head and shoulders back away from it, her body drawn in and turned slightly aside, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a tall longbow of dark evergreen wood tipped with silver — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — her friend beside her refuses to look down — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-27",
+ "record": "records/busan-taejongdae/fantasy-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "busan-taejongdae",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "busan-taejongdae": {
+    "era": "now",
+    "place": "busan_songdo_gondola",
+    "ofam": "active",
+    "treeV": 2,
+    "prop": "",
+    "preset": "walk_lookback",
+    "use": "",
+    "kind": "hold",
+    "posture": "walk",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "rear_3q",
+    "head": "over_shoulder",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "archery_top",
+    "expr": "flustered",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "lifeMust": true,
+    "wcol": true,
+    "wdet": true,
+    "ostyle": {
+     "acc": "hair_scarf"
+    },
+    "event": "c_busan_glass_floor",
+    "time": "midday",
+    "season": "typhoon",
+    "light": "top",
+    "depth": "flat",
+    "view": "foreground",
+    "spot": "left_third",
+    "poseBy": "event",
+    "temper": {
+     "base": "aloof",
+     "second": "wary"
+    },
+    "reaction": {
+     "id": "wary.ev",
+     "sit": "ev.challenge",
+     "lead": "second",
+     "gap": false,
+     "ko": "고개 · 어깨 뺌",
+     "en": "she has pulled her head and shoulders back away from it, her body drawn in and turned slightly aside",
+     "expr": "serious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "f7285b26f98b1f38358b408c78a317196ab388d2942803521727389932aa0484",
+  "size": [
+   1254,
+   1254
+  ],
+  "output_size": [
+   1024,
+   1024
+  ],
+  "png_sha256": "e66fb590cfda00af673f63db3e2d22cd1ce8f99c567bafd5a06f111e97c08a85",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original kept locally; only WebP uploaded."
+ },
+ "execution": "city-taejongdae-fantasy-8057da65",
+ "imported": "2026-12-27",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "e66fb590cfda00af673f63db3e2d22cd1ce8f99c567bafd5a06f111e97c08a85",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult woman, teal hair and blue eyes where visible, no obvious extra or detached limbs; intimate areas covered.",
+   "Painterly result is polished with strong realistic shading and repeated embroidery; no visible text or watermark.",
+   "Glass gondola floor, waves and adult companion visible. One hand on floor, other near chest; kneeling rather than locked knees in event.",
+   "Archery styling retains decorative forearm armour from reference, exceeding everyday outfit."
+  ],
+  "cause": "Specific pose, wardrobe or framing deviations described in observations; retained as generated."
+ },
+ "acceptance": "User selected world candidate 1 and authorized all casual images, commit and main publication without further confirmation. No exposure-based regeneration."
+}

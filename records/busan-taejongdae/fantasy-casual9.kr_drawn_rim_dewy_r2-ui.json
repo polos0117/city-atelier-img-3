@@ -1,0 +1,167 @@
+{
+ "atelier": "city",
+ "card": "busan-taejongdae",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "w_handspun",
+   "fit": "tailored",
+   "layer": "vest",
+   "pattern": "plain",
+   "placement": "tonal_layers"
+  },
+  "era": "now",
+  "place": "busan_huinnyeoul_walk",
+  "ofam": "retro",
+  "item": "bowling_shirt_dress",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "rail",
+  "left": "hair_tuck",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "turn": "right",
+  "time": "commute_pm",
+  "season": "early_summer",
+  "cityWeather": "sea_breeze",
+  "hair": "side_tail",
+  "light": "dappled",
+  "spot": "right_third",
+  "depth": "deep",
+  "color": "block",
+  "shade": "block_mustard",
+  "situ": "wind",
+  "expr": "candid",
+  "preset": "rail_sky_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "aloof",
+   "second": "wary"
+  },
+  "reaction": null,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Busan — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Busan as her world knows it — a harbour city of a myth-world on a deep blue bay: whitewashed stone and dark pine wood, gently upswept grey-tiled eaves, sailcloth, rope and polished ship's timber, lantern-light and drifting spirit lights, camellia blossoms with softly glowing red petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the great bridge, the white tower, fireworks or a skyline unless the place below names them.\n\nPlace: a cliff-top path through a little seaside village above the open sea — small houses painted with murals of waves and flowers, ships riding at anchor in the roadstead below and the sea wind tugging at her clothes.\nAround her, as her world makes them: a brass-bound memory glass that keeps a captured image; a bouquet of fresh flowers with softly glowing petals tied with a silk ribbon; a leather waterskin.\nSeason: early summer — warm days kept cooler than inland by the sea breeze.\nWeather: a bright day cooled by a fresh breeze off the sea — wind tugging at hair and hems.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nHair: her hair gathered into a loose low ponytail over one shoulder — same colour and length as the attached image.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a 1950s-style bowling shirt dress with contrast panels and a camp collar, cinched with a belt — colour-blocked in mustard, rust and cream, bold separate panels of each; every colour reads clearly at first glance; styled with a soft hand-spun wool texture, a close, neatly tailored fit and a fitted vest buttoned over it; right now — a strong gust of wind catches her clothes — the hem and every loose piece of fabric lift and flutter, pressing tight against her body line on the windward side, her hair blown to one side, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand tucks hair behind her ear.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: her eyes are lowered.\nEXPRESSION: an unposed in-between expression, mouth caught mid-shape, brows natural.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a tall longbow of dark evergreen wood tipped with silver — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-27",
+ "record": "records/busan-taejongdae/fantasy-casual9.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "busan-taejongdae",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 9,
+  "scenes": {
+   "busan-taejongdae": {
+    "era": "now",
+    "place": "busan_huinnyeoul_walk",
+    "ofam": "retro",
+    "treeV": 2,
+    "prop": "",
+    "preset": "rail_sky_low",
+    "use": "",
+    "posture": "lean_rail",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "high",
+    "right": "rail",
+    "left": "hair_tuck",
+    "legs": "",
+    "gaze": "down",
+    "item": "bowling_shirt_dress",
+    "expr": "candid",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "color": "block",
+    "shade": "block_mustard",
+    "ostyle": {
+     "material": "w_handspun",
+     "fit": "tailored",
+     "layer": "vest",
+     "pattern": "plain",
+     "placement": "tonal_layers"
+    },
+    "situ": "wind",
+    "time": "commute_pm",
+    "hair": "side_tail",
+    "season": "early_summer",
+    "staging": "free",
+    "turn": "right",
+    "cityWeather": "sea_breeze",
+    "light": "dappled",
+    "depth": "deep",
+    "spot": "right_third",
+    "temper": {
+     "base": "aloof",
+     "second": "wary"
+    },
+    "reaction": null,
+    "reactionWhy": "rate"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "f7285b26f98b1f38358b408c78a317196ab388d2942803521727389932aa0484",
+  "size": [
+   1254,
+   1254
+  ],
+  "output_size": [
+   1024,
+   1024
+  ],
+  "png_sha256": "52f7e5be658743c1d04b69422f2e34a555992af26f262f41a84cd03963178bab",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original kept locally; only WebP uploaded."
+ },
+ "execution": "city-taejongdae-fantasy-8057da65",
+ "imported": "2026-12-27",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "52f7e5be658743c1d04b69422f2e34a555992af26f262f41a84cd03963178bab",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult woman, teal hair and blue eyes where visible, no obvious extra or detached limbs; intimate areas covered.",
+   "Painterly result is polished with strong realistic shading and repeated embroidery; no visible text or watermark.",
+   "Waist-up village seaside scene; striped mustard, rust and cream outfit, fitted vest, wind-blown hair.",
+   "One hand brushes hair; other rests near ledge, approximately matching action. Extra memory-glass object appears on ledge."
+  ],
+  "cause": ""
+ },
+ "acceptance": "User selected world candidate 1 and authorized all casual images, commit and main publication without further confirmation. No exposure-based regeneration."
+}

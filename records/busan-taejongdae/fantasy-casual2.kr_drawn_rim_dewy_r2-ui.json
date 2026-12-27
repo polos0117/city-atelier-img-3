@@ -1,0 +1,178 @@
+{
+ "atelier": "city",
+ "card": "busan-taejongdae",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {},
+  "era": "now",
+  "place": "isle_edge",
+  "ofam": "lingerie",
+  "item": "lg_bias_chemise",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "turn_side",
+  "camera": "floor",
+  "right": "gyaru_peace",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "commute_am",
+  "moment": "spirit_wisps",
+  "season": "early_summer",
+  "cityWeather": "sea_breeze",
+  "light": "back",
+  "expr": "wink",
+  "preset": "gyaru_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "aloof",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "wary.face.1",
+   "sit": "camera",
+   "lead": "second",
+   "gap": false,
+   "ko": "눈 가늘게 · 턱 당김",
+   "en": "her eyes have narrowed and her chin has pulled back a little, her brows knitted in suspicion",
+   "expr": "serious"
+  },
+  "wcol": true,
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "the grassy edge of a floating island high in the sky",
+   "layout": "at the very brink",
+   "details": [
+    "other drifting rocks in the distance",
+    "birds wheeling below"
+   ]
+  }
+ },
+ "file": "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Busan — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Busan as her world knows it — a harbour city of a myth-world on a deep blue bay: whitewashed stone and dark pine wood, gently upswept grey-tiled eaves, sailcloth, rope and polished ship's timber, lantern-light and drifting spirit lights, camellia blossoms with softly glowing red petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the great bridge, the white tower, fireworks or a skyline unless the place below names them.\n\nPlace: the grassy edge of a floating island high in the sky, at the very brink — other drifting rocks in the distance and birds wheeling below\nSeason: early summer — warm days kept cooler than inland by the sea breeze.\nWeather: a bright day cooled by a fresh breeze off the sea — wind tugging at hair and hems.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: tiny spirit creatures of light — small glowing wisps with soft translucent wings — hover around her.\nOutfit: a bias-cut satin chemise slip with a cowl neckline falling to mid-thigh, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — dark evergreen and sea-cliff grey, with sea-foam white and a gleam of lighthouse gold. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head turned so the tip of her nose points toward the right of the frame; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nMOMENT: one hand makes a gyaru peace sign — a reversed V, the back of her hand toward the camera, the two fingers resting along her cheek near her chin.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: her eyes have narrowed and her chin has pulled back a little, her brows knitted in suspicion. Her face shape and features stay exactly as in the attached image.\n\nCROP: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a tall longbow of dark evergreen wood tipped with silver — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-27",
+ "record": "records/busan-taejongdae/fantasy-casual2.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "busan-taejongdae",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 2,
+  "scenes": {
+   "busan-taejongdae": {
+    "era": "now",
+    "place": "isle_edge",
+    "ofam": "lingerie",
+    "treeV": 2,
+    "prop": "",
+    "preset": "gyaru_chest",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "chest_up",
+    "body": "front",
+    "head": "turn_side",
+    "camera": "floor",
+    "right": "gyaru_peace",
+    "left": "out",
+    "legs": "",
+    "gaze": "camera",
+    "item": "lg_bias_chemise",
+    "expr": "wink",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "wcol": true,
+    "ostyle": {},
+    "time": "commute_am",
+    "season": "early_summer",
+    "staging": "free",
+    "turn": "right",
+    "cityWeather": "sea_breeze",
+    "light": "back",
+    "moment": "spirit_wisps",
+    "placeParts": {
+     "core": "the grassy edge of a floating island high in the sky",
+     "layout": "at the very brink",
+     "details": [
+      "other drifting rocks in the distance",
+      "birds wheeling below"
+     ]
+    },
+    "temper": {
+     "base": "aloof",
+     "second": "wary"
+    },
+    "reaction": {
+     "id": "wary.face.1",
+     "sit": "camera",
+     "lead": "second",
+     "gap": false,
+     "ko": "눈 가늘게 · 턱 당김",
+     "en": "her eyes have narrowed and her chin has pulled back a little, her brows knitted in suspicion",
+     "expr": "serious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "f7285b26f98b1f38358b408c78a317196ab388d2942803521727389932aa0484",
+  "size": [
+   1024,
+   1536
+  ],
+  "output_size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "b0531bc15d69150f9fca5dfcc1dc351c081db40d7121c07f03b23a66551e54b3",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original kept locally; only WebP uploaded."
+ },
+ "execution": "city-taejongdae-fantasy-8057da65",
+ "imported": "2026-12-27",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "b0531bc15d69150f9fca5dfcc1dc351c081db40d7121c07f03b23a66551e54b3",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult woman, teal hair and blue eyes where visible, no obvious extra or detached limbs; intimate areas covered.",
+   "Painterly result is polished with strong realistic shading and repeated embroidery; no visible text or watermark.",
+   "Chest-up framing, peace gesture, small spirits and cliff-edge floating island visible.",
+   "Draped green slip and embroidered shawl resemble reference details more than a plain bias-cut chemise."
+  ],
+  "cause": "Specific pose, wardrobe or framing deviations described in observations; retained as generated."
+ },
+ "acceptance": "User selected world candidate 1 and authorized all casual images, commit and main publication without further confirmation. No exposure-based regeneration."
+}

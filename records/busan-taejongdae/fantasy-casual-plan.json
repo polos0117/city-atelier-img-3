@@ -1,0 +1,646 @@
+{
+ "card": "busan-taejongdae",
+ "world": "fantasy",
+ "seed": 805765,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:busan_songdo_gondola · lingerie · swimwear · roleplay · cosplay:naruto_boruto_era/Anko Mitarashi/festival · situ:wind · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 2769,
+  "cosplay": {
+   "rows": 231
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "busan_songdo_gondola",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_lookback",
+   "use": "",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "archery_top",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "acc": "hair_scarf"
+   },
+   "event": "c_busan_glass_floor",
+   "time": "midday",
+   "season": "typhoon",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 · 어깨 뺌",
+    "en": "she has pulled her head and shoulders back away from it, her body drawn in and turned slightly aside",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "isle_edge",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "gyaru_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "gyaru_peace",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_bias_chemise",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {},
+   "time": "commute_am",
+   "season": "early_summer",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "sea_breeze",
+   "light": "back",
+   "moment": "spirit_wisps",
+   "placeParts": {
+    "core": "the grassy edge of a floating island high in the sky",
+    "layout": "at the very brink",
+    "details": [
+     "other drifting rocks in the distance",
+     "birds wheeling below"
+    ]
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.face.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "눈 가늘게 · 턱 당김",
+    "en": "her eyes have narrowed and her chin has pulled back a little, her brows knitted in suspicion",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "waterpark_slide",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_prop",
+   "use": "",
+   "kind": "hold",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "asymmetric_swim",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {},
+   "event": "umbrella_flip",
+   "time": "commute_pm",
+   "hair": "twin_tails",
+   "season": "typhoon",
+   "cityWeather": "typhoon_rain",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "aloof.face.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "무심한 얼굴 · 눈 비낌",
+    "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "spirit_spring",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_eye",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "cheek",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "screen_left",
+   "item": "retro_racer",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "deep",
+   "shade": "pine",
+   "ostyle": {
+    "pattern": "plain",
+    "placement": "accent_repeat"
+   },
+   "time": "dawn",
+   "season": "summer",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "muggy",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "moment": "petals_rise",
+   "placeParts": {
+    "core": "a clear spring glowing with soft blue light in a mossy grotto",
+    "layout": "under a rough rock arch",
+    "details": [
+     "trailing ivy",
+     "smooth stepping stones"
+    ]
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "arcade_hall",
+   "ofam": "game_cosplay",
+   "item": "gc_festival__yukata_daily",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "naruto_boruto_era",
+    "character": "Anko Mitarashi",
+    "cut": "festival",
+    "round": 1,
+    "outfit": {
+     "key": "gc_festival__yukata_daily",
+     "design": "cosplay.festival.yukata_daily",
+     "ko": "짧은 유카타",
+     "en": "a short summer yukata wrapped left over right, with a high-thigh hem and an obi tied at the back",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "traditional",
+      "item": "yukata_daily"
+     }
+    }
+   },
+   "event": "wear_robe_sleeve_cup",
+   "time": "night_out",
+   "season": "spring",
+   "turn": "",
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "aloof.face.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆눈질 한 번 · 입 그대로",
+    "en": "she gives it one flat sideways glance from the corner of her eye, her chin level and her mouth unmoved",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "studio_sound",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_lean_use",
+   "use": "guitar_play",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "",
+   "item": "of_bow_blouse",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "denier": "d60",
+   "ostyle": {
+    "fit": "midi"
+   },
+   "time": "past_midnight",
+   "hair": "braid",
+   "season": "winter",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "팔꿈치 붙이고 곁눈질",
+    "en": "she keeps herself pulled in tight with her chin drawn back, eyeing the crowd from the corner of her eye",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "busan_gwangalli_night",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_full",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "skirt_spread",
+   "left": "skirt_spread",
+   "legs": "",
+   "gaze": "camera",
+   "item": "yami_kawaii",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "ostyle": {
+    "material": "velvet",
+    "acc": "square_glasses",
+    "pattern": "check"
+   },
+   "time": "night_out",
+   "season": "winter",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "winter_wind",
+   "light": "top",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "street_mall",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "bag_carry",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "gt_batwing",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "black_cobalt",
+   "ostyle": {
+    "material": "crushed_velvet",
+    "fit": "tailored",
+    "layer": "shawl",
+    "pattern": "lace"
+   },
+   "time": "past_midnight",
+   "season": "typhoon",
+   "light": "side",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "low_small"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "busan_huinnyeoul_walk",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "rail",
+   "left": "hair_tuck",
+   "legs": "",
+   "gaze": "down",
+   "item": "bowling_shirt_dress",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_mustard",
+   "ostyle": {
+    "material": "w_handspun",
+    "fit": "tailored",
+    "layer": "vest",
+    "pattern": "plain",
+    "placement": "tonal_layers"
+   },
+   "situ": "wind",
+   "time": "commute_pm",
+   "hair": "side_tail",
+   "season": "early_summer",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "sea_breeze",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "right_third",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a corner boteco — standing at a waist-high railing or sill",
+    "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+    "a carnival bloco — standing",
+    "a playful indoor clockwork miniature golf course — kneeling on the ground",
+    "a themed concept café of pastel booths — plays with a brass lever box wired to a clockwork game cabinet in both hands",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying back in a woven hammock slung between two posts",
+    "watching a game of footvolley on the beach — standing shin-deep in the shallows",
+    "a sunlit breakfast corner in the early morning — perched on a ledge or edge",
+    "riding the cable car high over Songdo Beach — carries a brass-bound memory glass that keeps a captured image by its grip at her side",
+    "the grassy edge of a floating island high in the sky — standing",
+    "the splash pool at the foot of tall twisting water slides — clutches a small oilskin pouch on a cord hanging at her chest",
+    "a clear spring glowing with soft blue light in a mossy grotto — crouching down low",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — plays with a carved crystal game orb that lights up under her thumbs in both hands",
+    "a foley recording booth with microphones and boxes of noisy props — plays an acoustic guitar",
+    "a beachfront bar on Gwangalli Beach at night — dropping into a curtain-call curtsy",
+    "a shopping mall atrium with a fountain and glass railings — carries a woven willow basket at her side",
+    "a walk along the cliff-top lanes of Huinnyeoul Culture Village — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "ferry",
+    "pastry"
+   ],
+   "time": "dawn",
+   "evkind": "festival",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "asymmetric_swim",
+   "gsitu": "free",
+   "recent": [
+    "a corner boteco — standing at a waist-high railing or sill",
+    "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+    "a carnival bloco — standing",
+    "a playful indoor clockwork miniature golf course — kneeling on the ground",
+    "a themed concept café of pastel booths — plays with a brass lever box wired to a clockwork game cabinet in both hands",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying back in a woven hammock slung between two posts",
+    "watching a game of footvolley on the beach — standing shin-deep in the shallows",
+    "a sunlit breakfast corner in the early morning — perched on a ledge or edge",
+    "riding the cable car high over Songdo Beach — carries a brass-bound memory glass that keeps a captured image by its grip at her side",
+    "the grassy edge of a floating island high in the sky — standing",
+    "the splash pool at the foot of tall twisting water slides — clutches a small oilskin pouch on a cord hanging at her chest",
+    "a clear spring glowing with soft blue light in a mossy grotto — crouching down low",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — plays with a carved crystal game orb that lights up under her thumbs in both hands",
+    "a foley recording booth with microphones and boxes of noisy props — plays an acoustic guitar",
+    "a beachfront bar on Gwangalli Beach at night — dropping into a curtain-call curtsy",
+    "a shopping mall atrium with a fountain and glass railings — carries a woven willow basket at her side",
+    "a walk along the cliff-top lanes of Huinnyeoul Culture Village — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "ferry",
+    "pastry"
+   ],
+   "time": "midday",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   }
+  }
+ ]
+}
