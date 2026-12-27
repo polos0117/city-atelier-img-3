@@ -1,0 +1,175 @@
+{
+ "atelier": "city",
+ "card": "busan-gwanganbridge",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "busan-gwanganbridge_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "fit": "tailored"
+  },
+  "era": "now",
+  "place": "busan_eomuk_cart",
+  "ofam": "retro",
+  "item": "power_glam",
+  "posture": "puddle_hop",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "low",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "commute_pm",
+  "event": "c_busan_broth_cup",
+  "season": "winter",
+  "cityWeather": "winter_wind",
+  "light": "dappled",
+  "spot": "right_third",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "block",
+  "shade": "block_mustard",
+  "expr": "soft_smile",
+  "preset": "puddle_hop_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "aloof",
+   "second": "tidy"
+  },
+  "reaction": {
+   "id": "aloof.ev.encounter",
+   "sit": "ev.encounter",
+   "lead": "base",
+   "gap": false,
+   "ko": "몸은 그대로 살짝 끄덕",
+   "en": "she gives them a single slight nod without turning her body toward them, her shoulders loose",
+   "expr": "half_smile"
+  },
+  "poseBy": "event",
+  "vary": 3
+ },
+ "file": "busan-gwanganbridge_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Busan — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Busan as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Busan with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a compact street-food cart on a cold evening two centuries on — long skewers of pressed fish cake simmering in a softly glowing induction pot, steam rising through layers of light and a floating menu in abstract shapes.\nAround her, as her world makes them: long skewers of pressed fish cake dripping with hot broth, and a self-heating cup of broth with a glowing band; a self-heating tumbler with a glowing band; neon and holographic shop signs in abstract shapes, no readable letters.\nEVENT — the picture is about this instant, caught mid-way: the stall owner has just ladled hot broth into a cup and handed it over the steaming pot — she is cupping it with both hands, steam fogging around her face.\nSeason: winter — cool, dry and windy, milder than the rest of the country.\nWeather: a cool, dry winter day — a strong wind off the sea under a pale clear sky.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: an 1980s sequined mini dress with strong padded shoulders — colour-blocked in mustard, rust and cream, bold separate panels of each; every colour reads clearly at first glance; styled with a close, neatly tailored fit, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she gives them a single slight nod without turning her body toward them, her shoulders loose, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim baton of clear glass that trails a ribbon of shifting coloured light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the people at the stall slurp their skewers beside her — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-27",
+ "record": "records/busan-gwanganbridge/cyberpunk-casual9.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "busan-gwanganbridge",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 9,
+  "scenes": {
+   "busan-gwanganbridge": {
+    "era": "now",
+    "place": "busan_eomuk_cart",
+    "ofam": "retro",
+    "treeV": 2,
+    "prop": "",
+    "preset": "puddle_hop_full",
+    "use": "",
+    "posture": "puddle_hop",
+    "support": "none",
+    "frame": "full_body",
+    "body": "side",
+    "head": "with_body",
+    "camera": "low",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "power_glam",
+    "expr": "soft_smile",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "color": "block",
+    "shade": "block_mustard",
+    "ostyle": {
+     "fit": "tailored"
+    },
+    "event": "c_busan_broth_cup",
+    "time": "commute_pm",
+    "season": "winter",
+    "cityWeather": "winter_wind",
+    "turn": "",
+    "light": "dappled",
+    "depth": "deep",
+    "view": "foreground",
+    "spot": "right_third",
+    "poseBy": "event",
+    "temper": {
+     "base": "aloof",
+     "second": "tidy"
+    },
+    "reaction": {
+     "id": "aloof.ev.encounter",
+     "sit": "ev.encounter",
+     "lead": "base",
+     "gap": false,
+     "ko": "몸은 그대로 살짝 끄덕",
+     "en": "she gives them a single slight nod without turning her body toward them, her shoulders loose",
+     "expr": "half_smile"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "36bccda4316d8053fa15b940130c6c7605aea452f17aa06b0801cb8e1734875c",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "3e31fbb27feea264bf412d180c1add2ca1e03c450651c02e47fd802d1484e39f",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "선택한 세계컷 4번을 참고 이미지로 첨부. 원본 PNG는 Git에 올리지 않음."
+ },
+ "execution": "city-gwangan-cyberpunk-f527",
+ "imported": "2026-12-27",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "3e31fbb27feea264bf412d180c1add2ca1e03c450651c02e47fd802d1484e39f",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "첨부 세계컷의 성인 여성·하늘색 묶음머리 유지. 보이는 팔다리와 손 연결 정상. 로고·워터마크 없음.",
+   "얼굴 광택과 매끈한 렌더 질감이 기본 2D 붓결보다 강함.",
+   "어묵 노점에서 뜨거운 국물 컵을 받은 순간 표현. 계획의 뛰어넘기 동작은 누락됨."
+  ],
+  "cause": "화풍 또는 일부 계획 반영 차이. 규칙에 따라 검수 차이를 기록하고 재생성 없이 등록."
+ },
+ "acceptance": "user selected world 4; authorized QA and normal main update"
+}

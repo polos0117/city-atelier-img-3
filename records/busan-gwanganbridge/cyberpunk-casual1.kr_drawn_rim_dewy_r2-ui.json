@@ -1,0 +1,167 @@
+{
+ "atelier": "city",
+ "card": "busan-gwanganbridge",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "busan-gwanganbridge_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "w_iridescent"
+  },
+  "era": "now",
+  "place": "busan_dwaeji_gukbap",
+  "ofam": "dongtan",
+  "item": "dt_leopard_bodycon",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "high",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "night_out",
+  "season": "typhoon",
+  "light": "top",
+  "spot": "low_small",
+  "depth": "layered",
+  "lifeMust": true,
+  "expr": "nostalgic",
+  "preset": "worm_stand_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "aloof",
+   "second": "tidy"
+  },
+  "reaction": {
+   "id": "aloof.camera.4+tidy.accent",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "렌즈를 겨우 한 번 · 옷 주름 펴기",
+   "en": "she barely glances at the lens, her chin level and her face carefully bored; her right hand smooths a crease out of her clothes",
+   "expr": "bored"
+  },
+  "wdet": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "busan-gwanganbridge_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Busan — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Busan as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Busan with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: an all-night soup bar two centuries on — a curved counter of warm-lit smart glass, a great steel cauldron of milky bone broth behind it and a steaming bowl of soup with rice, chives and little dishes of salted shrimp and kimchi.\nAround her, as her world makes them: a heavy heat-keeping bowl of steaming milky pork-bone soup with rice and chopped chives, a faint glowing rim; heat-sealed takeaway trays with glowing lids; a glass of glowing liquor on a lit base.\nSeason: late summer, the typhoon season — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; lamps lit inside, the window dark with night.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a long-sleeved leopard-print bodycon mini dress with a deep scoop back and strappy heels; styled with a thin iridescent coated sheen, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera slightly above, looking down at her; she is small in the lower part of the frame, the place rising above her; a second space shows beyond her through an opening — a door, an arch or a window; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she barely glances at the lens, her chin level and her face carefully bored; her other hand smooths a crease out of her clothes. Her face shape and features stay exactly as in the attached image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim baton of clear glass that trails a ribbon of shifting coloured light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-27",
+ "record": "records/busan-gwanganbridge/cyberpunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "busan-gwanganbridge",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "busan-gwanganbridge": {
+    "era": "now",
+    "place": "busan_dwaeji_gukbap",
+    "ofam": "dongtan",
+    "treeV": 2,
+    "prop": "",
+    "preset": "worm_stand_env",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "high",
+    "right": "natural",
+    "left": "natural",
+    "legs": "stand_relaxed",
+    "gaze": "camera",
+    "item": "dt_leopard_bodycon",
+    "expr": "nostalgic",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "vary": 3,
+    "lifeMust": true,
+    "wdet": true,
+    "ostyle": {
+     "material": "w_iridescent"
+    },
+    "time": "night_out",
+    "season": "typhoon",
+    "staging": "free",
+    "turn": "left",
+    "light": "top",
+    "depth": "layered",
+    "spot": "low_small",
+    "temper": {
+     "base": "aloof",
+     "second": "tidy"
+    },
+    "reaction": {
+     "id": "aloof.camera.4+tidy.accent",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "렌즈를 겨우 한 번 · 옷 주름 펴기",
+     "en": "she barely glances at the lens, her chin level and her face carefully bored; her right hand smooths a crease out of her clothes",
+     "expr": "bored"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "36bccda4316d8053fa15b940130c6c7605aea452f17aa06b0801cb8e1734875c",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "a326ea2cab33f6bf6f92c9266f0697f653bf3f760a19de3ecd9dfd3dfccd2a5d",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "note": "선택한 세계컷 4번을 참고 이미지로 첨부. 원본 PNG는 Git에 올리지 않음."
+ },
+ "execution": "city-gwangan-cyberpunk-f527",
+ "imported": "2026-12-27",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "a326ea2cab33f6bf6f92c9266f0697f653bf3f760a19de3ecd9dfd3dfccd2a5d",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "첨부 세계컷의 성인 여성·하늘색 묶음머리 유지. 보이는 팔다리와 손 연결 정상. 로고·워터마크 없음.",
+   "얼굴 광택과 매끈한 렌더 질감이 기본 2D 붓결보다 강함.",
+   "국밥과 미래형 식당 표현. 계획의 아래쪽 작은 인물과 로우앵글보다 인물 비중이 큼."
+  ],
+  "cause": "화풍 또는 일부 계획 반영 차이. 규칙에 따라 검수 차이를 기록하고 재생성 없이 등록."
+ },
+ "acceptance": "user selected world 4; authorized QA and normal main update"
+}

@@ -1,0 +1,638 @@
+{
+ "card": "busan-gwanganbridge",
+ "world": "cyberpunk",
+ "seed": 341457723,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:busan_dwaeji_gukbap · lingerie · swimwear · roleplay · cosplay:fate_grand_order/Gorgon/swim · situ:sleeves_up · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 5016,
+  "cosplay": {
+   "rows": 445
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "busan_dwaeji_gukbap",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "camera",
+   "item": "dt_leopard_bodycon",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "w_iridescent"
+   },
+   "time": "night_out",
+   "season": "typhoon",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "layered",
+   "spot": "low_small",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.camera.4+tidy.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번 · 옷 주름 펴기",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored; her right hand smooths a crease out of her clothes",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "cyber_clinic",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_leopard_satin_set",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "placement": "piping"
+   },
+   "event": "gpt_shadow_bridge",
+   "time": "midday",
+   "hair": "messy_bun",
+   "season": "winter",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a cramped cyber-clinic with a reclining treatment chair",
+    "layout": "beside the recliner",
+    "details": [
+     "a stool on wheels"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "orbit_playroom",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_wave",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_leopard_bikini",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "season": "spring",
+   "staging": "free",
+   "light": "two_tone",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "moment": "zg_droplets",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "bowling_lane",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "rp_event_staff_leotard",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "denier": "d40",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "time": "dawn",
+   "hair": "twin_tails",
+   "season": "summer",
+   "staging": "free",
+   "turn": "left",
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 돌리고 폰은 골반 옆",
+    "en": "her head is turned away from the crowd, her left hand holding her phone low at her hip, her shoulders loose",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "waterpark_slide",
+   "ofam": "game_cosplay",
+   "item": "gc_swim__halter_bikini",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_prop",
+   "use": "pouch_neck",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "edge_brace",
+   "legs": "knees_together",
+   "gaze": "horizon",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "game",
+    "game": "fate_grand_order",
+    "character": "Gorgon",
+    "cut": "swim",
+    "round": 1,
+    "outfit": {
+     "key": "gc_swim__halter_bikini",
+     "design": "swimwear.halter_bikini",
+     "ko": "홀터 비키니",
+     "en": "a halter bikini with a neck tie and an underbust band",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "swimwear",
+      "item": "halter_bikini"
+     },
+     "group": "bikini"
+    }
+   },
+   "time": "commute_pm",
+   "season": "early_summer",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "sea_breeze",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "소란에 등 반쯤 · 고개 돌림",
+    "en": "she has turned her back halfway on the bustle, her shoulders loose and her head turned away",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "vineyard_rows",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "od_flannel_vest",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "wear": "sleeves_up"
+   },
+   "time": "commute_am",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "clear_autumn",
+   "light": "dappled",
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.face.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살 · 입 오므림",
+    "en": "her brows have pinched in at the mess, her lips pursed in neat disapproval",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "busan_fireworks_festival",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gyaru",
+   "expr": "unimpressed",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "w_tech_mesh"
+   },
+   "event": "w_cy_ad_follow",
+   "time": "night_out",
+   "hair": "half_up",
+   "season": "autumn",
+   "cityWeather": "clear_autumn",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "blossom_lane",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "violin_play",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_skate_set",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "denier": "d80",
+   "ostyle": {
+    "wear": "cuffed"
+   },
+   "situ": "sleeves_up",
+   "time": "past_midnight",
+   "season": "typhoon",
+   "turn": "front",
+   "cityWeather": "muggy",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.familiar.3",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 기울여 줄 맞나 봄",
+    "en": "her head is tilted critically over her own things, checking that every one sits perfectly straight",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "busan_eomuk_cart",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "power_glam",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_mustard",
+   "ostyle": {
+    "fit": "tailored"
+   },
+   "event": "c_busan_broth_cup",
+   "time": "commute_pm",
+   "season": "winter",
+   "cityWeather": "winter_wind",
+   "turn": "",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸은 그대로 살짝 끄덕",
+    "en": "she gives them a single slight nod without turning her body toward them, her shoulders loose",
+    "expr": "half_smile"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a corner boteco — standing at a waist-high railing or sill",
+    "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+    "a carnival bloco — standing",
+    "a playful indoor clockwork miniature golf course — kneeling on the ground",
+    "a themed concept café of pastel booths — plays with a brass lever box wired to a clockwork game cabinet in both hands",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying back in a woven hammock slung between two posts",
+    "watching a game of footvolley on the beach — standing shin-deep in the shallows",
+    "a sunlit breakfast corner in the early morning — perched on a ledge or edge",
+    "a dwaeji-gukbap restaurant on Busan's gukbap street — standing",
+    "a cramped cyber-clinic — holds a can of soda loosely",
+    "a weightless recreation room at the top station of the city's orbital elevator — floating weightless in mid-air with nothing beneath her",
+    "a retro bowling alley — standing on one leg",
+    "the splash pool at the foot of tall twisting water slides — clutches a clear waterproof phone pouch on a lanyard hanging at her chest",
+    "a terraced vertical vineyard on a megacity tower — standing",
+    "the autumn fireworks festival on Gwangalli Beach — holds a sleek transparent flute lit softly from within resting against her shoulder",
+    "a long elevated canal walk under arching cherry blossom trees — plays a slim skeletal electric violin and its bow",
+    "a street cart selling long skewers of Busan fish cake simmering in hot broth on a cold evening — hopping over a rain puddle mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern",
+    "snag"
+   ],
+   "time": "past_midnight",
+   "evkind": "rush",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_event_staff_leotard",
+   "gsitu": "free",
+   "recent": [
+    "a corner boteco — standing at a waist-high railing or sill",
+    "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+    "a carnival bloco — standing",
+    "a playful indoor clockwork miniature golf course — kneeling on the ground",
+    "a themed concept café of pastel booths — plays with a brass lever box wired to a clockwork game cabinet in both hands",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying back in a woven hammock slung between two posts",
+    "watching a game of footvolley on the beach — standing shin-deep in the shallows",
+    "a sunlit breakfast corner in the early morning — perched on a ledge or edge",
+    "a dwaeji-gukbap restaurant on Busan's gukbap street — standing",
+    "a cramped cyber-clinic — holds a can of soda loosely",
+    "a weightless recreation room at the top station of the city's orbital elevator — floating weightless in mid-air with nothing beneath her",
+    "a retro bowling alley — standing on one leg",
+    "the splash pool at the foot of tall twisting water slides — clutches a clear waterproof phone pouch on a lanyard hanging at her chest",
+    "a terraced vertical vineyard on a megacity tower — standing",
+    "the autumn fireworks festival on Gwangalli Beach — holds a sleek transparent flute lit softly from within resting against her shoulder",
+    "a long elevated canal walk under arching cherry blossom trees — plays a slim skeletal electric violin and its bow",
+    "a street cart selling long skewers of Busan fish cake simmering in hot broth on a cold evening — hopping over a rain puddle mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern",
+    "snag"
+   ],
+   "time": "commute_am",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  }
+ ]
+}
