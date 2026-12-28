@@ -1,0 +1,160 @@
+{
+ "atelier": "city",
+ "card": "sydney-therocks",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "sydney-therocks_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "car_kerb",
+  "ofam": "evening",
+  "item": "ev_python_slit_gown",
+  "posture": "puddle_hop",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "tilt",
+  "camera": "high",
+  "right": "balance_both",
+  "left": "balance_both",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_right",
+  "turn": "right",
+  "time": "midday",
+  "season": "summer",
+  "cityWeather": "summer_storm",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "flat",
+  "expr": "half_smile",
+  "preset": "puddle_hop_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "defiant"
+  },
+  "reaction": {
+   "id": "bold.stranger.1",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+   "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+   "expr": "confident"
+  },
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "sydney-therocks_fantasy_kr_drawn_rim_dewy_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference: the same adult Australian woman — the personification of Sydney — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Sydney as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a quiet cobbled lane, a small open two-wheeled gig standing at the kerb beside her, its shafts resting on the cobbles and its painted wheels bright in the sun\nSeason: summer — December to February, warm to hot days by the water, the beaches crowded and the evenings long and bright.\nWeather: a sudden summer thunderstorm — a heavy downpour with squalls and sometimes hail, passing quickly and leaving the streets shining wet.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a python-print satin slip gown in black and silver with a cowl neckline and a high leg slit, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: hopping over a rain puddle mid-stride, her back foot just leaving the wet ground and her front foot reaching for the far side, the puddle mirroring her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body in side profile, facing the right of the frame, so her own right side is toward the camera; head tilted slightly; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: both arms are held out wide for balance.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slender gold rune-chisel glowing warm at its tip — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-28",
+ "record": "records/sydney-therocks/fantasy-casual9.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "sydney-therocks",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 9,
+  "scenes": {
+   "sydney-therocks": {
+    "era": "now",
+    "place": "car_kerb",
+    "ofam": "evening",
+    "treeV": 2,
+    "prop": "",
+    "preset": "puddle_hop_full",
+    "use": "",
+    "posture": "puddle_hop",
+    "support": "none",
+    "frame": "full_body",
+    "body": "side",
+    "head": "tilt",
+    "camera": "high",
+    "right": "balance_both",
+    "left": "balance_both",
+    "legs": "",
+    "gaze": "screen_right",
+    "item": "ev_python_slit_gown",
+    "expr": "half_smile",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "time": "midday",
+    "season": "summer",
+    "staging": "free",
+    "turn": "right",
+    "cityWeather": "summer_storm",
+    "light": "back",
+    "depth": "flat",
+    "spot": "left_third",
+    "temper": {
+     "base": "bold",
+     "second": "defiant"
+    },
+    "reaction": {
+     "id": "bold.stranger.1",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+     "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+     "expr": "confident"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "6ce6f081a3c3e79717cb67b8b5f174466c9a2062dcfe5c0e16cfb2e31547e21a",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "18941f4e2aff5092f48a08ad34439681bc3a3dc3c052c717a75f1293bab0b5d5",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "retries": [],
+  "submitted_prompt": "Use the attached image as the reference: the same adult Australian woman — the personification of Sydney — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Sydney as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a quiet cobbled lane, a small open two-wheeled gig standing at the kerb beside her, its shafts resting on the cobbles and its painted wheels bright in the sun\nSeason: summer — December to February, warm to hot days by the water, the beaches crowded and the evenings long and bright.\nWeather: a sudden summer thunderstorm — a heavy downpour with squalls and sometimes hail, passing quickly and leaving the streets shining wet.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a python-print satin slip gown in black and silver with a cowl neckline and a high leg slit, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: hopping over a rain puddle mid-stride, her back foot just leaving the wet ground and her front foot reaching for the far side, the puddle mirroring her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body in side profile, facing the right of the frame, so her own right side is toward the camera; head tilted slightly; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: both arms are held out wide for balance.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slender gold rune-chisel glowing warm at its tip — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "note": "Selected world candidate 5 attached to every call; no regenerated images; original PNG sha256 retained."
+ },
+ "execution": "city-therocks-fantasy-d649",
+ "imported": "2026-12-28",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "18941f4e2aff5092f48a08ad34439681bc3a3dc3c052c717a75f1293bab0b5d5",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Both arms extend for balance; both legs and feet visibly connected while hopping above a puddle; period carriage shown.",
+   "Adult woman; no visible intimate areas, logo or watermark; rune-like decorative marks recorded."
+  ],
+  "cause": ""
+ },
+ "acceptance": "User selected world candidate 5; authorized casual images, commit and non-force main publication. No exposure-driven regeneration."
+}
