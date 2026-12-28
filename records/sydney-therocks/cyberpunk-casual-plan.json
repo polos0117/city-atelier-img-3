@@ -1,0 +1,654 @@
+{
+ "card": "sydney-therocks",
+ "world": "cyberpunk",
+ "seed": 464387028,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:sydney_manly_ferry · lingerie · swimwear · roleplay · cosplay:marvel_endgame/Ant-Man (Scott Lang)/festival · situ:strap · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 5313,
+  "cosplay": {
+   "rows": 469
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "sydney_manly_ferry",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_leopard_bodycon",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "knit",
+    "fit": "tailored",
+    "acc": "hair_ribbon"
+   },
+   "event": "qt_strand_tuck",
+   "time": "commute_pm",
+   "hair": "one_side",
+   "season": "spring",
+   "turn": "",
+   "light": "side",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "orbit_lounge",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_read",
+   "use": "book_turn",
+   "posture": "float_cross",
+   "support": "zero_g",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "embroidered_corset",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "season": "autumn",
+   "turn": "right",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "moment": "zg_items",
+   "placeParts": {
+    "core": "a weightless lounge at the top station of the city's orbital elevator",
+    "layout": "near the drink bar",
+    "details": [
+     "handrails",
+     "a round window onto the planet",
+     "a floating cushion"
+    ]
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "gentle.familiar.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 둥글게 숙여 감쌈",
+    "en": "she bends tenderly over her own things, her shoulders rounded and her head tilted close to them",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "sydney_bondi_flags",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "float_front_waist",
+   "use": "",
+   "kind": "hold",
+   "posture": "float_front",
+   "support": "float_raft",
+   "frame": "environmental",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_puff_balconette",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "material": "glossy_swim",
+    "layer": "sheer_shirt",
+    "acc": "sunglasses"
+   },
+   "event": "c_sydney_pool_wave",
+   "time": "midday",
+   "season": "summer",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "gentle.gap.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 눈살 · 볼 부풂",
+    "en": "for once she is cross: her brows knitted, her cheeks puffed and her chin set",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_diner",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "window",
+   "item": "uniform_inspired",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "layer": "stockings_garter",
+    "acc": "bangles"
+   },
+   "time": "night_out",
+   "season": "winter",
+   "staging": "free",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "night_karaoke",
+   "ofam": "game_cosplay",
+   "item": "gc_festival__yukata_daily",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "marvel_endgame",
+    "character": "Ant-Man (Scott Lang)",
+    "cut": "festival",
+    "round": 1,
+    "outfit": {
+     "key": "gc_festival__yukata_daily",
+     "design": "cosplay.festival.yukata_daily",
+     "ko": "짧은 유카타",
+     "en": "a short summer yukata wrapped left over right, with a high-thigh hem and an obi tied at the back",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "traditional",
+      "item": "yukata_daily"
+     }
+    }
+   },
+   "event": "wear_robe_sleeve_cup",
+   "time": "past_midnight",
+   "season": "summer",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에 챙길 것부터",
+    "en": "her eyes have already found the one small thing worth keeping in all of it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sydney_coastal_walk",
+   "ofam": "active",
+   "item": "ac_climb_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "yoga_tree_full",
+   "use": "",
+   "posture": "yoga_tree",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "color": "vivid",
+   "shade": "cobalt",
+   "ostyle": {
+    "material": "w_iridescent",
+    "layer": "waist_tied",
+    "acc": "baseball_cap",
+    "pattern": "gradient"
+   },
+   "event": "wear_climb_chalk",
+   "time": "commute_am",
+   "season": "winter",
+   "turn": "",
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "zipline",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "harness_far",
+   "use": "",
+   "posture": "sit_harness",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "od_down_jacket",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "tonal",
+   "shade": "tonal_grey",
+   "denier": "d60",
+   "ostyle": {
+    "wear": "collar_open",
+    "acc": "bucket_hat",
+    "pattern": "plain"
+   },
+   "event": "laundry_rush",
+   "time": "dawn",
+   "season": "spring",
+   "turn": "",
+   "cityWeather": "summer_storm",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "sydney_nye_fireworks",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "rail",
+   "left": "hair_tuck",
+   "legs": "",
+   "gaze": "up",
+   "item": "cybergoth",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "wear": "sleeves_up"
+   },
+   "situ": "strap",
+   "time": "night_out",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "east_coast_low",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "balloon_string",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "aquarium_jelly",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_side_high",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "lap",
+   "left": "natural",
+   "legs": "squat_heels",
+   "gaze": "camera",
+   "item": "sw_bomber_mini",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "block",
+   "shade": "block_mustard",
+   "ostyle": {
+    "acc": "cap_backward",
+    "pattern": "check"
+   },
+   "time": "midday",
+   "hair": "hairband",
+   "season": "winter",
+   "staging": "free",
+   "turn": "right",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "gentle.camera.3+collector.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 쪽으로 고개 · 다정한 웃음 · 모은 잡동사니 주머니",
+    "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed; her right hand clutches a small pouch of collected trinkets",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a quiet cobbled lane — hopping over a rain puddle mid-stride",
+    "a day trip west of the city to the Blue Mountains — holds a brass compass flat in her palm at chest height",
+    "a playful high-fantasy miniature golf course inside a glass garden — kneeling on the ground",
+    "spring under the jacaranda trees in full violet bloom — perched on a ledge or edge",
+    "a lit dance stage or milonga floor — standing",
+    "a rooftop drying terrace with laundry lines overhead — standing two rungs up a short step ladder set against the high shelves",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — chest-deep in the water",
+    "a cosy high-fantasy tower attic bedroom under a sloped timber ceiling — caught at the top of a joyful jump",
+    "riding the harbour ferry between Circular Quay and Manly — holds a holographic phone screen projected from her wrist up at arm's length to take a selfie",
+    "a weightless lounge at the top station of the city's orbital elevator — turns a page of a thin glowing e-paper slate lying open on the table",
+    "a hot day on Bondi Beach — folds her forearm on a glowing hover-float skimming the water beneath her chest",
+    "a retro American diner — spinning on the spot mid-turn",
+    "a private karaoke room with spinning coloured lights — standing with her back gently arched and her weight shifted onto one hip",
+    "walking the coastal path that runs along the cliffs from Bondi south past little beaches and coves toward Coogee — standing in tree pose on a yoga mat",
+    "a glowing cable line across a gorge between towers — seated in the flight harness high above the ground",
+    "New Year's Eve on the harbour foreshore at midnight — standing at a waist-high railing or sill",
+    "a dark jellyfish room — crouching down low"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern",
+    "catch",
+    "ferry"
+   ],
+   "time": "dawn",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_puff_balconette",
+   "gsitu": "free",
+   "recent": [
+    "a quiet cobbled lane — hopping over a rain puddle mid-stride",
+    "a day trip west of the city to the Blue Mountains — holds a brass compass flat in her palm at chest height",
+    "a playful high-fantasy miniature golf course inside a glass garden — kneeling on the ground",
+    "spring under the jacaranda trees in full violet bloom — perched on a ledge or edge",
+    "a lit dance stage or milonga floor — standing",
+    "a rooftop drying terrace with laundry lines overhead — standing two rungs up a short step ladder set against the high shelves",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — chest-deep in the water",
+    "a cosy high-fantasy tower attic bedroom under a sloped timber ceiling — caught at the top of a joyful jump",
+    "riding the harbour ferry between Circular Quay and Manly — holds a holographic phone screen projected from her wrist up at arm's length to take a selfie",
+    "a weightless lounge at the top station of the city's orbital elevator — turns a page of a thin glowing e-paper slate lying open on the table",
+    "a hot day on Bondi Beach — folds her forearm on a glowing hover-float skimming the water beneath her chest",
+    "a retro American diner — spinning on the spot mid-turn",
+    "a private karaoke room with spinning coloured lights — standing with her back gently arched and her weight shifted onto one hip",
+    "walking the coastal path that runs along the cliffs from Bondi south past little beaches and coves toward Coogee — standing in tree pose on a yoga mat",
+    "a glowing cable line across a gorge between towers — seated in the flight harness high above the ground",
+    "New Year's Eve on the harbour foreshore at midnight — standing at a waist-high railing or sill",
+    "a dark jellyfish room — crouching down low"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern",
+    "catch",
+    "ferry"
+   ],
+   "time": "past_midnight",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   }
+  }
+ ]
+}

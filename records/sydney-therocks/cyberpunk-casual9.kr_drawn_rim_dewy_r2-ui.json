@@ -1,0 +1,177 @@
+{
+ "atelier": "city",
+ "card": "sydney-therocks",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "sydney-therocks_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "cap_backward",
+   "pattern": "check"
+  },
+  "era": "now",
+  "place": "aquarium_jelly",
+  "ofam": "streetwear",
+  "item": "sw_bomber_mini",
+  "posture": "squat",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "top",
+  "right": "lap",
+  "left": "natural",
+  "use": "",
+  "legs": "squat_heels",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "midday",
+  "season": "winter",
+  "hair": "hairband",
+  "light": "top",
+  "spot": "right_third",
+  "depth": "flat",
+  "view": "foreground",
+  "color": "block",
+  "shade": "block_mustard",
+  "expr": "wink",
+  "preset": "squat_side_high",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "collector"
+  },
+  "reaction": {
+   "id": "gentle.camera.3+collector.accent",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "렌즈 쪽으로 고개 · 다정한 웃음 · 모은 잡동사니 주머니",
+   "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed; her right hand clutches a small pouch of collected trinkets",
+   "expr": "gentle"
+  },
+  "wdet": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "sydney-therocks_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference: the same adult Australian woman — the personification of Sydney — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Sydney as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Sydney with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a dark jellyfish room, round glowing tanks of slowly drifting jellyfish behind glass and a rail along them, soft violet light on the floor\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight.\nHair: a soft hairband pushing her hair back from her face — same colour and length as the attached image.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: an oversized satin bomber jacket over a ribbed crop top and a pleated mini skirt — colour-blocked in mustard, rust and cream with a subtle tonal check, bold separate panels of each; every colour reads clearly at first glance; styled with a baseball cap worn backwards, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: crouching down low.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera directly above her, looking straight down; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed; her other hand clutches a small pouch of collected trinkets. Her face shape and features stay exactly as in the attached image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small shard of sandstone with soft light moving inside it like a memory — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Animals of this place appear only in the background — behind glass, fences or at a distance, at natural scale, never touching or merged with her.",
+ "date": "2026-12-28",
+ "record": "records/sydney-therocks/cyberpunk-casual9.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "sydney-therocks",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 9,
+  "scenes": {
+   "sydney-therocks": {
+    "era": "now",
+    "place": "aquarium_jelly",
+    "ofam": "streetwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "squat_side_high",
+    "use": "",
+    "posture": "squat",
+    "support": "none",
+    "frame": "full_body",
+    "body": "side",
+    "head": "with_body",
+    "camera": "top",
+    "right": "lap",
+    "left": "natural",
+    "legs": "squat_heels",
+    "gaze": "camera",
+    "item": "sw_bomber_mini",
+    "expr": "wink",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "wdet": true,
+    "color": "block",
+    "shade": "block_mustard",
+    "ostyle": {
+     "acc": "cap_backward",
+     "pattern": "check"
+    },
+    "time": "midday",
+    "hair": "hairband",
+    "season": "winter",
+    "staging": "free",
+    "turn": "right",
+    "light": "top",
+    "depth": "flat",
+    "view": "foreground",
+    "spot": "right_third",
+    "temper": {
+     "base": "gentle",
+     "second": "collector"
+    },
+    "reaction": {
+     "id": "gentle.camera.3+collector.accent",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "렌즈 쪽으로 고개 · 다정한 웃음 · 모은 잡동사니 주머니",
+     "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed; her right hand clutches a small pouch of collected trinkets",
+     "expr": "gentle"
+    }
+   }
+  }
+ },
+ "execution": "city-therocks-cyberpunk-57d1",
+ "imported": "2026-12-28",
+ "acceptance": "사용자 세계컷 1번 선택 및 이미지·도감 데이터 일반 main 반영 사전 승인",
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "d12f8ec13738295d03ee46c39278494e888fb5620496633e49666ee8dc7af1c0",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "1eab9e86bc63206d9c19fbf851e801e0cec73d976da838cdaf0d3c97e9f9338c",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "원본 PNG는 저장소에 올리지 않고 SHA256만 기록.",
+  "retries": []
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "1eab9e86bc63206d9c19fbf851e801e0cec73d976da838cdaf0d3c97e9f9338c",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "해파리 수조 옆 쪼그림·겨자/녹슨 주황/크림 봄버·뒤로 쓴 모자·작은 수집 주머니 확인.",
+   "위에서 본 시점이지만 수직 탑다운보다 비스듬함. 팔·다리 연결 확인.",
+   "성인 동일 인물의 얼굴·라일락 단발·피부색 유지. 은밀한 부위 가림. 눈에 띄는 로고·워터마크 없음.",
+   "얼굴과 옷감이 요구한 붓결보다 매끈하고 얼굴 광택이 강한 경향은 유지됨."
+  ],
+  "cause": "COMPOSITION의 수직 탑다운보다 비스듬한 높은 시점."
+ }
+}

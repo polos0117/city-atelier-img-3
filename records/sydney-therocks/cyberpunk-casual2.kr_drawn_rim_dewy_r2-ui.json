@@ -1,0 +1,187 @@
+{
+ "atelier": "city",
+ "card": "sydney-therocks",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "sydney-therocks_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "embroidery"
+  },
+  "era": "now",
+  "place": "orbit_lounge",
+  "ofam": "lingerie",
+  "item": "embroidered_corset",
+  "posture": "float_cross",
+  "support": "zero_g",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "book_turn",
+  "legs": "",
+  "gaze": "at_prop",
+  "turn": "right",
+  "moment": "zg_items",
+  "season": "autumn",
+  "light": "dappled",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "glass",
+  "expr": "amused",
+  "preset": "zg_read",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "collector"
+  },
+  "reaction": {
+   "id": "gentle.familiar.1",
+   "sit": "familiar",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 둥글게 숙여 감쌈",
+   "en": "she bends tenderly over her own things, her shoulders rounded and her head tilted close to them",
+   "expr": "gentle"
+  },
+  "wcol": true,
+  "wdet": true,
+  "vary": 3,
+  "placeParts": {
+   "core": "a weightless lounge at the top station of the city's orbital elevator",
+   "layout": "near the drink bar",
+   "details": [
+    "handrails",
+    "a round window onto the planet",
+    "a floating cushion"
+   ]
+  }
+ },
+ "file": "sydney-therocks_cyberpunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+ "prompt": "Use the attached image as the reference: the same adult Australian woman — the personification of Sydney — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Sydney as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Sydney with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a weightless lounge at the top station of the city's orbital elevator, near the drink bar — handrails, a round window onto the planet and a floating cushion\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: a pen, a small notebook and a few loose objects drift weightlessly around her.\nOutfit: a folk-embroidered corset with colourful thread work over a matching piece; styled with tone-on-tone embroidery, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — harbour blue, sail white, jacaranda violet. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: floating cross-legged in mid-air as if seated on nothing, drifting gently.\nSUPPORT: nothing holds her up — she floats free in weightlessness.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she turns a page of a thin glowing e-paper slate lying open on the table — her own right hand lifts the corner of a page, her own left hand keeps the book flat.\nREACTION: she bends tenderly over her own things, her shoulders rounded and her head tilted close to them. Her face shape and features stay exactly as in the attached image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small shard of sandstone with soft light moving inside it like a memory — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-28",
+ "record": "records/sydney-therocks/cyberpunk-casual2.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "sydney-therocks",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 2,
+  "scenes": {
+   "sydney-therocks": {
+    "era": "now",
+    "place": "orbit_lounge",
+    "ofam": "lingerie",
+    "treeV": 2,
+    "prop": "",
+    "preset": "zg_read",
+    "use": "book_turn",
+    "posture": "float_cross",
+    "support": "zero_g",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "prop",
+    "left": "prop",
+    "legs": "",
+    "gaze": "at_prop",
+    "item": "embroidered_corset",
+    "expr": "amused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "wcol": true,
+    "wdet": true,
+    "ostyle": {
+     "material": "embroidery"
+    },
+    "season": "autumn",
+    "turn": "right",
+    "light": "dappled",
+    "depth": "deep",
+    "view": "glass",
+    "spot": "left_third",
+    "moment": "zg_items",
+    "placeParts": {
+     "core": "a weightless lounge at the top station of the city's orbital elevator",
+     "layout": "near the drink bar",
+     "details": [
+      "handrails",
+      "a round window onto the planet",
+      "a floating cushion"
+     ]
+    },
+    "temper": {
+     "base": "gentle",
+     "second": "collector"
+    },
+    "reaction": {
+     "id": "gentle.familiar.1",
+     "sit": "familiar",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 둥글게 숙여 감쌈",
+     "en": "she bends tenderly over her own things, her shoulders rounded and her head tilted close to them",
+     "expr": "gentle"
+    }
+   }
+  }
+ },
+ "execution": "city-therocks-cyberpunk-57d1",
+ "imported": "2026-12-28",
+ "acceptance": "사용자 세계컷 1번 선택 및 이미지·도감 데이터 일반 main 반영 사전 승인",
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "d12f8ec13738295d03ee46c39278494e888fb5620496633e49666ee8dc7af1c0",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "e8526593af6b5351926e74215db70186706e81b66fd24d11fc876c44c97d5fe6",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "note": "원본 PNG는 저장소에 올리지 않고 SHA256만 기록.",
+  "retries": []
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "e8526593af6b5351926e74215db70186706e81b66fd24d11fc876c44c97d5fe6",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "양반다리로 떠서 양손으로 책장을 넘기는 무중력 장면·민속 자수 코르셋 확인.",
+   "계획한 무릎 위 3/4보다 넓게 발과 신발까지 보임.",
+   "성인 동일 인물의 얼굴·라일락 단발·피부색 유지. 은밀한 부위 가림. 눈에 띄는 로고·워터마크 없음.",
+   "얼굴과 옷감이 요구한 붓결보다 매끈하고 얼굴 광택이 강한 경향은 유지됨."
+  ],
+  "cause": "COMPOSITION의 머리~무릎 위보다 넓게 생성됨."
+ }
+}

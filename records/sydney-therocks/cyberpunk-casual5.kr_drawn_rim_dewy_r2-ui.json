@@ -1,0 +1,215 @@
+{
+ "atelier": "city",
+ "card": "sydney-therocks",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "sydney-therocks_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "night_karaoke",
+  "ofam": "game_cosplay",
+  "item": "gc_festival__yukata_daily",
+  "posture": "stand_arch",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "time": "past_midnight",
+  "event": "wear_robe_sleeve_cup",
+  "season": "summer",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "foreground",
+  "cosplay": {
+   "source": "anime",
+   "game": "marvel_endgame",
+   "character": "Ant-Man (Scott Lang)",
+   "cut": "festival",
+   "round": 1,
+   "outfit": {
+    "key": "gc_festival__yukata_daily",
+    "design": "cosplay.festival.yukata_daily",
+    "ko": "짧은 유카타",
+    "en": "a short summer yukata wrapped left over right, with a high-thigh hem and an obi tied at the back",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "traditional",
+     "item": "yukata_daily"
+    }
+   }
+  },
+  "expr": "focused",
+  "preset": "pin_lookback",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "collector"
+  },
+  "reaction": {
+   "id": "collector.ev",
+   "sit": "ev.wonder",
+   "lead": "second",
+   "gap": false,
+   "ko": "이 와중에 챙길 것부터",
+   "en": "her eyes have already found the one small thing worth keeping in all of it",
+   "expr": "curious"
+  },
+  "poseBy": "event",
+  "vary": 3
+ },
+ "file": "sydney-therocks_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Australian woman — the personification of Sydney — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Sydney as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Sydney with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a private karaoke room with spinning coloured lights\nEVENT — the picture is about this instant, caught mid-way: she is holding back her long sleeve with one hand as she sets a teacup down with the other, so the cuff will not dip into the tea.\nSeason: summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Ant-Man (Scott Lang) from Marvel Comics, reinterpreted as a short summer yukata wrapped left over right, with a high-thigh hem and an obi tied at the back; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Ant-Man (Scott Lang)'s single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark). Her back is turned toward the camera here, so show it only through what can be seen from behind — a hair ornament, a back emblem, a cape, a carried or slung item — never by twisting her front toward the lens.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: her eyes have already found the one small thing worth keeping in all of it, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-28",
+ "record": "records/sydney-therocks/cyberpunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "sydney-therocks",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "sydney-therocks": {
+    "era": "now",
+    "place": "night_karaoke",
+    "ofam": "game_cosplay",
+    "item": "gc_festival__yukata_daily",
+    "treeV": 2,
+    "prop": "",
+    "preset": "pin_lookback",
+    "use": "",
+    "posture": "stand_arch",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "rear_3q",
+    "head": "over_shoulder",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "expr": "focused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "cosplay": {
+     "source": "anime",
+     "game": "marvel_endgame",
+     "character": "Ant-Man (Scott Lang)",
+     "cut": "festival",
+     "round": 1,
+     "outfit": {
+      "key": "gc_festival__yukata_daily",
+      "design": "cosplay.festival.yukata_daily",
+      "ko": "짧은 유카타",
+      "en": "a short summer yukata wrapped left over right, with a high-thigh hem and an obi tied at the back",
+      "features": [
+       "act_robe",
+       "allure",
+       "cleavage"
+      ],
+      "kind": "variation",
+      "ref": {
+       "family": "traditional",
+       "item": "yukata_daily"
+      }
+     }
+    },
+    "event": "wear_robe_sleeve_cup",
+    "time": "past_midnight",
+    "season": "summer",
+    "light": "side",
+    "depth": "deep",
+    "view": "foreground",
+    "spot": "left_third",
+    "poseBy": "event",
+    "temper": {
+     "base": "gentle",
+     "second": "collector"
+    },
+    "reaction": {
+     "id": "collector.ev",
+     "sit": "ev.wonder",
+     "lead": "second",
+     "gap": false,
+     "ko": "이 와중에 챙길 것부터",
+     "en": "her eyes have already found the one small thing worth keeping in all of it",
+     "expr": "curious"
+    }
+   }
+  }
+ },
+ "execution": "city-therocks-cyberpunk-57d1",
+ "imported": "2026-12-28",
+ "acceptance": "사용자 세계컷 1번 선택 및 이미지·도감 데이터 일반 main 반영 사전 승인",
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "d12f8ec13738295d03ee46c39278494e888fb5620496633e49666ee8dc7af1c0",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "67d0703e0ca442370cd3f6a83face83aee184f4ff050f7f4d1904945baab925f",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "원본 PNG는 저장소에 올리지 않고 SHA256만 기록.",
+  "retries": [],
+  "cosplay": {
+   "source": "anime",
+   "game": "marvel_endgame",
+   "character": "Ant-Man (Scott Lang)",
+   "cut": "festival"
+  }
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "67d0703e0ca442370cd3f6a83face83aee184f4ff050f7f4d1904945baab925f",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "짧은 붉은 유카타와 은색 테두리·계획 코스프레의 작은 헬멧 장식 확인.",
+   "한 손으로 소매를 받치며 다른 손으로 찻잔을 내려놓음. 사건 행동은 읽히지만 시선은 찻잔보다 카메라에 가까움.",
+   "성인 동일 인물의 얼굴·라일락 단발·피부색 유지. 은밀한 부위 가림. 눈에 띄는 로고·워터마크 없음.",
+   "얼굴과 옷감이 요구한 붓결보다 매끈하고 얼굴 광택이 강한 경향은 유지됨."
+  ],
+  "cause": "GAZE의 사건 대상보다 카메라 쪽을 봄."
+ }
+}

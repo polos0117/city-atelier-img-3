@@ -1,0 +1,165 @@
+{
+ "atelier": "city",
+ "card": "sydney-therocks",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "sydney-therocks_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "w_iridescent",
+   "layer": "waist_tied",
+   "acc": "baseball_cap",
+   "pattern": "gradient"
+  },
+  "era": "now",
+  "place": "sydney_coastal_walk",
+  "ofam": "active",
+  "item": "ac_climb_set",
+  "posture": "yoga_tree",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "commute_am",
+  "event": "wear_climb_chalk",
+  "season": "winter",
+  "light": "dappled",
+  "spot": "right_third",
+  "depth": "flat",
+  "color": "vivid",
+  "shade": "cobalt",
+  "expr": "calm",
+  "preset": "yoga_tree_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "collector"
+  },
+  "reaction": null,
+  "poseBy": "event",
+  "vary": 3
+ },
+ "file": "sydney-therocks_cyberpunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference: the same adult Australian woman — the personification of Sydney — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Sydney as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Sydney with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a path along the sandstone sea cliffs two centuries on — little golden coves below, surf breaking white on the rocks, a softly glowing railing and garden towers set back along the cliff tops.\nAround her, as her world makes them: a smart bottle with a glowing level line; a reflective sling bag with a glowing zip line; a palm-sized camera drone.\nEVENT — the picture is about this instant, caught mid-way: she is dipping her fingers into the chalk bag at her hip and blowing the extra off, eyes already on the next hold above her.\nSeason: winter — June to August, mild, cool and mostly sunny days with chilly mornings by the sea.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a fitted climbing tank and stretchy climbing trousers with a chalk bag at the hip — in bright cobalt blue with a soft ombré fade into a deeper tone; the outfit colour reads clearly at first glance; styled with a thin iridescent coated sheen, a shirt tied around the waist by its sleeves and a soft baseball cap, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small shard of sandstone with soft light moving inside it like a memory — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-28",
+ "record": "records/sydney-therocks/cyberpunk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "sydney-therocks",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "sydney-therocks": {
+    "era": "now",
+    "place": "sydney_coastal_walk",
+    "ofam": "active",
+    "item": "ac_climb_set",
+    "treeV": 2,
+    "prop": "",
+    "preset": "yoga_tree_full",
+    "use": "",
+    "posture": "yoga_tree",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "expr": "calm",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "sport": true,
+    "color": "vivid",
+    "shade": "cobalt",
+    "ostyle": {
+     "material": "w_iridescent",
+     "layer": "waist_tied",
+     "acc": "baseball_cap",
+     "pattern": "gradient"
+    },
+    "event": "wear_climb_chalk",
+    "time": "commute_am",
+    "season": "winter",
+    "turn": "",
+    "light": "dappled",
+    "depth": "flat",
+    "spot": "right_third",
+    "poseBy": "event",
+    "temper": {
+     "base": "gentle",
+     "second": "collector"
+    },
+    "reaction": null,
+    "reactionWhy": "rate"
+   }
+  }
+ },
+ "execution": "city-therocks-cyberpunk-57d1",
+ "imported": "2026-12-28",
+ "acceptance": "사용자 세계컷 1번 선택 및 이미지·도감 데이터 일반 main 반영 사전 승인",
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "d12f8ec13738295d03ee46c39278494e888fb5620496633e49666ee8dc7af1c0",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "23da301eb098506349e3fa3e464a87a92031ba37c3cd740d0963e81edb32a9b1",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "원본 PNG는 저장소에 올리지 않고 SHA256만 기록.",
+  "retries": []
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "23da301eb098506349e3fa3e464a87a92031ba37c3cd740d0963e81edb32a9b1",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "해안 절벽 옆에서 초크백에 손을 넣고 다른 손의 초크를 부는 순간·코발트 운동복 확인.",
+   "다음 홀드를 향한 눈과 양손의 서로 다른 동작 확인. 신발 형태는 세계컷과 유사함.",
+   "성인 동일 인물의 얼굴·라일락 단발·피부색 유지. 은밀한 부위 가림. 눈에 띄는 로고·워터마크 없음.",
+   "얼굴과 옷감이 요구한 붓결보다 매끈하고 얼굴 광택이 강한 경향은 유지됨."
+  ],
+  "cause": ""
+ }
+}
