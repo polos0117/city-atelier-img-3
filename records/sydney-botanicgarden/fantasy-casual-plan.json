@@ -1,0 +1,650 @@
+{
+ "card": "sydney-botanicgarden",
+ "world": "fantasy",
+ "seed": 9766429,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:sydney_coastal_walk · lingerie · swimwear · roleplay · cosplay:jujutsu_kaisen/Shoko Ieiri/crop_set · situ:wind · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-2/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 5448,
+  "cosplay": {
+   "rows": 470
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "sydney_coastal_walk",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ac_tennis_dress",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": true,
+   "ostyle": {
+    "material": "matte_tech",
+    "acc": "earrings"
+   },
+   "event": "qt_raindrop_nose",
+   "time": "midday",
+   "season": "summer",
+   "turn": "",
+   "cityWeather": "summer_storm",
+   "light": "back",
+   "depth": "flat",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에 챙길 것부터",
+    "en": "her eyes have already found the one small thing worth keeping in all of it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "boudoir_set",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_waist",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "skirt_spread",
+   "left": "skirt_spread",
+   "legs": "",
+   "gaze": "down",
+   "item": "lg_bralette_bloomers",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "wear": "off_shoulder",
+    "layer": "sheer_robe"
+   },
+   "time": "commute_pm",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "right",
+   "light": "top",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "right_third",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "반짝이는 것 쪽으로 고개",
+    "en": "her eyes have caught on something small and shiny nearby, her head turning to follow it",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "raft_river",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "boat_far",
+   "use": "",
+   "posture": "sit_boat",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "boat_legs",
+   "gaze": "camera",
+   "item": "sw_resort_widepants",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "acc": "wide_hat"
+   },
+   "time": "past_midnight",
+   "season": "spring",
+   "staging": "free",
+   "turn": "front",
+   "cityWeather": "southerly_buster",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "low_small",
+   "moment": "sand_legs",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "drowsy.camera.3+collector.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "반쯤 감긴 눈으로 렌즈 · 모은 잡동사니 주머니",
+    "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side; her right hand clutches a small pouch of collected trinkets",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "moon_glade",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mg_lev_read",
+   "use": "spellbook_read",
+   "kind": "both",
+   "posture": "levitate_cross",
+   "support": "levitate",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "adult_maid",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "time": "night_out",
+   "season": "summer",
+   "turn": "right",
+   "cityWeather": "hot_northwesterly",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a moonlit forest glade",
+    "layout": "at the heart of the clearing",
+    "details": [
+     "pale luminous flowers",
+     "drifting fireflies"
+    ]
+   },
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "줄지은 보물 흐뭇하게",
+    "en": "she gazes proudly over her treasures laid out in rows, her head tilted",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "photo_studio",
+   "ofam": "game_cosplay",
+   "item": "gc_crop_set__crop_wrap_skirt",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "violin_rest",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "jujutsu_kaisen",
+    "character": "Shoko Ieiri",
+    "cut": "crop_set",
+    "round": 1,
+    "outfit": {
+     "key": "gc_crop_set__crop_wrap_skirt",
+     "design": "everyday.crop_wrap_skirt",
+     "ko": "크롭탑 + 슬릿 랩스커트",
+     "en": "a cropped top and a wrap skirt with a high slit",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "crop_wrap_skirt"
+     }
+    }
+   },
+   "time": "dawn",
+   "season": "spring",
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a photo studio with a seamless paper backdrop sweeping onto the floor",
+    "layout": "beside the light stands",
+    "details": [
+     "a round reflector",
+     "a rolling rack of outfits"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sydney_flat_white",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_lean_use",
+   "use": "",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_halter_midi_knit",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "twotone",
+   "shade": "mint_wine",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "event": "cake_lean",
+   "time": "commute_am",
+   "hair": "side_tail",
+   "season": "winter",
+   "turn": "",
+   "light": "two_tone",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "sydney_terrace_balcony",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "rail",
+   "left": "hair_tuck",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "knit_dress_home",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "jewel",
+   "shade": "peridot",
+   "denier": "d40",
+   "ostyle": {
+    "wear": "belted",
+    "acc": "round_glasses",
+    "pattern": "dot"
+   },
+   "situ": "wind",
+   "time": "night_out",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "east_coast_low",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "drowsy.any.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖히고 하품",
+    "en": "she slouches with her head tipped back and her shoulders sagging, mid-yawn",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "sydney_vivid_lights",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sc_harajuku",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "material": "leather",
+    "wear": "sleeves_up",
+    "acc": "square_glasses"
+   },
+   "event": "c_sydney_shadow_vine",
+   "time": "night_out",
+   "season": "winter",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.face.1",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "작고 반짝이는 데 눈 꽂힘",
+    "en": "her eyes have caught on something small and shiny, lit up with a covetous sparkle",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "wood_shop",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_prop",
+   "use": "brush_sweep",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "top",
+   "right": "prop",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "at_prop",
+   "item": "sw_jersey_dress",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "pop",
+   "shade": "white_lilac",
+   "denier": "d80",
+   "ostyle": {
+    "pattern": "plain",
+    "placement": "accent_repeat"
+   },
+   "time": "commute_pm",
+   "hair": "twin_tails",
+   "season": "summer",
+   "staging": "free",
+   "turn": "right",
+   "light": "dappled",
+   "depth": "layered",
+   "spot": "left_third",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "New Year's Eve on the harbour foreshore at midnight — slings a pair of buttoned leather heeled boots with brass eyelets back over her shoulder by their straps",
+    "riding the harbour ferry between Circular Quay and Manly — standing at a waist-high railing or sill",
+    "a golden desert dune at sunset — seated astride",
+    "a riverside seating area waiting for festival fireworks — perched on an edge or step",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing on one leg",
+    "the driver's seat of a small car parked on a quiet street — seated on a chair",
+    "a grand seaside tidal swimming pool on the rocky shore — kneeling on the ground",
+    "a cosy Victorian attic bedroom under a sloped ceiling — standing",
+    "walking the coastal path that runs along the cliffs from Bondi south past little beaches and coves toward Coogee — standing",
+    "a boudoir photo set — dropping into a curtain-call curtsy",
+    "a sturdy wooden raft riding the white water of a rocky gorge — seated low in the small boat",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — reads a glowing spellbook with drifting rune light held open in both hands",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — holds a carved wooden fiddle and its bow",
+    "a flat white at a neighbourhood café on the way to work — dips a carved wooden bubble wand into its little bottle of soap",
+    "an evening on the upstairs balcony of an old terrace house — standing at a waist-high railing or sill",
+    "the city's winter festival of light — hopping over a rain puddle mid-stride",
+    "a high-fantasy woodworker's studio inside a great tree — sweeps the floor beside her with a small hand brush"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "catch",
+    "ferry",
+    "breakfast"
+   ],
+   "time": "midday",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_resort_widepants",
+   "gsitu": "free",
+   "recent": [
+    "New Year's Eve on the harbour foreshore at midnight — slings a pair of buttoned leather heeled boots with brass eyelets back over her shoulder by their straps",
+    "riding the harbour ferry between Circular Quay and Manly — standing at a waist-high railing or sill",
+    "a golden desert dune at sunset — seated astride",
+    "a riverside seating area waiting for festival fireworks — perched on an edge or step",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing on one leg",
+    "the driver's seat of a small car parked on a quiet street — seated on a chair",
+    "a grand seaside tidal swimming pool on the rocky shore — kneeling on the ground",
+    "a cosy Victorian attic bedroom under a sloped ceiling — standing",
+    "walking the coastal path that runs along the cliffs from Bondi south past little beaches and coves toward Coogee — standing",
+    "a boudoir photo set — dropping into a curtain-call curtsy",
+    "a sturdy wooden raft riding the white water of a rocky gorge — seated low in the small boat",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — reads a glowing spellbook with drifting rune light held open in both hands",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — holds a carved wooden fiddle and its bow",
+    "a flat white at a neighbourhood café on the way to work — dips a carved wooden bubble wand into its little bottle of soap",
+    "an evening on the upstairs balcony of an old terrace house — standing at a waist-high railing or sill",
+    "the city's winter festival of light — hopping over a rain puddle mid-stride",
+    "a high-fantasy woodworker's studio inside a great tree — sweeps the floor beside her with a small hand brush"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "catch",
+    "ferry",
+    "breakfast"
+   ],
+   "time": "commute_am",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   }
+  }
+ ]
+}

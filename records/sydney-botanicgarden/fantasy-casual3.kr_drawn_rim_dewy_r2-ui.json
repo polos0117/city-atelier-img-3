@@ -1,0 +1,168 @@
+{
+ "atelier": "city",
+ "card": "sydney-botanicgarden",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "sydney-botanicgarden_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "wide_hat"
+  },
+  "era": "now",
+  "place": "raft_river",
+  "ofam": "swimwear",
+  "item": "sw_resort_widepants",
+  "posture": "sit_boat",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front",
+  "head": "with_body",
+  "camera": "low",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "boat_legs",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "past_midnight",
+  "moment": "sand_legs",
+  "season": "spring",
+  "cityWeather": "southerly_buster",
+  "light": "side",
+  "spot": "low_small",
+  "depth": "deep",
+  "view": "foreground",
+  "expr": "heavy_lidded",
+  "preset": "boat_far",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "collector"
+  },
+  "reaction": {
+   "id": "drowsy.camera.3+collector.accent",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "반쯤 감긴 눈으로 렌즈 · 모은 잡동사니 주머니",
+   "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side; her right hand clutches a small pouch of collected trinkets",
+   "expr": "heavy_lidded"
+  },
+  "wcol": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "sydney-botanicgarden_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same adult Australian woman — the personification of Sydney — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Sydney as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a sturdy wooden raft riding the white water of a rocky gorge, spray flying off the rocks\nSeason: spring — September to November, warming days with sudden swings of weather and the jacaranda trees blooming violet.\nWeather: a hot day broken by a southerly buster — a sudden cool gale sweeping in from the south late in the afternoon, clouds racing in and the temperature dropping fast.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: a dusting of pale sand clings to her knees and calves.\nOutfit: a one-piece swimsuit worn with flowing wide-leg beach trousers in light silk; styled with a wide-brimmed hat, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — mainly jacaranda violet with sail white; rose gold trim and a touch of harbour blue — light tones. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: seated low in the small boat, her back upright, legs stretched forward inside it.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly below, looking up at her; she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she blinks at the lens with heavy, half-closed eyes, her head drooping to one side; her other hand clutches a small pouch of collected trinkets. Her face shape and features stay exactly as in the attached image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a glowing seed pod cupped in her palm — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-29",
+ "record": "records/sydney-botanicgarden/fantasy-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "sydney-botanicgarden",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "sydney-botanicgarden": {
+    "era": "now",
+    "place": "raft_river",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "boat_far",
+    "use": "",
+    "posture": "sit_boat",
+    "support": "none",
+    "frame": "environmental",
+    "body": "front",
+    "head": "with_body",
+    "camera": "low",
+    "right": "natural",
+    "left": "natural",
+    "legs": "boat_legs",
+    "gaze": "camera",
+    "item": "sw_resort_widepants",
+    "expr": "heavy_lidded",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "vary": 3,
+    "wcol": true,
+    "ostyle": {
+     "acc": "wide_hat"
+    },
+    "time": "past_midnight",
+    "season": "spring",
+    "staging": "free",
+    "turn": "front",
+    "cityWeather": "southerly_buster",
+    "light": "side",
+    "depth": "deep",
+    "view": "foreground",
+    "spot": "low_small",
+    "moment": "sand_legs",
+    "temper": {
+     "base": "drowsy",
+     "second": "collector"
+    },
+    "reaction": {
+     "id": "drowsy.camera.3+collector.accent",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "반쯤 감긴 눈으로 렌즈 · 모은 잡동사니 주머니",
+     "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side; her right hand clutches a small pouch of collected trinkets",
+     "expr": "heavy_lidded"
+    }
+   }
+  }
+ },
+ "execution": "royalbotanic-fantasy-976f64",
+ "imported": "2026-12-29",
+ "acceptance": "User authorized selected original, 11 casual images, QA, commits and ordinary main updates without further confirmation.",
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "3aa3c3ea857a1aa13198d695e189799c73c982ed266ddf5b2ec2e6fa009966fc",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original PNG not uploaded; original sha256 retained.",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "bd281ef63b6cfbe27478fd3adf79e7fca4cef741779be0407b1b8b0260a4bb19",
+  "submitted_prompt": "Use the attached image as the reference: the same adult Australian woman — the personification of Sydney — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Sydney as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a sturdy wooden raft riding the white water of a rocky gorge, spray flying off the rocks\nSeason: spring — September to November, warming days with sudden swings of weather and the jacaranda trees blooming violet.\nWeather: a hot day broken by a southerly buster — a sudden cool gale sweeping in from the south late in the afternoon, clouds racing in and the temperature dropping fast.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: a dusting of pale sand clings to her knees and calves.\nOutfit: a one-piece swimsuit worn with flowing wide-leg beach trousers in light silk; styled with a wide-brimmed hat, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — mainly jacaranda violet with sail white; rose gold trim and a touch of harbour blue — light tones. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: seated low in the small boat, her back upright, legs stretched forward inside it.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly below, looking up at her; she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she blinks at the lens with heavy, half-closed eyes, her head drooping to one side; her other hand clutches a small pouch of collected trinkets. Her face shape and features stay exactly as in the attached image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a glowing seed pod cupped in her palm — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC."
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "bd281ef63b6cfbe27478fd3adf79e7fca4cef741779be0407b1b8b0260a4bb19",
+  "anatomy": "ok",
+  "passed": false,
+  "observations": [
+   "Same adult woman seated in a wooden boat in a rocky night gorge; both legs and feet connected.",
+   "One hand at her temple and the other holding a drawstring pouch; no anatomy issue seen.",
+   "Flowing lower garment reads more as a wrap/skirt than clearly separate wide-leg trousers."
+  ],
+  "cause": "The planned trousers are not clearly distinguished in the generated drapery."
+ }
+}
