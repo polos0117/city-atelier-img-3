@@ -1,0 +1,669 @@
+{
+ "card": "sydney-botanicgarden",
+ "world": "steampunk",
+ "seed": 510859334,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:sydney_fish_market · lingerie · swimwear · roleplay · cosplay:overlord/Albedo/knit · situ:sheer_light · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-2/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 5448,
+  "cosplay": {
+   "rows": 470
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "sydney_fish_market",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_60s_apres_ski",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": "gpt",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "fit": "tailored",
+    "acc": "fur_cuff_gloves"
+   },
+   "event": "c_sydney_ibis_snatch",
+   "time": "midday",
+   "season": "autumn",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "curious",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "travel_lodge",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "tilt",
+   "camera": "high",
+   "right": "hair_lift_both",
+   "left": "hair_lift_both",
+   "legs": "kneel_apart",
+   "gaze": "camera",
+   "item": "lg_out_bustier_skirt",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "ostyle": {
+    "material": "embroidery",
+    "wear": "off_shoulder",
+    "layer": "sheer_robe",
+    "acc": "hair_ribbon"
+   },
+   "time": "dawn",
+   "hair": "down",
+   "season": "summer",
+   "staging": "free",
+   "turn": "left",
+   "light": "dappled",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "bedhead",
+   "temper": {
+    "base": "curious",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "curious.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 옆으로 꺾고 렌즈 관찰",
+    "en": "she has tilted her head almost sideways to study the lens, her brows raised and her eyes bright",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "diving_bell",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sp_key",
+   "use": "",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_resort_pareo_set",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "fit": "high_waist",
+    "layer": "boyfriend_shirt"
+   },
+   "event": "w_st_tube_canister",
+   "hair": "hairband",
+   "season": "winter",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "inside a brass diving bell resting on the sea floor",
+    "layout": "at the curved riveted wall",
+    "details": [
+     "a small bench",
+     "pressure dials",
+     "a speaking tube"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "curious.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "얼굴 바짝 · 고개 갸웃",
+    "en": "she has leaned her face right up to it, her head tilted to one side and her neck craned",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_bookstall",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_reach_full",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_race_model_corset",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "event": "wear_mech_flag",
+   "time": "night_out",
+   "hair": "side_tail",
+   "season": "spring",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "curious.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 바짝 · 목 쭉",
+    "en": "she has dropped her head right down to see what went wrong, her shoulders hunched in and her neck craned",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "game_cosplay",
+   "item": "gc_knit__knit_dress_longboots",
+   "treeV": 2,
+   "prop": "",
+   "preset": "run_lookback",
+   "use": "",
+   "posture": "run",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "overlord",
+    "character": "Albedo",
+    "cut": "knit",
+    "round": 1,
+    "outfit": {
+     "key": "gc_knit__knit_dress_longboots",
+     "design": "cosplay.knit.knit_dress_longboots",
+     "ko": "등 파인 니트 미니 + 롱부츠",
+     "en": "a backless halter knit mini dress with knee-high suede boots",
+     "features": [
+      "allure",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "everyday",
+      "item": "knit_dress_longboots"
+     }
+    }
+   },
+   "time": "commute_pm",
+   "season": "winter",
+   "cityWeather": "east_coast_low",
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "the plaza at the foot of a roller coaster",
+    "details": [
+     "its looping track rising high behind her past a wall of ads",
+     "a car rushing by overhead"
+    ]
+   },
+   "temper": {
+    "base": "curious",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "curious.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 속을 들여다보듯",
+    "en": "she peers into the lens with her head cocked and her eyes wide, as if trying to see inside it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "kendo_hall",
+   "ofam": "active",
+   "item": "kendo_gi",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kendo_strike_full",
+   "use": "",
+   "posture": "kendo_strike",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "matte_tech",
+    "pattern": "tie_dye"
+   },
+   "event": "sp_kendo_men_off",
+   "time": "past_midnight",
+   "hair": "tucked",
+   "season": "spring",
+   "turn": "",
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "mischievous.any.1",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "golf_course",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "top",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "feet_up",
+   "gaze": "horizon",
+   "item": "od_convertible",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_plum",
+   "ostyle": {
+    "material": "linen",
+    "fit": "relaxed_wide",
+    "layer": "waist_tied",
+    "acc": "belt",
+    "pattern": "check"
+   },
+   "time": "commute_am",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "crisp_clear",
+   "light": "back",
+   "depth": "deep",
+   "spot": "low_small",
+   "moment": "grass_skirt",
+   "temper": {
+    "base": "curious",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "curious.any.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 확 갸웃 · 상체 내밂",
+    "en": "she tilts her head sharply to one side and pushes her upper body forward, her neck stretched",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "car_convertible",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_cross_prop",
+   "use": "phone_chest",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "at_prop",
+   "item": "rs_tiered_maxi",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "cozy",
+   "shade": "fir_green",
+   "ostyle": {
+    "fit": "high_waist",
+    "pattern": "plain"
+   },
+   "situ": "sheer_light",
+   "time": "commute_pm",
+   "light": "back",
+   "season": "summer",
+   "turn": "right",
+   "cityWeather": "hot_northwesterly",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "curious",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "ride_coaster",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ride_bar_seat",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "bar_both",
+   "left": "bar_both",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "sw_mesh_layer",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "tonal",
+   "shade": "tonal_ivory",
+   "ostyle": {
+    "fit": "cropped",
+    "acc": "square_glasses",
+    "placement": "piping"
+   },
+   "time": "night_out",
+   "hair": "tied",
+   "season": "summer",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "southerly_buster",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "curious",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a high-fantasy woodworker's studio inside a great tree — sweeps the floor beside her with a small hand brush",
+    "the city's winter festival of light — hopping over a rain puddle mid-stride",
+    "an evening on the upstairs balcony of an old terrace house — standing at a waist-high railing or sill",
+    "a flat white at a neighbourhood café on the way to work — seated",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — holds a carved wooden fiddle and its bow",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — reads a glowing spellbook with drifting rune light held open in both hands",
+    "a sturdy wooden raft riding the white water of a rocky gorge — seated low in the small boat",
+    "a boudoir photo set — dropping into a curtain-call curtsy",
+    "the harbour fish market on the bay — standing",
+    "a mountain lodge with a front counter and a fireplace — kneeling upright on a soft surface",
+    "inside a brass diving bell resting on the sea floor — winds a small clockwork device with a brass wind-up key",
+    "a second-hand book stall under an awning on a quiet street — standing two rungs up a short step ladder set against the high shelves",
+    "the plaza at the foot of a roller coaster — running mid-stride",
+    "a swordsmanship club hall of polished boards — stepping in for a kendo head strike",
+    "a golf course green on a sunny morning — lying on her front",
+    "the leather passenger seat of an open brass steam car puffing slowly along a sunny coast road — lays a fingertip on a brass pocket telegraph with a folded telegram slip resting on her chest",
+    "the front seat of a clockwork brass roller coaster at the top of its climb — seated on a chair"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "catch",
+    "ferry",
+    "breakfast"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "curious",
+    "second": "mischievous"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_out_bustier_skirt",
+   "gsitu": "free",
+   "recent": [
+    "a high-fantasy woodworker's studio inside a great tree — sweeps the floor beside her with a small hand brush",
+    "the city's winter festival of light — hopping over a rain puddle mid-stride",
+    "an evening on the upstairs balcony of an old terrace house — standing at a waist-high railing or sill",
+    "a flat white at a neighbourhood café on the way to work — seated",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — holds a carved wooden fiddle and its bow",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — reads a glowing spellbook with drifting rune light held open in both hands",
+    "a sturdy wooden raft riding the white water of a rocky gorge — seated low in the small boat",
+    "a boudoir photo set — dropping into a curtain-call curtsy",
+    "the harbour fish market on the bay — standing",
+    "a mountain lodge with a front counter and a fireplace — kneeling upright on a soft surface",
+    "inside a brass diving bell resting on the sea floor — winds a small clockwork device with a brass wind-up key",
+    "a second-hand book stall under an awning on a quiet street — standing two rungs up a short step ladder set against the high shelves",
+    "the plaza at the foot of a roller coaster — running mid-stride",
+    "a swordsmanship club hall of polished boards — stepping in for a kendo head strike",
+    "a golf course green on a sunny morning — lying on her front",
+    "the leather passenger seat of an open brass steam car puffing slowly along a sunny coast road — lays a fingertip on a brass pocket telegraph with a folded telegram slip resting on her chest",
+    "the front seat of a clockwork brass roller coaster at the top of its climb — seated on a chair"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "catch",
+    "ferry",
+    "breakfast"
+   ],
+   "time": "commute_am",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "curious",
+    "second": "mischievous"
+   }
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+  "atelier": "city",
+  "card": "sydney-botanicgarden",
+  "slot": "casual7",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "sydney-botanicgarden_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "linen",
+      "fit": "relaxed_wide",
+      "layer": "waist_tied",
+      "acc": "belt",
+      "pattern": "check"
+    },
+    "era": "now",
+    "place": "golf_course",
+    "ofam": "outdoor",
+    "item": "od_convertible",
+    "posture": "lie_front",
+    "support": "front_floor",
+    "frame": "environmental",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "top",
+    "right": "chin_both",
+    "left": "chin_both",
+    "use": "",
+    "legs": "feet_up",
+    "gaze": "horizon",
+    "turn": "right",
+    "time": "commute_am",
+    "moment": "grass_skirt",
+    "season": "autumn",
+    "cityWeather": "crisp_clear",
+    "light": "back",
+    "spot": "low_small",
+    "depth": "deep",
+    "color": "block",
+    "shade": "block_plum",
+    "expr": "candid",
+    "preset": "lie_front_side",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "temper": {
+      "base": "curious",
+      "second": "mischievous"
+    },
+    "reaction": {
+      "id": "curious.any.2",
+      "sit": "familiar",
+      "lead": "base",
+      "gap": false,
+      "ko": "고개 확 갸웃 · 상체 내밂",
+      "en": "she tilts her head sharply to one side and pushes her upper body forward, her neck stretched",
+      "expr": "candid"
+    },
+    "vary": 3,
+    "staging": "free"
+  },
+  "file": "sydney-botanicgarden_steampunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+  "prompt": "Use the attached image as the reference: the same adult Australian woman — the personification of Sydney — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Sydney as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a golf course green on a sunny morning — a flag in the hole, smooth rolling grass and a white sand bunker beyond\nSeason: autumn — March to May, settled, mild days turning cooler and crisper from mid-April.\nWeather: a crisp, clear sunny day — cool clean air, a deep blue sky and the harbour sparkling.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: a few blades of grass cling to the hem of her clothes.\nOutfit: convertible zip-off hiking trousers, a fitted tee and a lightweight sun shirt tied at the waist — colour-blocked in plum, hot pink and mustard with a subtle tonal check, bold separate panels of each; every colour reads clearly at first glance; styled with airy, slightly crumpled linen, a relaxed, slouchy wide-leg cut, a shirt tied around the waist by its sleeves and a slim leather belt at the waist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: lying on her front.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body turned three-quarters, her chest angled toward the right of the frame; head turned with her body, the tip of her nose pointing toward the right of the frame; camera directly above her, looking straight down; she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: both hands cup her chin, her forearms propped beneath her.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she tilts her head sharply to one side and pushes her upper body forward, her neck stretched. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a brass-framed botanist's magnifying lens on a fine chain — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "date": "2026-12-29",
+  "record": "records/sydney-botanicgarden/steampunk-casual7.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "sydney-botanicgarden",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 7,
+    "scenes": {
+      "sydney-botanicgarden": {
+        "era": "now",
+        "place": "golf_course",
+        "ofam": "outdoor",
+        "treeV": 2,
+        "prop": "",
+        "preset": "lie_front_side",
+        "use": "",
+        "posture": "lie_front",
+        "support": "front_floor",
+        "frame": "environmental",
+        "body": "front_3q",
+        "head": "with_body",
+        "camera": "top",
+        "right": "chin_both",
+        "left": "chin_both",
+        "legs": "feet_up",
+        "gaze": "horizon",
+        "item": "od_convertible",
+        "expr": "candid",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "3:2",
+        "unlocked": [],
+        "vary": 3,
+        "color": "block",
+        "shade": "block_plum",
+        "ostyle": {
+          "material": "linen",
+          "fit": "relaxed_wide",
+          "layer": "waist_tied",
+          "acc": "belt",
+          "pattern": "check"
+        },
+        "time": "commute_am",
+        "season": "autumn",
+        "staging": "free",
+        "turn": "right",
+        "cityWeather": "crisp_clear",
+        "light": "back",
+        "depth": "deep",
+        "spot": "low_small",
+        "moment": "grass_skirt",
+        "temper": {
+          "base": "curious",
+          "second": "mischievous"
+        },
+        "reaction": {
+          "id": "curious.any.2",
+          "sit": "familiar",
+          "lead": "base",
+          "gap": false,
+          "ko": "고개 확 갸웃 · 상체 내밂",
+          "en": "she tilts her head sharply to one side and pushes her upper body forward, her neck stretched",
+          "expr": "candid"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "d76ac68fca37c46658a040aa0f85c88e594b1b958d491e6609f09c060e7209ed",
+    "size": [
+      1536,
+      1024
+    ],
+    "png_sha256": "83988e7c63c1b5ade7a97996d1a3e0accfbb9424bcc562062ba168e5f01dd3b8",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "submitted_prompt": "Use the attached image as the reference: the same adult Australian woman — the personification of Sydney — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Sydney as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a golf course green on a sunny morning — a flag in the hole, smooth rolling grass and a white sand bunker beyond\nSeason: autumn — March to May, settled, mild days turning cooler and crisper from mid-April.\nWeather: a crisp, clear sunny day — cool clean air, a deep blue sky and the harbour sparkling.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: a few blades of grass cling to the hem of her clothes.\nOutfit: convertible zip-off hiking trousers, a fitted tee and a lightweight sun shirt tied at the waist — colour-blocked in plum, hot pink and mustard with a subtle tonal check, bold separate panels of each; every colour reads clearly at first glance; styled with airy, slightly crumpled linen, a relaxed, slouchy wide-leg cut, a shirt tied around the waist by its sleeves and a slim leather belt at the waist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: lying on her front.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body turned three-quarters, her chest angled toward the right of the frame; head turned with her body, the tip of her nose pointing toward the right of the frame; camera directly above her, looking straight down; she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: both hands cup her chin, her forearms propped beneath her.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she tilts her head sharply to one side and pushes her upper body forward, her neck stretched. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a brass-framed botanist's magnifying lens on a fine chain — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC."
+  },
+  "execution": "city-royalbotanic-steampunk-b49f",
+  "imported": "2026-12-29",
+  "acceptance": "user authorized main publication after selecting world sheet 5",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "83988e7c63c1b5ade7a97996d1a3e0accfbb9424bcc562062ba168e5f01dd3b8",
+    "passed": true,
+    "anatomy": "ok",
+    "observations": [
+      "가로 골프장 환경·엎드려 턱을 괴고 발을 든 자세 확인",
+      "양팔과 두 다리·부츠의 연결 유지, 추가된 팔다리 없음",
+      "가스등·황동 시설과 해안 배경, 백금 곱슬머리와 같은 얼굴 유지",
+      "기본 계획보다 시선이 관객 쪽에 가까움"
+    ]
+  }
+}
